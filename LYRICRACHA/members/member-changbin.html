@@ -1,142 +1,810 @@
 <!DOCTYPE html>
-
 <html lang="ja">
-<head>
-<meta charset="utf-8"/>
-<meta content="width=device-width,initial-scale=1" name="viewport"/>
-<title>
-   CHANGBIN Solo Songs | LYRICRACHA
-  </title>
-<meta content="#08080a" name="theme-color"/>
-<link href="../images/logo.png" rel="icon"/>
-<link href="../css/member-solo.css" rel="stylesheet"/>
-</head>
-<body style="--accent:#E51CFF">
-<header class="site-header">
-<a class="logo" href="../index.html">
-    LYRIC
-    <span>
-     RACHA
-    </span>
-</a>
-<nav class="nav">
-<a href="../index.html">
-     HOME
-    </a>
-<a href="../about.html">
-     ABOUT
-    </a>
-<a href="../news.html">
-     NEWS
-    </a>
-<a href="../index.html#database">
-     LYRICS
-    </a>
-<a href="../albums.html">
-     ALBUMS
-    </a>
-<a href="../setlist.html">
-     SETLIST
-    </a>
-<a href="../search.html">
-     SEARCH
-    </a>
-<a class="current" href="../members.html">
-     MEMBERS
-    </a>
-</nav>
-</header>
-<main>
-<p class="eyebrow">
-    02 / SUBJECT FILES / 03 / SOLO ARCHIVE
-   </p>
-<section class="hero">
-<div class="portrait">
-<img alt="CHANGBIN" src="../images/member/Changbin.jpg"/>
-</div>
-<div>
-<p class="eyebrow">
-      STRAY KIDS / MEMBER FILE 03
-     </p>
-<h1 class="title">
-      CHANGBIN
-     </h1>
-<p class="kr">
-      창빈
-     </p>
-<div class="detail">
-<div>
-<small>
-        PART ID
-       </small>
-<strong>
-        changbin
-       </strong>
-</div>
-<div>
-<small>
-        PART COLOR
-       </small>
-<strong>
-<span class="dot">
-</span>
-        #E51CFF
-       </strong>
-</div>
-<div>
-<small>
-        ARCHIVED SOLO TRACKS
-       </small>
-<strong>01 FILES</strong>
-</div>
-</div>
-</div>
-</section>
-<section data-track-section="solo">
-<div class="section-head">
-<div>
-<p class="eyebrow">SOLO SONG DATABASE</p>
-<h2>
-       Solo Tracks
-      </h2>
-</div>
-<span class="count">01 FILES</span>
-</div>
-<div class="songs">
-<a class="song" href="../song/My_Name.html">
-<span class="song-cover">
-<img alt="My Name ジャケット" loading="lazy" onerror='this.style.display="none"' src="../images/solo/My_Name.jpg"/>
-<span aria-hidden="true" class="cover-fallback">
-        ♪
-       </span>
-</span>
-<span class="song-info">
-<small>SOLO TRACK / 01</small>
-<strong>
-        My Name
-       </strong>
-<span class="arrow">
-        VIEW LYRICS →
-       </span>
-</span>
-</a>
-</div>
-</section><section class="track-section" data-track-section="unit"><div class="section-head"><div><p class="eyebrow">UNIT SONG DATABASE</p><h2>Unit Tracks</h2></div><span class="count">00 FILES</span></div><div class="songs"><div class="empty">NO UNIT TRACKS REGISTERED YET<br/><small>楽曲登録後にこちらへ追加されます。</small></div></div></section><section class="track-section" data-track-section="ost"><div class="section-head"><div><p class="eyebrow">OST SONG DATABASE</p><h2>OST Tracks</h2></div><span class="count">00 FILES</span></div><div class="songs"><div class="empty">NO OST TRACKS REGISTERED YET<br/><small>楽曲登録後にこちらへ追加されます。</small></div></div></section>
-<a class="back" href="../members.html#changbin">
-    ← BACK TO MEMBERS
-   </a>
-</main>
-<footer>
-   LYRICRACHA / UNOFFICIAL FAN PROJECT
-  </footer>
-<script>document.querySelectorAll('[data-track-section]').forEach(section => {
-  const count = section.querySelectorAll('a.song').length;
-  const label = section.querySelector('.count');
-  if (label) label.textContent = String(count).padStart(2, '0') + ' FILES';
-  const empty = section.querySelector('.empty');
-  if (empty) empty.hidden = count > 0;
-});
-const soloCount = document.querySelector('[data-track-section="solo"]')?.querySelectorAll('a.song').length ?? 0;
-const heroCount = [...document.querySelectorAll('.detail > div')].find(item => item.querySelector('small')?.textContent.includes('ARCHIVED SOLO TRACKS'))?.querySelector('strong');
-if (heroCount) heroCount.textContent = String(soloCount).padStart(2, '0') + ' FILES';</script></body>
+  <head>
+    <meta charset="utf-8">
+    <meta content="width=device-width,initial-scale=1" name="viewport">
+    <title>CHANGBIN Solo Songs | LYRICRACHA</title>
+    <meta content="#08080a" name="theme-color">
+    <link href="../images/logo.png" rel="icon">
+    <link href="../css/member-solo.css" rel="stylesheet">
+    <style>
+      /* ABOUT MEMBER / CHEMISTRY FILES : CHANGBIN */
+      .member-extra { margin-top: 78px; }
+      .member-about-card { padding: clamp(22px, 4vw, 38px); border: 1px solid #38383e; border-left: 3px solid var(--accent); background: #111115; }
+      .member-about-card h3 { margin: 0 0 14px; font-size: clamp(21px, 3vw, 30px); }
+      .member-about-card p { margin: 0; color: #b9b9c3; font-size: 14px; line-height: 1.9; }
+      .member-about-meta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+      .member-about-meta span { border: 1px solid #42424a; padding: 8px 11px; color: var(--accent); font-size: 10px; font-weight: 800; letter-spacing: .08em; }
+      .chemistry-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+      .chemistry-card { --partner-color: #7F5391; padding: 24px; min-width: 0; border: 1px solid #3a3a40; background: linear-gradient(145deg, color-mix(in srgb, var(--accent) 10%, #111115), color-mix(in srgb, var(--partner-color) 10%, #111115)); }
+      .chemistry-photo { position: relative; aspect-ratio: 16 / 10; margin: -24px -24px 20px; overflow: hidden; background: linear-gradient(125deg, color-mix(in srgb, var(--accent) 25%, #101014), color-mix(in srgb, var(--partner-color) 25%, #101014)); }
+      .chemistry-photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
+      .chemistry-photo-placeholder { position: absolute; inset: 0; display: grid; place-items: center; color: #c4c4ce; font-size: 11px; font-weight: 800; letter-spacing: .16em; }
+      .chemistry-photo:has(img:not([hidden])) .chemistry-photo-placeholder { display: none; }
+      .chemistry-card-header { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; border-bottom: 1px solid #3a3a40; padding-bottom: 16px; }
+      .chemistry-card h3 { font-size: clamp(20px, 2.7vw, 28px); margin: 6px 0 0; overflow-wrap: anywhere; }
+      .chemistry-card .chemistry-index { color: var(--accent); font-size: 10px; font-weight: 800; letter-spacing: .14em; }
+      .chemistry-partners { color: #c6c6d0; font-size: 11px; font-weight: 800; text-align: left; line-height: 1.7; }
+      .chemistry-partners a { color: var(--partner-color); text-decoration: underline; text-underline-offset: 3px; }
+      .chemistry-field { padding-top: 16px; }
+      .chemistry-field strong { display: block; margin-bottom: 7px; color: var(--accent); font-size: 10px; letter-spacing: .12em; }
+      .chemistry-field p { margin: 0; color: #b9b9c3; font-size: 13px; line-height: 1.8; }
+      .chemistry-note { margin: 16px 0 0; color: #858590; font-size: 11px; line-height: 1.8; }
+      @media (max-width: 600px) { .member-extra { margin-top: 55px; } .chemistry-grid { grid-template-columns: 1fr; gap: 12px; } .chemistry-card { padding: 19px; } .chemistry-photo { margin: -19px -19px 18px; } }
+    </style>
+  </head>
+  <body style="--accent:#E51CFF">
+    <!-- ヘッダー -->
+    <header class="site-header">
+      <a class="logo" href="../index.html">LYRIC<span>RACHA</span></a>
+      <nav class="nav">
+        <a href="../index.html">HOME</a>
+        <a href="../about.html">ABOUT</a>
+        <a href="../news.html">NEWS</a>
+        <a href="../index.html#database">LYRICS</a>
+        <a href="../albums.html">ALBUMS</a>
+        <a href="../setlist.html">SETLIST</a>
+        <a href="../search.html">SEARCH</a>
+        <a class="current" href="../members.html">MEMBERS</a>
+      </nav>
+    </header>
+
+    <main>
+      <p class="eyebrow">02 / SUBJECT FILES / 03 / SOLO ARCHIVE</p>
+
+      <!-- ヒーロー -->
+      <section class="hero">
+        <div class="portrait">
+          <img alt="CHANGBIN" src="../images/member/Changbin.jpg">
+        </div>
+        <div>
+          <p class="eyebrow">STRAY KIDS / MEMBER FILE 03</p>
+          <h1 class="title">CHANGBIN</h1>
+          <p class="kr">창빈</p>
+          <div class="detail">
+            <div>
+              <small>PART ID</small>
+              <strong>changbin</strong>
+            </div>
+            <div>
+              <small>PART COLOR</small>
+              <strong><span class="dot"></span>#E51CFF</strong>
+            </div>
+            <div>
+              <small>ARCHIVED SOLO TRACKS</small>
+              <strong>01 FILES</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SOLO TRACKS -->
+      <section data-track-section="solo">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">SOLO SONG DATABASE</p>
+            <h2>Solo Tracks</h2>
+          </div>
+          <span class="count">01 FILES</span>
+        </div>
+        <div class="songs">
+          <!-- MY NAME -->
+          <a class="song" href="../song/My_Name.html">
+            <span class="song-cover">
+              <img
+                alt="My Name ジャケット"
+                loading="lazy"
+                onerror='this.style.display="none"'
+                src="../images/solo/My_Name.jpg"
+              >
+              <span aria-hidden="true" class="cover-fallback">♪</span>
+            </span>
+            <span class="song-info">
+              <small>SOLO TRACK / 01</small>
+              <strong>My Name</strong>
+              <span class="arrow">VIEW LYRICS →</span>
+            </span>
+          </a>
+
+          <!-- ULTRA -->
+          <a class="song" href="../song/ULTRA.html">
+            <span class="song-cover">
+              <img
+                alt="ULTRA ジャケット"
+                loading="lazy"
+                onerror='this.style.display="none"'
+                src="../images/solo/ULTRA.jpg"
+              >
+              <span aria-hidden="true" class="cover-fallback">♪</span>
+            </span>
+            <span class="song-info">
+              <small>SOLO TRACK / 02</small>
+              <strong>ULTRA</strong>
+              <span class="arrow">VIEW LYRICS →</span>
+            </span>
+          </a>
+
+          <!-- DOODLE -->
+          <a class="song" href="../song/DOODLE.html">
+            <span class="song-cover">
+              <img
+                alt="DOODLE ジャケット"
+                loading="lazy"
+                onerror='this.style.display="none"'
+                src="../images/solo/DOODLE.jpg"
+              >
+              <span aria-hidden="true" class="cover-fallback">♪</span>
+            </span>
+            <span class="song-info">
+              <small>SOLO TRACK / 03</small>
+              <strong>DOODLE</strong>
+              <span class="arrow">VIEW LYRICS →</span>
+            </span>
+          </a>
+
+          
+
+          <!-- Cypher -->
+          <a class="song" href="../song/Cypher.html">
+            <span class="song-cover">
+              <img
+                alt="Cypher ジャケット"
+                loading="lazy"
+                onerror='this.style.display="none"'
+                src="../images/solo/Cypher.jpg"
+              >
+              <span aria-hidden="true" class="cover-fallback">♪</span>
+            </span>
+            <span class="song-info">
+              <small>SOLO TRACK / 05</small>
+              <strong>Cypher</strong>
+              <span class="arrow">VIEW LYRICS →</span>
+            </span>
+          </a>
+        </div>
+      </section>
+
+      <!-- UNIT TRACKS -->
+      <section class="track-section" data-track-section="unit">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">UNIT SONG DATABASE</p>
+            <h2>Unit Tracks</h2>
+          </div>
+          <span class="count">00 FILES</span>
+        </div>
+        <div class="songs">
+          <!-- Burnin' Tires -->
+
+          <a class="song" href="../song/Burnin'Tires.html">
+            <span class="song-cover">
+              <img
+                alt="Burnin' Tires ジャケット"
+                loading="lazy"
+                onerror='this.style.display="none"'
+                src="../images/solo/Burnin'Tires.jpg"
+              >
+              <span aria-hidden="true" class="cover-fallback">♪</span>
+            </span>
+            <span class="song-info">
+              <small>UNIT TRACK / 01</small>
+              <strong>Burnin' Tires</strong>
+              <span class="unit-members">
+                <span class="unit-label">UNIT MEMBERS</span>
+                <span class="unit-names">
+                  CHANGBIN
+                  <span class="unit-cross">×</span>
+                  I.N
+                </span>
+              </span>
+              <span class="arrow">VIEW LYRICS →</span>
+            </span>
+          </a>
+
+          <!-- Because -->
+
+          <a class="song" href="../song/Because.html">
+            <span class="song-cover">
+              <img
+                alt="Because ジャケット"
+                loading="lazy"
+                onerror='this.style.display="none"'
+                src="../images/solo/Because.jpg"
+              >
+              <span aria-hidden="true" class="cover-fallback">♪</span>
+            </span>
+            <span class="song-info">
+              <small>UNIT TRACK / 02</small>
+              <strong>Because</strong>
+              <span class="unit-members">
+                <span class="unit-label">UNIT MEMBERS</span>
+                <span class="unit-names">
+                  CHANGBIN
+                  <span class="unit-cross">×</span>
+                  FELIX
+                </span>
+              </span>
+              <span class="arrow">VIEW LYRICS →</span>
+            </span>
+          </a>
+
+          <!-- Piece of a Puzzle -->
+
+          <a class="song" href="../song/Piece_of_a_Puzzle.html">
+            <span class="song-cover">
+              <img
+                alt="Piece of a Puzzle ジャケット"
+                loading="lazy"
+                onerror='this.style.display="none"'
+                src="../images/solo/Piece_of_a_Puzzle.jpg"
+              >
+              <span aria-hidden="true" class="cover-fallback">♪</span>
+            </span>
+            <span class="song-info">
+              <small>UNIT TRACK / 03</small>
+              <strong>Piece of a Puzzle</strong>
+              <span class="unit-members">
+                <span class="unit-label">UNIT MEMBERS</span>
+                <span class="unit-names">
+                  CHANGBIN
+                  <span class="unit-cross">×</span>
+                  SEUNGMIN
+                </span>
+              </span>
+              <span class="arrow">VIEW LYRICS →</span>
+            </span>
+          </a>
+
+          <!-- Streetlight -->
+
+          <a class="song" href="../song/Streetlight.html">
+            <span class="song-cover">
+              <img
+                alt="Streetlight ジャケット"
+                loading="lazy"
+                onerror='this.style.display="none"'
+                src="../images/solo/Streetlight.jpg"
+              >
+              <span aria-hidden="true" class="cover-fallback">♪</span>
+            </span>
+            <span class="song-info">
+              <small>UNIT TRACK / 04</small>
+              <strong>Streetlight</strong>
+              <span class="unit-members">
+                <span class="unit-label">UNIT MEMBERS</span>
+                <span class="unit-names">
+                  CHANGBIN
+                  <span class="unit-cross">×</span>
+                  feat. BANGCHAN
+                </span>
+              </span>
+              <span class="arrow">VIEW LYRICS →</span>
+            </span>
+          </a>
+
+
+        <!-- MAKNAE ON TOP -->
+
+          <a class="song" href="../song/Maknae_On_Top.html">
+            <span class="song-cover">
+              <img
+                alt="Maknae On Top ジャケット"
+                loading="lazy"
+                onerror='this.style.display="none"'
+                src="../images/solo/Maknae_On_Top.jpg"
+              >
+              <span aria-hidden="true" class="cover-fallback">♪</span>
+            </span>
+            <span class="song-info">
+              <small>UNIT TRACK / 05</small>
+              <strong>Maknae On Top</strong>
+              <span class="unit-members">
+                <span class="unit-label">UNIT MEMBERS</span>
+                <span class="unit-names">
+                  I.N
+                  <span class="unit-cross">×</span>
+                   feat. BANGCHAN
+                  <span class="unit-cross">×</span>
+                  feat.CHANGBIN
+                </span>
+              </span>
+              <span class="arrow">VIEW LYRICS →</span>
+            </span>
+          </a>
+          <!-- ZONE -->
+
+          <a class="song" href="../song/ZONE.html">
+            <span class="song-cover">
+              <img
+                alt="ZONE ジャケット"
+                loading="lazy"
+                onerror='this.style.display="none"'
+                src="../images/solo/ZONE.jpg"
+              >
+              <span aria-hidden="true" class="cover-fallback">♪</span>
+            </span>
+            <span class="song-info">
+              <small>UNIT TRACK / 06</small>
+              <strong>ZONE</strong>
+              <span class="unit-members">
+                <span class="unit-label">UNIT MEMBERS</span>
+                <span class="unit-names">
+                  BANG CHAN
+                  <span class="unit-cross">×</span>
+                  CHANGBIN
+                  <span class="unit-cross">×</span>
+                  HAN
+                </span>
+              </span>
+              <span class="arrow">VIEW LYRICS →</span>
+            </span>
+          </a>
+          <!-- 3RACHA -->
+
+          <a class="song" href="../song/3RACHA.html">
+            <span class="song-cover">
+              <img
+                alt="3RACHA ジャケット"
+                loading="lazy"
+                onerror='this.style.display="none"'
+                src="../images/solo/3RACHA.jpg"
+              >
+              <span aria-hidden="true" class="cover-fallback">♪</span>
+            </span>
+            <span class="song-info">
+              <small>UNIT TRACK / 07</small>
+              <strong>3RACHA</strong>
+              <span class="unit-members">
+                <span class="unit-label">UNIT MEMBERS</span>
+                <span class="unit-names">
+                  BANG CHAN
+                  <span class="unit-cross">×</span>
+                  CHANGBIN
+                  <span class="unit-cross">×</span>
+                  HAN
+                </span>
+              </span>
+              <span class="arrow">VIEW LYRICS →</span>
+            </span>
+          </a>
+          <!-- HEYDAY -->
+
+          <a class="song" href="../song/HEYDAY.html">
+            <span class="song-cover">
+              <img
+                alt="HEYDAY ジャケット"
+                loading="lazy"
+                onerror='this.style.display="none"'
+                src="../images/solo/HEYDAY.jpg"
+              >
+              <span aria-hidden="true" class="cover-fallback">♪</span>
+            </span>
+            <span class="song-info">
+              <small>UNIT TRACK / 08</small>
+              <strong>HEYDAY(Prod.Czaer)</strong>
+              <span class="unit-members">
+                <span class="unit-label">UNIT MEMBERS</span>
+                <span class="unit-names">
+                  BANG CHAN
+                  <span class="unit-cross">×</span>
+                  CHANGBIN
+                  <span class="unit-cross">×</span>
+                  HAN
+                </span>
+              </span>
+              <span class="arrow">VIEW LYRICS →</span>
+            </span>
+          </a>
+          <!-- We Go -->
+
+          <a class="song" href="../song/We_Go.html">
+            <span class="song-cover">
+              <img
+                alt="We Go ジャケット"
+                loading="lazy"
+                onerror='this.style.display="none"'
+                src="../images/solo/We_Go.jpg"
+              >
+              <span aria-hidden="true" class="cover-fallback">♪</span>
+            </span>
+            <span class="song-info">
+              <small>UNIT TRACK / 09</small>
+              <strong>We Go</strong>
+              <span class="unit-members">
+                <span class="unit-label">UNIT MEMBERS</span>
+                <span class="unit-names">
+                  BANG CHAN
+                  <span class="unit-cross">×</span>
+                  CHANGBIN
+                  <span class="unit-cross">×</span>
+                  HAN
+                </span>
+              </span>
+              <span class="arrow">VIEW LYRICS →</span>
+            </span>
+          </a>
+
+        <!-- Surfin -->
+
+          <a class="song" href="../song/Surfin.html">
+            <span class="song-cover">
+              <img
+                alt="Surfin' ジャケット"
+                loading="lazy"
+                onerror='this.style.display="none"'
+                src="../images/solo/Surfin.jpg"
+              >
+              <span aria-hidden="true" class="cover-fallback">♪</span>
+            </span>
+            <span class="song-info">
+              <small>UNIT TRACK / 10</small>
+              <strong>Surfin'</strong>
+              <span class="unit-members">
+                <span class="unit-label">UNIT MEMBERS</span>
+                <span class="unit-names">
+                  LEE KNOW
+                  <span class="unit-cross">×</span>
+                  CHANGBIN
+                  <span class="unit-cross">×</span>
+                  FELIX
+                </span>
+              </span>
+              <span class="arrow">VIEW LYRICS →</span>
+            </span>
+          </a>
+
+        <!-- Muddy Water -->
+
+          <a class="song" href="../song/Muddy_Water.html">
+            <span class="song-cover">
+              <img
+                alt="Muddy Water ジャケット"
+                loading="lazy"
+                onerror='this.style.display="none"'
+                src="../images/solo/Muddy_Water.jpg"
+              >
+              <span aria-hidden="true" class="cover-fallback">♪</span>
+            </span>
+            <span class="song-info">
+              <small>UNIT TRACK / 11</small>
+              <strong>Muddy Water</strong>
+              <span class="unit-members">
+                <span class="unit-label">UNIT MEMBERS</span>
+                <span class="unit-names">
+                  BANG CHAN
+                  <span class="unit-cross">×</span>
+                  CHANGBIN
+                  <span class="unit-cross">×</span>
+                  HAN
+                </span>
+              </span>
+              <span class="arrow">VIEW LYRICS →</span>
+            </span>
+          </a>
+
+        <!-- My Universe -->
+
+          <a class="song" href="../song/My_Universe.html">
+            <span class="song-cover">
+              <img
+                alt="My Universe ジャケット"
+                loading="lazy"
+                onerror='this.style.display="none"'
+                src="../images/solo/My_Universe.jpg"
+              >
+              <span aria-hidden="true" class="cover-fallback">♪</span>
+            </span>
+            <span class="song-info">
+              <small>UNIT TRACK / 12</small>
+              <strong>My Universe</strong>
+              <span class="unit-members">
+                <span class="unit-label">UNIT MEMBERS</span>
+                <span class="unit-names">
+                  SEUNGMIN
+                  <span class="unit-cross">×</span>
+                  I.N
+                  <span class="unit-cross">×</span>
+                  feat.CHANGBIN
+                </span>
+              </span>
+              <span class="arrow">VIEW LYRICS →</span>
+            </span>
+          </a>
+
+
+
+        </div>
+      </section>
+
+      <!-- OST TRACKS -->
+      <section class="track-section" data-track-section="ost">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">OST SONG DATABASE</p>
+            <h2>OST Tracks</h2>
+          </div>
+          <span class="count">00 FILES</span>
+        </div>
+        <div class="songs">
+          <div class="empty">
+            NO OST TRACKS REGISTERED YET<br>
+            <small>楽曲登録後にこちらへ追加されます。</small>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT MEMBER -->
+      <section aria-labelledby="about-member-heading" class="member-extra" id="about-member">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">SUBJECT PROFILE / 03</p>
+            <h2 id="about-member-heading">About Member</h2>
+          </div>
+          <span class="count">MEMBER FILE</span>
+        </div>
+        <div class="member-about-card">
+          <h3>CHANGBIN <span class="kr">/ 창빈</span></h3>
+          <p>人物紹介・魅力・印象的なエピソードをここに追加できます。</p>
+          <div class="member-about-meta">
+            <span>CHANGBIN</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- CHEMISTRY FILES -->
+      <section aria-labelledby="chemistry-heading" class="member-extra" id="chemistry-files">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">MEMBER RELATIONSHIP DATABASE</p>
+            <h2 id="chemistry-heading">Chemistry Files</h2>
+          </div>
+          <span class="count">07 DRAFT FILES</span>
+        </div>
+        <div class="chemistry-grid">
+          <!-- CHEMISTRY / 01 : BANG CHAN -->
+        <article class="chemistry-card" style="--partner-color: #B5B9CE;">
+            <div class="chemistry-photo">
+              <img
+                alt="バンチャンとチャンビン"
+                loading="lazy"
+                onerror="this.hidden=true"
+                src="../images/chemistry/binbanz.jpg"
+              >
+              <span class="chemistry-photo-placeholder">
+                PHOTO / COMING SOON
+              </span>
+            </div>
+            <div class="chemistry-card-header">
+              <div>
+                <span class="chemistry-index">
+                  CHEMISTRY / 02
+                </span>
+                <h3>
+                  ケミ名：ビンバンズ
+                </h3>
+              </div>
+
+              <div class="chemistry-partners">
+                CHANGBIN ×
+
+                <a href="member-bangchan.html">
+                  BANG CHAN ↗
+                </a>
+              </div>
+            </div>
+            <div class="chemistry-field">
+              <strong>
+                NAME ORIGIN / 名前の由来
+              </strong>
+              <p>
+                チャンビンの「ビン（빈）」とバンチャンの「バン（방）」を組み合わせたものです。
+                2人とも筋トレに熱心なことから「運動ズ」とも呼ばれています。
+              </p>
+            </div>
+            <div class="chemistry-field">
+              <strong>
+                CHEMISTRY / 関係性・エピソード
+              </strong>
+              <p>
+                プロデュースユニット「3RACHA」のメンバーでもあり、鍛えられた体格と愛嬌のギャップや、楽曲制作での熱いやり取りなどが特徴です。
+              </p>
+            </div>
+          </article>
+
+
+          <!-- CHEMISTRY / 02 : LEE KNOW -->
+          <article class="chemistry-card" style="--partner-color:#00f7ff;">
+            <div class="chemistry-photo">
+              <img
+                alt="チャンビンとリノ"
+                loading="lazy"
+                onerror="this.hidden=true"
+                src="../images/chemistry/bunnyracha.jpg"
+              >
+            </div>
+            <div class="chemistry-card-header">
+              <div>
+                <span class="chemistry-index">CHEMISTRY / 02</span>
+                <h3>ケミ名：バニラチャ</h3>
+              </div>
+              <div class="chemistry-partners">
+                CHANGBIN × <a href="member-leeknow.html">LEE KNOW ↗</a>
+              </div>
+            </div>
+            <div class="chemistry-field">
+              <strong>NAME ORIGIN / 名前の由来</strong>
+              <p>確認後に追加予定。</p>
+            </div>
+            <div class="chemistry-field">
+              <strong>CHEMISTRY / 関係性・エピソード</strong>
+              <p>確認後に追加予定。</p>
+            </div>
+          </article>
+
+          <!-- CHEMISTRY / 03 : HYUNJIN -->
+          <article class="chemistry-card" style="--partner-color:#ff0055;">
+            <div class="chemistry-photo">
+              <img
+                alt="チャンビンとヒョンジン"
+                loading="lazy"
+                onerror="this.hidden=true"
+                src="../images/chemistry/hyonibini.jpg"
+              >
+            </div>
+            <div class="chemistry-card-header">
+              <div>
+                <span class="chemistry-index">CHEMISTRY / 03</span>
+                <h3>ケミ名：ヒョニビニ</h3>
+              </div>
+              <div class="chemistry-partners">
+                CHANGBIN × <a href="member-hyunjin.html">HYUNJIN ↗</a>
+              </div>
+            </div>
+            <div class="chemistry-field">
+              <strong>NAME ORIGIN / 名前の由来</strong>
+              <p>確認後に追加予定。</p>
+            </div>
+            <div class="chemistry-field">
+              <strong>CHEMISTRY / 関係性・エピソード</strong>
+              <p>確認後に追加予定。</p>
+            </div>
+          </article>
+
+          <!-- CHEMISTRY / 04 : HAN -->
+          <article class="chemistry-card" style="--partner-color:#7F5391;">
+            <div class="chemistry-photo">
+              <img
+                alt="チャンビンとハン"
+                loading="lazy"
+                onerror="this.hidden=true"
+                src="../images/chemistry/2racha.jpg"
+              >
+            </div>
+            <div class="chemistry-card-header">
+              <div>
+                <span class="chemistry-index">CHEMISTRY / 04</span>
+                <h3>ケミ名：2RACHA</h3>
+              </div>
+              <div class="chemistry-partners">
+                CHANGBIN × <a href="member-han.html">HAN ↗</a>
+              </div>
+            </div>
+            <div class="chemistry-field">
+              <strong>NAME ORIGIN / 名前の由来</strong>
+              <p>確認後に追加予定。</p>
+            </div>
+            <div class="chemistry-field">
+              <strong>CHEMISTRY / 関係性・エピソード</strong>
+              <p>確認後に追加予定。</p>
+            </div>
+          </article>
+
+          <!-- CHEMISTRY / 05 : FELIX -->
+          <article class="chemistry-card" style="--partner-color:#FFEE00;">
+            <div class="chemistry-photo">
+              <img
+                alt="チャンビンとフィリックス"
+                loading="lazy"
+                onerror="this.hidden=true"
+                src="../images/chemistry/tyanlix.jpg"
+              >
+            </div>
+            <div class="chemistry-card-header">
+              <div>
+                <span class="chemistry-index">CHEMISTRY / 05</span>
+                <h3>ケミ名：チャンリクス</h3>
+              </div>
+              <div class="chemistry-partners">
+                CHANGBIN × <a href="member-felix.html">FELIX ↗</a>
+              </div>
+            </div>
+            <div class="chemistry-field">
+              <strong>NAME ORIGIN / 名前の由来</strong>
+              <p>確認後に追加予定。</p>
+            </div>
+            <div class="chemistry-field">
+              <strong>CHEMISTRY / 関係性・エピソード</strong>
+              <p>確認後に追加予定。</p>
+            </div>
+          </article>
+
+          <!-- CHEMISTRY / 06 : SEUNGMIN -->
+          <article class="chemistry-card" style="--partner-color:#00ffb3;">
+            <div class="chemistry-photo">
+              <img
+                alt="チャンビンとスンミン"
+                loading="lazy"
+                onerror="this.hidden=true"
+                src="../images/chemistry/kurumonz.jpg"
+              >
+            </div>
+            <div class="chemistry-card-header">
+              <div>
+                <span class="chemistry-index">CHEMISTRY / 06</span>
+                <h3>ケミ名：クルモンズ</h3>
+              </div>
+              <div class="chemistry-partners">
+                CHANGBIN × <a href="member-seungmin.html">SEUNGMIN ↗</a>
+              </div>
+            </div>
+            <div class="chemistry-field">
+              <strong>NAME ORIGIN / 名前の由来</strong>
+              <p>確認後に追加予定。</p>
+            </div>
+            <div class="chemistry-field">
+              <strong>CHEMISTRY / 関係性・エピソード</strong>
+              <p>確認後に追加予定。</p>
+            </div>
+          </article>
+
+          <!-- CHEMISTRY / 07 : I.N -->
+          <article class="chemistry-card" style="--partner-color:#ffa7b8;">
+            <div class="chemistry-photo">
+              <img
+                alt="チャンビンとI.N"
+                loading="lazy"
+                onerror="this.hidden=true"
+                src="../images/chemistry/pankuruz.jpg"
+              >
+            </div>
+            <div class="chemistry-card-header">
+              <div>
+                <span class="chemistry-index">CHEMISTRY / 07</span>
+                <h3>ケミ名：パンクルズ</h3>
+              </div>
+              <div class="chemistry-partners">
+                CHANGBIN × <a href="member-in.html">I.N ↗</a>
+              </div>
+            </div>
+            <div class="chemistry-field">
+              <strong>NAME ORIGIN / 名前の由来</strong>
+              <p>確認後に追加予定。</p>
+            </div>
+            <div class="chemistry-field">
+              <strong>CHEMISTRY / 関係性・エピソード</strong>
+              <p>確認後に追加予定。</p>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <a class="back" href="../members.html#changbin">← BACK TO MEMBERS</a>
+    </main>
+
+    <footer>LYRICRACHA / UNOFFICIAL FAN PROJECT</footer>
+
+    <script>
+      document.querySelectorAll('[data-track-section]').forEach(section => {
+        const count = section.querySelectorAll('a.song').length;
+        const label = section.querySelector('.count');
+        if (label) label.textContent = String(count).padStart(2, '0') + ' FILES';
+        const empty = section.querySelector('.empty');
+        if (empty) empty.hidden = count > 0;
+      });
+      const soloCount = document.querySelector('[data-track-section="solo"]')?.querySelectorAll('a.song').length ?? 0;
+      const heroCount = [...document.querySelectorAll('.detail > div')].find(item => item.querySelector('small')?.textContent.includes('ARCHIVED SOLO TRACKS'))?.querySelector('strong');
+      if (heroCount) heroCount.textContent = String(soloCount).padStart(2, '0') + ' FILES';
+    </script>
+  </body>
 </html>

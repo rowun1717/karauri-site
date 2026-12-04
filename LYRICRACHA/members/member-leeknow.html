@@ -1,176 +1,717 @@
 <!DOCTYPE html>
-
 <html lang="ja">
-<head>
-<meta charset="utf-8"/>
-<meta content="width=device-width,initial-scale=1" name="viewport"/>
-<title>
-   LEE KNOW Solo Songs | LYRICRACHA
-  </title>
-<meta content="#08080a" name="theme-color"/>
-<link href="../images/logo.png" rel="icon"/>
-<link href="../css/member-solo.css" rel="stylesheet"/>
-</head>
-<body style="--accent:#00F7FF">
-<header class="site-header">
-<a class="logo" href="../index.html">
-    LYRIC
-    <span>
-     RACHA
-    </span>
-</a>
-<nav class="nav">
-<a href="../index.html">
-     HOME
-    </a>
-<a href="../about.html">
-     ABOUT
-    </a>
-<a href="../news.html">
-     NEWS
-    </a>
-<a href="../index.html#database">
-     LYRICS
-    </a>
-<a href="../albums.html">
-     ALBUMS
-    </a>
-<a href="../setlist.html">
-     SETLIST
-    </a>
-<a href="../search.html">
-     SEARCH
-    </a>
-<a class="current" href="../members.html">
-     MEMBERS
-    </a>
-</nav>
-</header>
-<main>
-<p class="eyebrow">
-    02 / SUBJECT FILES / 02 / SOLO ARCHIVE
-   </p>
-<section class="hero">
-<div class="portrait">
-<img alt="LEE KNOW" src="../images/member/Lee Know.jpg"/>
-</div>
-<div>
-<p class="eyebrow">
-      STRAY KIDS / MEMBER FILE 02
-     </p>
-<h1 class="title">
-      LEE KNOW
-     </h1>
-<p class="kr">
-      리노
-     </p>
-<div class="detail">
-<div>
-<small>
-        PART ID
-       </small>
-<strong>
-        leeknow
-       </strong>
-</div>
-<div>
-<small>
-        PART COLOR
-       </small>
-<strong>
-<span class="dot">
-</span>
-        #00F7FF
-       </strong>
-</div>
-<div>
-<small>
-        ARCHIVED SOLO TRACKS
-       </small>
-<strong>03 FILES</strong>
-</div>
-</div>
-</div>
-</section>
-<section data-track-section="solo">
-<div class="section-head">
-<div>
-<p class="eyebrow">SOLO SONG DATABASE</p>
-<h2>
-       Solo Tracks
-      </h2>
-</div>
-<span class="count">03 FILES</span>
-</div>
-<div class="songs">
-<a class="song" href="../song/Youth.html">
-<span class="song-cover">
-<img alt="Youth ジャケット" loading="lazy" onerror='this.style.display="none"' src="../images/solo/Youth.jpg"/>
-<span aria-hidden="true" class="cover-fallback">
-        ♪
-       </span>
-</span>
-<span class="song-info">
-<small>SOLO TRACK / 01</small>
-<strong>
-        Youth
-       </strong>
-<span class="arrow">
-        VIEW LYRICS →
-       </span>
-</span>
-</a>
-<a class="song" href="../song/Limbo.html">
-<span class="song-cover">
-<img alt="Limbo ジャケット" loading="lazy" onerror='this.style.display="none"' src="../images/solo/Limbo.jpg"/>
-<span aria-hidden="true" class="cover-fallback">
-        ♪
-       </span>
-</span>
-<span class="song-info">
-<small>SOLO TRACK / 02</small>
-<strong>
-        Limbo
-       </strong>
-<span class="arrow">
-        VIEW LYRICS →
-       </span>
-</span>
-</a>
-<a class="song" href="../song/Love_me_or_Leave_me.html">
-<span class="song-cover">
-<img alt="Love me or Leave me ジャケット" loading="lazy" onerror='this.style.display="none"' src="../images/solo/Love_me_or_Leave_me.jpg"/>
-<span aria-hidden="true" class="cover-fallback">
-        ♪
-       </span>
-</span>
-<span class="song-info">
-<small>SOLO TRACK / 03</small>
-<strong>
-        Love me or Leave me(Cover)
-       </strong>
-<span class="arrow">
-        VIEW LYRICS →
-       </span>
-</span>
-</a>
-</div>
-</section><section class="track-section" data-track-section="unit"><div class="section-head"><div><p class="eyebrow">UNIT SONG DATABASE</p><h2>Unit Tracks</h2></div><span class="count">00 FILES</span></div><div class="songs"><div class="empty">NO UNIT TRACKS REGISTERED YET<br/><small>楽曲登録後にこちらへ追加されます。</small></div></div></section><section class="track-section" data-track-section="ost"><div class="section-head"><div><p class="eyebrow">OST SONG DATABASE</p><h2>OST Tracks</h2></div><span class="count">00 FILES</span></div><div class="songs"><div class="empty">NO OST TRACKS REGISTERED YET<br/><small>楽曲登録後にこちらへ追加されます。</small></div></div></section>
-<a class="back" href="../members.html#leeknow">
-    ← BACK TO MEMBERS
-   </a>
-</main>
-<footer>
-   LYRICRACHA / UNOFFICIAL FAN PROJECT
-  </footer>
-<script>document.querySelectorAll('[data-track-section]').forEach(section => {
-  const count = section.querySelectorAll('a.song').length;
-  const label = section.querySelector('.count');
-  if (label) label.textContent = String(count).padStart(2, '0') + ' FILES';
-  const empty = section.querySelector('.empty');
-  if (empty) empty.hidden = count > 0;
-});
-const soloCount = document.querySelector('[data-track-section="solo"]')?.querySelectorAll('a.song').length ?? 0;
-const heroCount = [...document.querySelectorAll('.detail > div')].find(item => item.querySelector('small')?.textContent.includes('ARCHIVED SOLO TRACKS'))?.querySelector('strong');
-if (heroCount) heroCount.textContent = String(soloCount).padStart(2, '0') + ' FILES';</script></body>
+  <head>
+    <meta charset="utf-8">
+    <meta content="width=device-width,initial-scale=1" name="viewport">
+    <title>LEE KNOW Solo Songs | LYRICRACHA</title>
+    <meta content="#08080a" name="theme-color">
+    <link href="../images/logo.png" rel="icon">
+    <link href="../css/member-solo.css" rel="stylesheet">
+    <style>
+          /* ABOUT MEMBER / CHEMISTRY FILES : LEE KNOW */
+          .member-extra { margin-top: 78px; }
+          .member-about-card { padding: clamp(22px, 4vw, 38px); border: 1px solid #38383e; border-left: 3px solid var(--accent); background: #111115; }
+          .member-about-card h3 { margin: 0 0 14px; font-size: clamp(21px, 3vw, 30px); }
+          .member-about-card p { margin: 0; color: #b9b9c3; font-size: 14px; line-height: 1.9; }
+          .member-about-meta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+          .member-about-meta span { border: 1px solid #42424a; padding: 8px 11px; color: var(--accent); font-size: 10px; font-weight: 800; letter-spacing: .08em; }
+          .chemistry-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+          .chemistry-card { --partner-color: #7F5391; padding: 24px; min-width: 0; border: 1px solid #3a3a40; background: linear-gradient(145deg, color-mix(in srgb, var(--accent) 10%, #111115), color-mix(in srgb, var(--partner-color) 10%, #111115)); }
+          .chemistry-photo { position: relative; aspect-ratio: 16 / 10; margin: -24px -24px 20px; overflow: hidden; background: linear-gradient(125deg, color-mix(in srgb, var(--accent) 25%, #101014), color-mix(in srgb, var(--partner-color) 25%, #101014)); }
+          .chemistry-photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
+          .chemistry-photo-placeholder { position: absolute; inset: 0; display: grid; place-items: center; color: #c4c4ce; font-size: 11px; font-weight: 800; letter-spacing: .16em; }
+          .chemistry-photo:has(img:not([hidden])) .chemistry-photo-placeholder { display: none; }
+          .chemistry-card-header { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; border-bottom: 1px solid #3a3a40; padding-bottom: 16px; }
+          .chemistry-card h3 { font-size: clamp(20px, 2.7vw, 28px); margin: 6px 0 0; overflow-wrap: anywhere; }
+          .chemistry-card .chemistry-index { color: var(--accent); font-size: 10px; font-weight: 800; letter-spacing: .14em; }
+          .chemistry-partners { color: #c6c6d0; font-size: 11px; font-weight: 800; text-align: left; line-height: 1.7; }
+          .chemistry-partners a { color: var(--partner-color); text-decoration: underline; text-underline-offset: 3px; }
+          .chemistry-field { padding-top: 16px; }
+          .chemistry-field strong { display: block; margin-bottom: 7px; color: var(--accent); font-size: 10px; letter-spacing: .12em; }
+          .chemistry-field p { margin: 0; color: #b9b9c3; font-size: 13px; line-height: 1.8; }
+          .chemistry-note { margin: 16px 0 0; color: #858590; font-size: 11px; line-height: 1.8; }
+          @media (max-width: 600px) { .member-extra { margin-top: 55px; } .chemistry-grid { grid-template-columns: 1fr; gap: 12px; } .chemistry-card { padding: 19px; } .chemistry-photo { margin: -19px -19px 18px; } }
+        </style>
+  </head>
+  <body style="--accent:#00F7FF">
+    <!-- ヘッダー -->
+    <header class="site-header">
+      <a class="logo" href="../index.html">LYRIC<span>RACHA</span></a>
+      <nav class="nav">
+        <a href="../index.html">HOME</a>
+        <a href="../about.html">ABOUT</a>
+        <a href="../news.html">NEWS</a>
+        <a href="../index.html#database">LYRICS</a>
+        <a href="../albums.html">ALBUMS</a>
+        <a href="../setlist.html">SETLIST</a>
+        <a href="../search.html">SEARCH</a>
+        <a class="current" href="../members.html">MEMBERS</a>
+      </nav>
+    </header>
+
+    <main>
+      <p class="eyebrow">02 / SUBJECT FILES / 02 / SOLO ARCHIVE</p>
+
+      <!-- ヒーロー -->
+      <section class="hero">
+        <div class="portrait">
+          <img alt="LEE KNOW" src="../images/member/Lee Know.jpg">
+        </div>
+        <div>
+          <p class="eyebrow">STRAY KIDS / MEMBER FILE 02</p>
+          <h1 class="title">LEE KNOW</h1>
+          <p class="kr">리노</p>
+          <div class="detail">
+            <div>
+              <small>PART ID</small>
+              <strong>leeknow</strong>
+            </div>
+            <div>
+              <small>PART COLOR</small>
+              <strong><span class="dot"></span>#00F7FF</strong>
+            </div>
+            <div>
+              <small>ARCHIVED SOLO TRACKS</small>
+              <strong>03 FILES</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SOLO TRACKS -->
+      <section data-track-section="solo">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">SOLO SONG DATABASE</p>
+            <h2>Solo Tracks</h2>
+          </div>
+          <span class="count">03 FILES</span>
+        </div>
+        <div class="songs">
+          <!-- YOUTH -->
+          <a class="song" href="../song/Youth.html">
+            <span class="song-cover">
+              <img
+                alt="Youth ジャケット"
+                loading="lazy"
+                onerror='this.style.display="none"'
+                src="../images/solo/Youth.jpg"
+              >
+              <span aria-hidden="true" class="cover-fallback">♪</span>
+            </span>
+            <span class="song-info">
+              <small>SOLO TRACK / 01</small>
+              <strong>Youth</strong>
+              <span class="arrow">VIEW LYRICS →</span>
+            </span>
+          </a>
+
+          <!-- LIMBO -->
+          <a class="song" href="../song/Limbo.html">
+            <span class="song-cover">
+              <img
+                alt="Limbo ジャケット"
+                loading="lazy"
+                onerror='this.style.display="none"'
+                src="../images/solo/Limbo.jpg"
+              >
+              <span aria-hidden="true" class="cover-fallback">♪</span>
+            </span>
+            <span class="song-info">
+              <small>SOLO TRACK / 02</small>
+              <strong>Limbo</strong>
+              <span class="arrow">VIEW LYRICS →</span>
+            </span>
+          </a>
+
+          <!-- LOVE ME OR LEAVE ME(COVER) -->
+          <a class="song" href="../song/Love_me_or_Leave_me.html">
+            <span class="song-cover">
+              <img
+                alt="Love me or Leave me ジャケット"
+                loading="lazy"
+                onerror='this.style.display="none"'
+                src="../images/solo/Love_me_or_Leave_me.jpg"
+              >
+              <span aria-hidden="true" class="cover-fallback">♪</span>
+            </span>
+            <span class="song-info">
+              <small>SOLO TRACK / 03</small>
+              <strong>Love me or Leave me(Cover)</strong>
+              <span class="arrow">VIEW LYRICS →</span>
+            </span>
+          </a>
+
+        </div>
+      </section>
+
+      <!-- UNIT TRACKS -->
+      <section class="track-section" data-track-section="unit">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">UNIT SONG DATABASE</p>
+            <h2>Unit Tracks</h2>
+          </div>
+          <span class="count">00 FILES</span>
+        </div>
+        <div class="songs">
+        <!-- START -->
+
+          <a class="song" href="../song/START.html">
+            <span class="song-cover">
+              <img
+                alt="START ジャケット"
+                loading="lazy"
+                onerror='this.style.display="none"'
+                src="../images/solo/START.jpg"
+              >
+              <span aria-hidden="true" class="cover-fallback">♪</span>
+            </span>
+            <span class="song-info">
+              <small>UNIT TRACK / 03</small>
+              <strong>START</strong>
+              <span class="unit-members">
+                <span class="unit-label">UNIT MEMBERS</span>
+                <span class="unit-names">
+                  LEE KNOW
+                  <span class="unit-cross">×</span>
+                  SEUNGMIN
+                  <span class="unit-cross">×</span>
+                  IN
+                </span>
+              </span>
+              <span class="arrow">VIEW LYRICS →</span>
+            </span>
+          </a>
+
+
+        <!-- CINEMA -->
+
+          <a class="song" href="../song/Cinema.html">
+            <span class="song-cover">
+              <img
+                alt="Cinema ジャケット"
+                loading="lazy"
+                onerror='this.style.display="none"'
+                src="../images/solo/Cinema.jpg"
+              >
+              <span aria-hidden="true" class="cover-fallback">♪</span>
+            </span>
+            <span class="song-info">
+              <small>UNIT TRACK / 03</small>
+              <strong>CINEMA</strong>
+              <span class="unit-members">
+                <span class="unit-label">UNIT MEMBERS</span>
+                <span class="unit-names">
+                  Felix
+                  <span class="unit-cross">×</span>
+                  LEE KNOW
+                  <span class="unit-cross">×</span>
+                  HYUNJIN
+                </span>
+              </span>
+              <span class="arrow">VIEW LYRICS →</span>
+            </span>
+          </a>
+
+
+        <!-- Want so BAD -->
+
+          <a class="song" href="../song/Want_so_BAD.html">
+            <span class="song-cover">
+              <img
+                alt="Want so BAD ジャケット"
+                loading="lazy"
+                onerror='this.style.display="none"'
+                src="../images/solo/Want_so_BAD.jpg"
+              >
+              <span aria-hidden="true" class="cover-fallback">♪</span>
+            </span>
+            <span class="song-info">
+              <small>UNIT TRACK / 03</small>
+              <strong>Want so BAD</strong>
+              <span class="unit-members">
+                <span class="unit-label">UNIT MEMBERS</span>
+                <span class="unit-names">
+                  LEE KNOW
+                  <span class="unit-cross">×</span>
+                  HAN
+                </span>
+              </span>
+              <span class="arrow">VIEW LYRICS →</span>
+            </span>
+          </a>
+
+
+        <!-- TASTE -->
+
+          <a class="song" href="../song/TASTE.html">
+            <span class="song-cover">
+              <img
+                alt="TASTE ジャケット"
+                loading="lazy"
+                onerror='this.style.display="none"'
+                src="../images/solo/TASTE.jpg"
+              >
+              <span aria-hidden="true" class="cover-fallback">♪</span>
+            </span>
+            <span class="song-info">
+              <small>UNIT TRACK / 03</small>
+              <strong>TASTE</strong>
+              <span class="unit-members">
+                <span class="unit-label">UNIT MEMBERS</span>
+                <span class="unit-names">
+                  Felix
+                  <span class="unit-cross">×</span>
+                  LEE KNOW
+                  <span class="unit-cross">×</span>
+                  HYUNJIN
+                </span>
+              </span>
+              <span class="arrow">VIEW LYRICS →</span>
+            </span>
+          </a>
+
+
+        <!-- WAITING FOR YOU -->
+
+          <a class="song" href="../song/Waiting_for_You.html">
+            <span class="song-cover">
+              <img
+                alt="Waiting for You ジャケット"
+                loading="lazy"
+                onerror='this.style.display="none"'
+                src="../images/solo/Waiting_For_Us.jpg"
+              >
+              <span aria-hidden="true" class="cover-fallback">♪</span>
+            </span>
+            <span class="song-info">
+              <small>UNIT TRACK / 03</small>
+              <strong>Waiting for You</strong>
+              <span class="unit-members">
+                <span class="unit-label">UNIT MEMBERS</span>
+                <span class="unit-names">
+                  BANG CHAN
+                  <span class="unit-cross">×</span>
+                  LEE KNOW
+                  <span class="unit-cross">×</span>
+                  SEUNGMIN
+                  <span class="unit-cross">×</span>
+                  I.N
+                </span>
+              </span>
+              <span class="arrow">VIEW LYRICS →</span>
+            </span>
+          </a>
+
+
+        <!-- SURFIN' -->
+
+          <a class="song" href="../song/Surfin.html">
+            <span class="song-cover">
+              <img
+                alt="Surfin' ジャケット"
+                loading="lazy"
+                onerror='this.style.display="none"'
+                src="../images/solo/Surfin.jpg"
+              >
+              <span aria-hidden="true" class="cover-fallback">♪</span>
+            </span>
+            <span class="song-info">
+              <small>UNIT TRACK / 03</small>
+              <strong>Surfin'</strong>
+              <span class="unit-members">
+                <span class="unit-label">UNIT MEMBERS</span>
+                <span class="unit-names">
+                  Felix
+                  <span class="unit-cross">×</span>
+                  LEE KNOW
+                  <span class="unit-cross">×</span>
+                  Changbin
+                </span>
+              </span>
+              <span class="arrow">VIEW LYRICS →</span>
+            </span>
+          </a>
+        
+        
+       <!-- DRIVE -->
+
+          <a class="song" href="../song/Drive.html">
+            <span class="song-cover">
+              <img
+                alt="Drive ジャケット"
+                loading="lazy"
+                onerror='this.style.display="none"'
+                src="../images/solo/Drive.jpg"
+              >
+              <span aria-hidden="true" class="cover-fallback">♪</span>
+            </span>
+            <span class="song-info">
+              <small>UNIT TRACK / 03</small>
+              <strong>Drive</strong>
+              <span class="unit-members">
+                <span class="unit-label">UNIT MEMBERS</span>
+                <span class="unit-names">
+                  BANG CHAN
+                  <span class="unit-cross">×</span>
+                  LEE KNOW
+                </span>
+              </span>
+              <span class="arrow">VIEW LYRICS →</span>
+            </span>
+          </a>
+
+        <!-- WOW -->
+
+          <a class="song" href="../song/WOW.html">
+            <span class="song-cover">
+              <img
+                alt="WOW ジャケット"
+                loading="lazy"
+                onerror='this.style.display="none"'
+                src="../images/solo/WOW.jpg"
+              >
+              <span aria-hidden="true" class="cover-fallback">♪</span>
+            </span>
+            <span class="song-info">
+              <small>UNIT TRACK / 03</small>
+              <strong>WOW</strong>
+              <span class="unit-members">
+                <span class="unit-label">UNIT MEMBERS</span>
+                <span class="unit-names">
+                  Felix
+                  <span class="unit-cross">×</span>
+                  LEE KNOW
+                  <span class="unit-cross">×</span>
+                  HYUNJIN
+                </span>
+              </span>
+              <span class="arrow">VIEW LYRICS →</span>
+            </span>
+          </a>
+
+        </div>
+      </section>
+
+      <!-- OST TRACKS -->
+      <section class="track-section" data-track-section="ost">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">OST SONG DATABASE</p>
+            <h2>OST Tracks</h2>
+          </div>
+          <span class="count">00 FILES</span>
+        </div>
+        <div class="songs">
+        <!-- START -->
+
+          <a class="song" href="../song/START.html">
+            <span class="song-cover">
+              <img
+                alt="START ジャケット"
+                loading="lazy"
+                onerror='this.style.display="none"'
+                src="../images/solo/START.jpg"
+              >
+              <span aria-hidden="true" class="cover-fallback">♪</span>
+            </span>
+            <span class="song-info">
+              <small>UNIT TRACK / 03</small>
+              <strong>START</strong>
+              <span class="unit-members">
+                <span class="unit-label">UNIT MEMBERS</span>
+                <span class="unit-names">
+                  LEE KNOW
+                  <span class="unit-cross">×</span>
+                  SEUNGMIN
+                  <span class="unit-cross">×</span>
+                  IN
+                </span>
+              </span>
+              <span class="arrow">VIEW LYRICS →</span>
+            </span>
+          </a>
+        </div>
+      </section>
+
+      <!-- ABOUT MEMBER -->
+      <section aria-labelledby="about-member-heading" class="member-extra" id="about-member">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">SUBJECT PROFILE / 02</p>
+            <h2 id="about-member-heading">About Member</h2>
+          </div>
+          <span class="count">MEMBER FILE</span>
+        </div>
+        <div class="member-about-card">
+          <h3>LEE KNOW <span class="kr">/ 리노</span></h3>
+          <p>人物紹介・魅力・印象的なエピソードをここに追加できます。</p>
+          <div class="member-about-meta">
+            <span>LEE KNOW</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- CHEMISTRY FILES -->
+      <section aria-labelledby="chemistry-heading" class="member-extra" id="chemistry-files">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">MEMBER RELATIONSHIP DATABASE</p>
+            <h2 id="chemistry-heading">Chemistry Files</h2>
+          </div>
+          <span class="count">07 DRAFT FILES</span>
+        </div>
+        <div class="chemistry-grid">
+          <!-- CHEMISTRY / 01 : BANG CHAN -->
+            <article class="chemistry-card" style="--partner-color:#b5b9ce;">
+            <div class="chemistry-photo">
+              <img
+                alt="リノとバンチャン"
+                loading="lazy"
+                onerror="this.hidden=true"
+                src="../images/chemistry/hyonra.jpg"
+              >
+              <span class="chemistry-photo-placeholder">
+                PHOTO / COMING SOON
+              </span>
+            </div>
+            <div class="chemistry-card-header">
+              <div>
+                <span class="chemistry-index">
+                  CHEMISTRY / 01
+                </span>
+                <h3>
+                  ケミ名：ヒョンラ
+                </h3>
+              </div>
+
+              <div class="chemistry-partners">
+                 LEE KNOW×
+
+                <a href="member-bangchan.html">
+                  BANG CHAN ↗
+                </a>
+              </div>
+            </div>
+            <div class="chemistry-field">
+              <strong>
+                NAME ORIGIN / 名前の由来
+              </strong>
+              <p>
+                韓国語で年上男性を指す「ヒョン（형）」と、ラインを意味する「ラ（라인 / Line）」を組み合わせた略称です。
+              </p>
+            </div>
+            <div class="chemistry-field">
+              <strong>
+                CHEMISTRY / 関係性・エピソード
+              </strong>
+              <p>
+                普段はマイペースでクールに見えるリノが、バンチャンの前では気ままな「次男・弟」のような一面を見せることがある点が魅力とされています
+                長兄ズとも呼ばれています。
+              </p>
+            </div>
+          </article>
+
+          <!-- CHEMISTRY / 02 : CHANGBIN -->
+          <article class="chemistry-card" style="--partner-color:#e51cff;">
+            <div class="chemistry-photo">
+              <img
+                alt="リノとチャンビン"
+                loading="lazy"
+                onerror="this.hidden=true"
+                src="../images/chemistry/bunnyracha.jpg"
+              >
+              <span class="chemistry-photo-placeholder">PHOTO / COMING SOON</span>
+            </div>
+            <div class="chemistry-card-header">
+              <div>
+                <span class="chemistry-index">CHEMISTRY / 02</span>
+                <h3>ケミ名：バニラチャ</h3>
+              </div>
+              <div class="chemistry-partners">
+                LEE KNOW × <a href="member-changbin.html">CHANGBIN ↗</a>
+              </div>
+            </div>
+            <div class="chemistry-field">
+              <strong>NAME ORIGIN / 名前の由来</strong>
+              <p>確認後に追加予定。</p>
+            </div>
+            <div class="chemistry-field">
+              <strong>CHEMISTRY / 関係性・エピソード</strong>
+              <p>確認後に追加予定。</p>
+            </div>
+          </article>
+
+          <!-- CHEMISTRY / 03 : HYUNJIN -->
+          <article class="chemistry-card" style="--partner-color:#ff0055;">
+            <div class="chemistry-photo">
+              <img
+                alt="リノとヒョンジン"
+                loading="lazy"
+                onerror="this.hidden=true"
+                src="../images/chemistry/airhura.jpg"
+                >
+              <span class="chemistry-photo-placeholder">PHOTO / COMING SOON</span>
+            </div>
+            <div class="chemistry-card-header">
+              <div>
+                <span class="chemistry-index">CHEMISTRY / 03</span>
+                <h3>ケミ名：エアフラ</h3>
+              </div>
+              <div class="chemistry-partners">
+                LEE KNOW × <a href="member-hyunjin.html">HYUNJIN ↗</a>
+              </div>
+            </div>
+            <div class="chemistry-field">
+              <strong>NAME ORIGIN / 名前の由来</strong>
+              <p>確認後に追加予定。</p>
+            </div>
+            <div class="chemistry-field">
+              <strong>CHEMISTRY / 関係性・エピソード</strong>
+              <p>確認後に追加予定。</p>
+            </div>
+          </article>
+
+          <!-- CHEMISTRY / 04 : HAN -->
+          <article class="chemistry-card" style="--partner-color:#7F5391;">
+            <div class="chemistry-photo">
+              <img
+                alt="リノとハン"
+                loading="lazy"
+                onerror="this.hidden=true"
+                src="../images/chemistry/miso.jpg"
+                >
+              <span class="chemistry-photo-placeholder">PHOTO / COMING SOON</span>
+            </div>
+            <div class="chemistry-card-header">
+              <div>
+                <span class="chemistry-index">CHEMISTRY / 04</span>
+                <h3>ケミ名：味噌</h3>
+              </div>
+              <div class="chemistry-partners">
+                LEE KNOW × <a href="member-han.html">HAN ↗</a>
+              </div>
+            </div>
+            <div class="chemistry-field">
+              <strong>NAME ORIGIN / 名前の由来</strong>
+              <p>確認後に追加予定。</p>
+            </div>
+            <div class="chemistry-field">
+              <strong>CHEMISTRY / 関係性・エピソード</strong>
+              <p>確認後に追加予定。</p>
+            </div>
+          </article>
+
+          <!-- CHEMISTRY / 05 : FELIX -->
+          <article class="chemistry-card" style="--partner-color:#FFEE00;">
+            <div class="chemistry-photo">
+              <img
+                alt="リノとフィリックス"
+                loading="lazy"
+                onerror="this.hidden=true"
+                src="../images/chemistry/nyan2.jpg"
+                >
+              <span class="chemistry-photo-placeholder">PHOTO / COMING SOON</span>
+            </div>
+            <div class="chemistry-card-header">
+              <div>
+                <span class="chemistry-index">CHEMISTRY / 05</span>
+                <h3>ケミ名：ニャンニャンラチャ</h3>
+              </div>
+              <div class="chemistry-partners">
+                LEE KNOW × <a href="member-felix.html">FELIX ↗</a>
+              </div>
+            </div>
+            <div class="chemistry-field">
+              <strong>NAME ORIGIN / 名前の由来</strong>
+              <p>確認後に追加予定。</p>
+            </div>
+            <div class="chemistry-field">
+              <strong>CHEMISTRY / 関係性・エピソード</strong>
+              <p>確認後に追加予定。</p>
+            </div>
+          </article>
+
+          <!-- CHEMISTRY / 06 : SEUNGMIN -->
+          <article class="chemistry-card" style="--partner-color:#00ffb3;">
+            <div class="chemistry-photo">
+              <img
+                alt="リノとスンミン"
+                loading="lazy"
+                onerror="this.hidden=true"
+                src="../images/chemistry/2min.jpg"
+                >
+              <span class="chemistry-photo-placeholder">PHOTO / COMING SOON</span>
+            </div>
+            <div class="chemistry-card-header">
+              <div>
+                <span class="chemistry-index">CHEMISTRY / 06</span>
+                <h3>ケミ名：離婚危機</h3>
+              </div>
+              <div class="chemistry-partners">
+                LEE KNOW × <a href="member-seungmin.html">SEUNGMIN ↗</a>
+              </div>
+            </div>
+            <div class="chemistry-field">
+              <strong>NAME ORIGIN / 名前の由来</strong>
+              <p>確認後に追加予定。</p>
+            </div>
+            <div class="chemistry-field">
+              <strong>CHEMISTRY / 関係性・エピソード</strong>
+              <p>確認後に追加予定。</p>
+            </div>
+          </article>
+
+          <!-- CHEMISTRY / 07 : I.N -->
+          <article class="chemistry-card" style="--partner-color:#ffa7b8;">
+            <div class="chemistry-photo">
+              <img
+                alt="リノとアイエン"
+                loading="lazy"
+                onerror="this.hidden=true"
+                src="../images/chemistry/ariran.jpg"
+                >
+              <span class="chemistry-photo-placeholder">PHOTO / COMING SOON</span>
+            </div>
+            <div class="chemistry-card-header">
+              <div>
+                <span class="chemistry-index">CHEMISTRY / 07</span>
+                <h3>ケミ名：アリラン</h3>
+              </div>
+              <div class="chemistry-partners">
+                LEE KNOW × <a href="member-in.html">I.N ↗</a>
+              </div>
+            </div>
+            <div class="chemistry-field">
+              <strong>NAME ORIGIN / 名前の由来</strong>
+              <p>確認後に追加予定。</p>
+            </div>
+            <div class="chemistry-field">
+              <strong>CHEMISTRY / 関係性・エピソード</strong>
+              <p>確認後に追加予定。</p>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <a class="back" href="../members.html#leeknow">← BACK TO MEMBERS</a>
+    </main>
+
+    <footer>LYRICRACHA / UNOFFICIAL FAN PROJECT</footer>
+
+    <script>
+      document.querySelectorAll('[data-track-section]').forEach(section => {
+        const count = section.querySelectorAll('a.song').length;
+        const label = section.querySelector('.count');
+        if (label) label.textContent = String(count).padStart(2, '0') + ' FILES';
+        const empty = section.querySelector('.empty');
+        if (empty) empty.hidden = count > 0;
+      });
+      const soloCount = document.querySelector('[data-track-section="solo"]')?.querySelectorAll('a.song').length ?? 0;
+      const heroCount = [...document.querySelectorAll('.detail > div')].find(item => item.querySelector('small')?.textContent.includes('ARCHIVED SOLO TRACKS'))?.querySelector('strong');
+      if (heroCount) heroCount.textContent = String(soloCount).padStart(2, '0') + ' FILES';
+    </script>
+  </body>
 </html>
