@@ -934,7 +934,7 @@ const songs = [
     date: "2026.11.10",
     release: "2026.11.25",
     url: "song/SUIATSU.html",
-    image: "images/albums/SUIATSU.jpg",
+    image: "images/song/SUIATSU_BC.jpg",
     category: "latest",
     members: [
       "Bang Chan",
@@ -947,6 +947,73 @@ const songs = [
       "I.N"
     ]
   },
+
+  {
+    id: "TEMPLE",
+    title: "TEMPLE",
+    album: "SUIATSU",
+    type: "Original Song",
+    date: "2026.11.10",
+    release: "2026.11.25",
+    url: "song/TEMPLE.html",
+    image: "images/song/SUIATSU_LK.jpg",
+    category: "latest",
+    members: [
+      "Bang Chan",
+      "Lee Know",
+      "Changbin",
+      "Hyunjin",
+      "HAN",
+      "Felix",
+      "Seungmin",
+      "I.N"
+    ]
+  },
+
+{
+    id: "Lonely_Night",
+    title: "Lonely Night",
+    album: "SUIATSU",
+    type: "Original Song",
+    date: "2026.11.10",
+    release: "2026.11.25",
+    url: "song/Lonely_Night.html",
+    image: "images/song/SUIATSU_CB.jpg",
+    category: "latest",
+    members: [
+      "Bang Chan",
+      "Lee Know",
+      "Changbin",
+      "Hyunjin",
+      "HAN",
+      "Felix",
+      "Seungmin",
+      "I.N"
+    ]
+  },
+
+  {
+    id: "LAST_TAKE",
+    title: "LAST_TAKE",
+    album: "SUIATSU",
+    type: "Original Song",
+    date: "2026.11.10",
+    release: "2026.11.25",
+    url: "song/LAST_TAKE.html",
+    image: "images/song/SUIATSU_HJ.jpg",
+    category: "latest",
+    members: [
+      "Bang Chan",
+      "Lee Know",
+      "Changbin",
+      "Hyunjin",
+      "HAN",
+      "Felix",
+      "Seungmin",
+      "I.N"
+    ]
+  },
+
 
     {
     id: "Battle Ground",
