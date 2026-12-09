@@ -1,0 +1,110 @@
+/* LYRICRACHA / SONG INDIVIDUAL THEMES
+   Load after editorial-permanent.css and no-audio.css. */
+body[data-album="hollow"] {
+  --hollow-bg: #10150f;
+  --hollow-panel: #20271c;
+  --hollow-gold: #d9bc82;
+  --hollow-cream: #f8f3e7;
+  --hollow-border: rgba(217, 188, 130, .38);
+  background: radial-gradient(ellipse at 15% 10%, #30372a, transparent 48%), #10150f;
+}
+body[data-album="hollow"] .song-hero {
+  background: #10150f;
+}
+body[data-album="hollow"] .song-hero-background img {
+  filter: blur(28px) saturate(.85);
+  opacity: .55;
+}
+body[data-album="hollow"] .song-hero-overlay {
+  background: linear-gradient(90deg, rgba(16,21,15,.35), rgba(16,21,15,.82)), linear-gradient(0deg,#10150f,transparent 75%) !important;
+}
+body[data-album="hollow"] .song-cover-panel {
+  background: linear-gradient(145deg,#30372a,#171c16) !important;
+  border: 1px solid var(--hollow-border) !important;
+  box-shadow: 0 0 35px rgba(217,188,130,.12), 0 24px 60px #080b07 !important;
+  transform: none;
+}
+body[data-album="hollow"] .song-cover-panel::before { display: none; }
+body[data-album="hollow"] .cover-frame .corner {
+  display: block !important;
+  border-color: var(--hollow-gold) !important;
+}
+body[data-album="hollow"] .song-main-data::before,
+body[data-album="hollow"] .active-status,
+body[data-album="hollow"] .section-label p,
+body[data-album="hollow"] .lyrics-header p,
+body[data-album="hollow"] .loader-code,
+body[data-album="hollow"] .song-main-data > .song-hero-number {
+  color: var(--hollow-gold) !important;
+}
+body[data-album="hollow"] .song-eyebrow {
+  background: linear-gradient(110deg,#b69a62,#e8d4a8) !important;
+  color: #171c16 !important;
+  transform: none;
+}
+body[data-album="hollow"] .song-tag {
+  color: var(--hollow-gold) !important;
+  background: rgba(217,188,130,.08) !important;
+  border-color: var(--hollow-border) !important;
+}
+body[data-album="hollow"] .song-main-data .song-title,
+body[data-album="hollow"] .section-label h2,
+body[data-album="hollow"] .lyrics-header h2 {
+  font-family: Georgia,"Times New Roman",serif !important;
+  font-weight: 400 !important;
+  font-style: italic !important;
+  text-transform: none !important;
+  color: var(--hollow-cream) !important;
+  text-shadow: 0 0 28px rgba(217,188,130,.2) !important;
+  letter-spacing: -.04em !important;
+}
+body[data-album="hollow"] .song-main-data .song-title {
+  font-size: clamp(42px,7vw,96px) !important;
+}
+body[data-album="hollow"] .song-data-table { border-top-color: var(--hollow-gold) !important; }
+body[data-album="hollow"] .member-file-section {
+  background: linear-gradient(135deg,#242b20,#10150f) !important;
+  border-top-color: var(--hollow-gold) !important;
+}
+body[data-album="hollow"] .member-file-section::before {
+  color: var(--hollow-gold);
+  opacity: .07;
+  content: "✧";
+}
+/* Only ALL is themed; individual member controls retain their own colors. */
+body[data-album="hollow"] .member-filter-button[data-member="all"].active,
+body[data-album="hollow"] .view-button.active,
+body[data-album="hollow"] .view-button:hover,
+body[data-album="hollow"] .song-page-top {
+  background: var(--hollow-gold) !important;
+  border-color: var(--hollow-gold) !important;
+  color: #171c16 !important;
+}
+body[data-album="hollow"] .lyrics-console {
+  background: #111310 !important;
+  border-color: var(--hollow-border) !important;
+}
+body[data-album="hollow"] .lyrics-console-top,
+body[data-album="hollow"] .lyrics-console-bottom {
+  background: #20271c !important;
+  border-color: var(--hollow-border) !important;
+}
+body[data-album="hollow"] .song-grid-background,
+body[data-album="hollow"] .song-scanlines { opacity: .015 !important; }
+body[data-album="hollow"] .song-pointer-glow {
+  background: radial-gradient(circle,rgba(217,188,130,.12),transparent 68%);
+}
+body[data-album="hollow"] .file-loader {
+  background: radial-gradient(ellipse at center,#30372a,#10150f 75%) !important;
+}
+body[data-album="hollow"] .loader-bar span {
+  background: var(--hollow-gold) !important;
+  box-shadow: 0 0 18px rgba(217,188,130,.5);
+}
+body[data-album="hollow"] .song-footer { background: #0b100a !important; }
+@media (max-width: 760px) {
+  body[data-album="hollow"] .song-main-data .song-title { font-size: clamp(40px,12vw,72px) !important; }
+  body[data-album="hollow"] .song-hero-overlay {
+    background: linear-gradient(0deg,#10150f,rgba(16,21,15,.35)) !important;
+  }
+}

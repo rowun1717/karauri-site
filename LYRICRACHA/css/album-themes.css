@@ -1,0 +1,307 @@
+
+/* ========================================
+   LYRICRACHA
+   ALBUM INDIVIDUAL THEMES
+======================================== */
+
+
+/* ========================================
+   HOLLOW
+   深緑 × シャンパンゴールド × 幻想
+======================================== */
+
+body[data-album="hollow"] {
+  --album-black: #10150f;
+  --album-black-soft: #171c16;
+  --album-panel: #20271c;
+  --album-panel-light: #30372a;
+
+  --album-white: #f8f3e7;
+  --album-gray: #bdb9a8;
+  --album-gray-dark: #969783;
+
+  --album-pink: #d9bc82;
+  --album-pink-dark: #80643c;
+  --album-pink-soft: rgba(217, 188, 130, 0.12);
+
+  --album-border: rgba(217, 188, 130, 0.18);
+  --album-border-pink: rgba(217, 188, 130, 0.48);
+
+  background:
+    radial-gradient(
+      ellipse at 15% 10%,
+      rgba(115, 139, 84, 0.18),
+      transparent 45%
+    ),
+    radial-gradient(
+      ellipse at 90% 40%,
+      rgba(217, 188, 130, 0.08),
+      transparent 50%
+    ),
+    #10150f;
+}
+
+
+/* ローディング */
+
+body[data-album="hollow"] .album-loader {
+  background:
+    radial-gradient(
+      ellipse at center,
+      #30372a,
+      #10150f 75%
+    );
+}
+
+body[data-album="hollow"] .album-loader-bar span {
+  box-shadow: 0 0 20px rgba(217, 188, 130, 0.7);
+}
+
+
+/* ヒーロー背景 */
+
+body[data-album="hollow"] .album-hero {
+  isolation: isolate;
+}
+
+body[data-album="hollow"] .album-hero-background img {
+  filter: blur(30px) saturate(0.85);
+  opacity: 0.55;
+  transform: scale(1.15);
+}
+
+body[data-album="hollow"] .album-hero-overlay {
+  background:
+    linear-gradient(
+      90deg,
+      rgba(16, 21, 15, 0.45),
+      rgba(16, 21, 15, 0.78)
+    ),
+    linear-gradient(
+      to bottom,
+      transparent 30%,
+      #10150f 100%
+    );
+}
+
+
+/* ジャケット */
+
+body[data-album="hollow"] .album-cover-panel {
+  padding: 20px;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(217, 188, 130, 0.12),
+      rgba(32, 39, 28, 0.65)
+    );
+
+  border: 1px solid rgba(217, 188, 130, 0.4);
+
+  box-shadow:
+    0 0 45px rgba(217, 188, 130, 0.09),
+    0 30px 70px rgba(0, 0, 0, 0.45);
+
+  border-radius: 4px;
+}
+
+body[data-album="hollow"] .album-cover-panel::before {
+  box-shadow: 0 0 18px rgba(217, 188, 130, 0.7);
+}
+
+body[data-album="hollow"] .album-cover-scan {
+  display: none;
+}
+
+body[data-album="hollow"] .frame-corner {
+  opacity: 0.65;
+}
+
+
+/* タイトル */
+
+body[data-album="hollow"] .album-title {
+  color: #f8f3e7;
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-weight: 400;
+  font-style: italic;
+  letter-spacing: -0.055em;
+  line-height: 1;
+
+  text-shadow:
+    0 0 35px rgba(217, 188, 130, 0.25);
+}
+
+body[data-album="hollow"] .album-artist {
+  color: #d9bc82;
+}
+
+body[data-album="hollow"] .album-tag-active {
+  color: #171c16;
+  background: #d9bc82;
+}
+
+body[data-album="hollow"] .album-data-table {
+  background: rgba(16, 21, 15, 0.35);
+}
+
+body[data-album="hollow"] .album-data-table dt {
+  color: #bdb9a8;
+}
+
+
+/* ボタン */
+
+body[data-album="hollow"] .album-access-button {
+  color: #171c16;
+
+  background:
+    linear-gradient(
+      110deg,
+      #b69a62,
+      #e8d4a8
+    );
+
+  border: 1px solid #d9bc82;
+}
+
+body[data-album="hollow"] .album-access-button:hover {
+  box-shadow: 0 10px 35px rgba(217, 188, 130, 0.25);
+}
+
+body[data-album="hollow"] .track-filter-button.active,
+body[data-album="hollow"] .track-filter-button:hover,
+body[data-album="hollow"] .track-open-button:hover,
+body[data-album="hollow"] .track-tag-ready {
+  color: #171c16;
+  background: #d9bc82;
+}
+
+
+/* セクションタイトル */
+
+body[data-album="hollow"] .album-section-heading h2 {
+  color: #f8f3e7;
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-weight: 400;
+  letter-spacing: -0.04em;
+}
+
+body[data-album="hollow"] .album-section-status {
+  color: #bdb9a8;
+}
+
+
+/* アルバム情報 */
+
+body[data-album="hollow"] .album-information-card {
+  background:
+    linear-gradient(
+      145deg,
+      rgba(217, 188, 130, 0.07),
+      rgba(32, 39, 28, 0.45)
+    );
+}
+
+
+/* トラックカード */
+
+body[data-album="hollow"] .track-card {
+  background:
+    linear-gradient(
+      90deg,
+      rgba(217, 188, 130, 0.08),
+      rgba(32, 39, 28, 0.45)
+    );
+}
+
+body[data-album="hollow"] .track-card:hover {
+  background:
+    linear-gradient(
+      90deg,
+      rgba(217, 188, 130, 0.15),
+      rgba(32, 39, 28, 0.65)
+    );
+
+  box-shadow:
+    0 10px 30px rgba(217, 188, 130, 0.08)
+    !important;
+}
+
+body[data-album="hollow"] .track-card::before {
+  box-shadow: 0 0 16px rgba(217, 188, 130, 0.5);
+}
+
+body[data-album="hollow"] .track-main h3 {
+  color: #f8f3e7;
+  text-shadow: none !important;
+}
+
+
+/* 背景演出 */
+
+body[data-album="hollow"] .album-grid-background,
+body[data-album="hollow"] .album-scanlines {
+  opacity: 0.015;
+}
+
+body[data-album="hollow"] .album-pointer-glow {
+  background:
+    radial-gradient(
+      circle,
+      rgba(217, 188, 130, 0.12),
+      transparent 68%
+    );
+}
+
+
+/* 戻るボタン */
+
+body[data-album="hollow"] .album-back-section {
+  background:
+    linear-gradient(
+      120deg,
+      rgba(217, 188, 130, 0.12),
+      rgba(32, 39, 28, 0.4)
+    );
+}
+
+
+/* フッター */
+
+body[data-album="hollow"] .album-footer {
+  background: #0b100a;
+}
+
+
+/* スマートフォン */
+
+@media (max-width: 720px) {
+  body[data-album="hollow"] .album-title {
+    font-size: clamp(58px, 19vw, 100px);
+  }
+
+  body[data-album="hollow"] .album-cover-panel {
+    padding: 15px;
+  }
+
+  body[data-album="hollow"] .album-hero-overlay {
+    background:
+      linear-gradient(
+        to bottom,
+        rgba(16, 21, 15, 0.25),
+        #10150f 90%
+      );
+  }
+}
