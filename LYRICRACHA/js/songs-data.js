@@ -747,7 +747,6 @@ const SONGS_DATA = [
     track: null,
   },
 
-  // ===== Parade =====
   {
     id: "parade",
     title: "Parade",
@@ -779,7 +778,6 @@ const SONGS_DATA = [
     track: null,
   },
 
-  // ===== FATE =====
   {
     id: "fate",
     title: "宿命",
