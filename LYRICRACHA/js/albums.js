@@ -31,7 +31,7 @@ const albums = [
     url:
       "albums/SUIATSU.html",
       available: true,
-    registeredTracks: 1,
+    registeredTracks: 4,
     totalTracks: 7
   },
 
@@ -131,7 +131,7 @@ const albums = [
   url:
       "albums/Do It.html",
       available: true,
-    registeredTracks: 3,
+    registeredTracks: 4,
     totalTracks: 5
   },
 
@@ -146,7 +146,7 @@ const albums = [
   url:
       "albums/KARMA.html",
       available: true,
-    registeredTracks: 0,
+    registeredTracks: 7,
     totalTracks: 11
   },
 
@@ -158,8 +158,8 @@ const albums = [
     image:
       "images/albums/Hollow.jpg",
      /* ページ未作成 */
-  url: "",
-  available: false,
+  url: "albums/Hollow.html",
+  available: true,
     registeredTracks: 0,
     totalTracks: 5
   },

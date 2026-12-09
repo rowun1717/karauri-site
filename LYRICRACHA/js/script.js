@@ -7,7 +7,97 @@
 
 const songs = [
 
-{
+  // ===== SUIATSU =====
+  {
+    id: "SUIATSU",
+    title: "SUIATSU",
+    album: "SUIATSU",
+    type: "Original Song",
+    date: "2026.11.10",
+    release: "2026.11.25",
+    url: "song/SUIATSU.html",
+    image: "images/song/SUIATSU_BC.jpg",
+    category: "latest",
+    members: [
+      "Bang Chan",
+      "Lee Know",
+      "Changbin",
+      "Hyunjin",
+      "HAN",
+      "Felix",
+      "Seungmin",
+      "I.N"
+    ]
+  },
+
+  {
+    id: "TEMPLE",
+    title: "TEMPLE",
+    album: "SUIATSU",
+    type: "Original Song",
+    date: "2026.11.10",
+    release: "2026.11.25",
+    url: "song/TEMPLE.html",
+    image: "images/song/SUIATSU_LK.jpg",
+    category: "latest",
+    members: [
+      "Bang Chan",
+      "Lee Know",
+      "Changbin",
+      "Hyunjin",
+      "HAN",
+      "Felix",
+      "Seungmin",
+      "I.N"
+    ]
+  },
+
+  {
+    id: "Lonely_Night",
+    title: "Lonely Night",
+    album: "SUIATSU",
+    type: "Original Song",
+    date: "2026.11.10",
+    release: "2026.11.25",
+    url: "song/Lonely_Night.html",
+    image: "images/song/SUIATSU_CB.jpg",
+    category: "latest",
+    members: [
+      "Bang Chan",
+      "Lee Know",
+      "Changbin",
+      "Hyunjin",
+      "HAN",
+      "Felix",
+      "Seungmin",
+      "I.N"
+    ]
+  },
+
+  {
+    id: "LAST_TAKE",
+    title: "LAST_TAKE",
+    album: "SUIATSU",
+    type: "Original Song",
+    date: "2026.11.10",
+    release: "2026.11.25",
+    url: "song/LAST_TAKE.html",
+    image: "images/song/SUIATSU_HJ.jpg",
+    category: "latest",
+    members: [
+      "Bang Chan",
+      "Lee Know",
+      "Changbin",
+      "Hyunjin",
+      "HAN",
+      "Felix",
+      "Seungmin",
+      "I.N"
+    ]
+  },
+
+  // ===== THIS & THAT =====
+  {
     title: "THIS & THAT",
     album: "THIS & THAT",
     type: "Original Song",
@@ -91,7 +181,7 @@ const songs = [
     ]
   },
 
-    {
+  {
     title: "Way Out",
     album: "THIS & THAT",
     type: "Original Song",
@@ -112,8 +202,7 @@ const songs = [
     ]
   },
 
-
-    {
+  {
     title: "Back Then",
     album: "THIS & THAT",
     type: "Original Song",
@@ -134,17 +223,226 @@ const songs = [
     ]
   },
 
+  // ===== SKZ-REPLAY 2026 Pt.1 =====
+  {
+    id: "Roman Empire",
+    title: "Roman Empire",
+    album: "SKZ-REPLAY 2026 Pt.1",
+    type: "Original Song",
+    date: "2026.11.10",
+    release: "2025.11.03",
+    url: "song/Roman_Empire.html",
+    image: "images/song/Roman_Empire.jpg",
+    karaoke: ["JOYSOUND","DAM"],
+    category: "latest",
+    members: [
+      "Bang Chan",
+    ]
+  },
 
   {
-    title: "MANIAC",
-    album: "ODDINARY",
+    id: "LOVER",
+    title: "LOVER",
+    album: "SKZ-REPLAY 2026 Pt.1",
     type: "Original Song",
-    date: "2026.06.12",
-    release: "2022.03.18",
-    url: "song/MANIAC.html",
-    image: "images/song/MANIAC.jpg",
-    karaoke: ["JOYSOUND", "DAM"],
+    date: "2026.11.10",
+    release: "2026.03.20",
+    url: "song/LOVER.html",
+    image: "images/song/LOVER.jpg",
+    karaoke: ["JOYSOUND","DAM"],
     category: "latest",
+    members: [
+      "Hyunjin"
+    ]
+  },
+
+  {
+    id: "Raining Stars",
+    title: "Raining Stars",
+    album: "SKZ-REPLAY 2026 Pt.1",
+    type: "Original Song",
+    date: "2026.11.10",
+    release: "2025.12.27",
+    url: "song/raining stars.html",
+    image: "images/song/raining_stars.jpg",
+    karaoke: ["JOYSOUND","DAM"],
+    category: "latest",
+    members: [
+      "HAN"
+    ]
+  },
+
+  {
+    id: "The Little Things",
+    title: "The Little Things",
+    album: "SKZ-REPLAY 2026 Pt.1",
+    type: "Original Song",
+    date: "2026.11.10",
+    release: "2026.03.07",
+    url: "song/The_Little_Things.html",
+    image: "images/song/The Little Things.jpg",
+    karaoke: ["JOYSOUND","DAM"],
+    category: "latest",
+    members: [
+      "I.N",
+    ]
+  },
+
+  {
+    id: "Goodbye",
+    title: "Goodbye",
+    album: "SKZ-REPLAY 2026 Pt.1",
+    type: "Original Song",
+    date: "2026.11.10",
+    release: "2025.07.06",
+    url: "song/Goodbye.html",
+    image: "images/song/GOODBYE.jpg",
+    karaoke: ["JOYSOUND","DAM"],
+    category: "latest",
+    members: [
+      "Seungmin"
+    ]
+  },
+
+  {
+    id: "Still Here",
+    title: "Still Here",
+    album: "SKZ-REPLAY 2026 Pt.1",
+    type: "Original Song",
+    date: "2026.11.10",
+    release: "2026.01.28",
+    url: "song/still here.html",
+    image: "images/song/Still_Here.jpg",
+    karaoke: ["JOYSOUND","DAM"],
+    category: "latest",
+    members: [
+      "Seungmin"
+    ]
+  },
+
+  {
+    id: "Into the Current",
+    title: "Into the Current",
+    album: "SKZ-REPLAY 2026 Pt.1",
+    type: "Original Song",
+    date: "2026.11.10",
+    release: "2026.05.02",
+    url: "song/into_the_Current.html",
+    image: "images/song/Into_The_Current.jpg",
+    karaoke: ["JOYSOUND","DAM"],
+    category: "latest",
+    members: [
+      "Seungmin"
+    ]
+  },
+
+  {
+    id: "MIC & BRUSH",
+    title: "MIC & BRUSH",
+    album: "SKZ-REPLAY 2026 Pt.1",
+    type: "Original Song",
+    date: "2026.11.10",
+    release: "2026.05.02",
+    url: "song/MIC_&_BRUSH.html",
+    image: "images/song/MIC_BRUSH.jpg",
+    karaoke: ["JOYSOUND","DAM"],
+    category: "latest",
+    members: [
+      "HYUNJIN"
+    ]
+  },
+
+  {
+    id: "PERFUME",
+    title: "PERFUME",
+    album: "SKZ-REPLAY 2026 Pt.1",
+    type: "Original Song",
+    date: "2026.11.10",
+    release: "2026.05.02",
+    url: "song/PERFUME.html",
+    image: "images/albums/SKZ-REPLAY1.jpg",
+    karaoke: ["JOYSOUND","DAM"],
+    category: "latest",
+    members: [
+      "Seungmin"
+    ]
+  },
+
+  {
+    id: "BABY",
+    title: "BABY",
+    album: "SKZ-REPLAY 2026 Pt.1",
+    type: "Original Song",
+    date: "2026.11.10",
+    release: "2026.08.01",
+    url: "song/BABY.html",
+    image: "images/albums/SKZ-REPLAY1.jpg",
+    karaoke: ["JOYSOUND","DAM"],
+    category: "latest",
+    members: [
+      "BANG CHAN"
+    ]
+  },
+
+  {
+    id: "Don’t Say",
+    title: "Don’t Say",
+    album: "SKZ-REPLAY 2026 Pt.1",
+    type: "Original Song",
+    date: "2026.11.10",
+    release: "2026.08.01",
+    url: "song/Dont_Say.html",
+    image: "images/song/Don't_Say.jpg",
+    karaoke: ["JOYSOUND","DAM"],
+    category: "latest",
+    members: [
+      "HAN"
+    ]
+  },
+
+  {
+    id: "My Name",
+    title: "My Name",
+    album: "SKZ-REPLAY 2026 Pt.1",
+    type: "Original Song",
+    date: "2026.11.10",
+    release: "2026.08.01",
+    url: "song/My_Name.html",
+    image: "images/albums/SKZ-REPLAY1.jpg",
+    karaoke: ["JOYSOUND","DAM"],
+    category: "latest",
+    members: [
+      "CHANGBIN"
+    ]
+  },
+
+  {
+    id: "REV IT UP",
+    title: "REV IT UP",
+    album: "SKZ-REPLAY 2026 Pt.1",
+    type: "Original Song",
+    date: "2026.11.10",
+    release: "2026.08.01",
+    url: "song/REV_IT_UP.html",
+    image: "images/albums/SKZ-REPLAY1.jpg",
+    karaoke: ["JOYSOUND","DAM"],
+    category: "latest",
+    members: [
+      "FELIX"
+    ]
+  },
+
+  {
+    id: "Battle Ground",
+    title: "Battle Ground",
+    album: "SKZ-REPLAY 2026 Pt.1",
+    type: "Original Song",
+    date: "2026.11.10",
+    release: "2023.02.22",
+    url: "song/Battle Ground.html",
+    image: "images/albums/SKZ-REPLAY1.jpg",
+    category: "latest",
+    karaoke: ["JOYSOUND","DAM"],
     members: [
       "Bang Chan",
       "Lee Know",
@@ -157,6 +455,7 @@ const songs = [
     ]
   },
 
+  // ===== RUN IT =====
   {
     title: "RUN IT",
     album: "RUN IT",
@@ -179,6 +478,24 @@ const songs = [
     ]
   },
 
+  // ===== back to life =====
+  {
+    title: "back to life",
+    album: "back to life",
+    type: "Solo Song",
+    date: "2026.06.29",
+    release: "2026.06.11",
+    url: "song/backtolife.html",
+    image: "images/albums/back to life.jpg",
+    karaoke: ["JOYSOUND"],
+    category: "unit",
+    members: [
+      "HAN",
+      "ハン"
+    ]
+  },
+
+  // ===== STAY =====
   {
     title: "STAY",
     album: "STAY",
@@ -201,6 +518,7 @@ const songs = [
     ]
   },
 
+  // ===== Endless Sun =====
   {
     title: "Endless Sun",
     album: "Endless Sun",
@@ -223,6 +541,7 @@ const songs = [
     ]
   },
 
+  // ===== Do It =====
   {
     title: "Do It",
     album: "Do It",
@@ -311,17 +630,366 @@ const songs = [
     ]
   },
 
+  // ===== KARMA =====
+  {
+    id: "BLEEP",
+    title: "BLEEP",
+    album: "KARMA",
+    type: "Original Song",
+    date: "2026.08.29",
+    release: "2025.08.22",
+    url: "song/BLEEP.html",
+    image: "images/albums/KARMA.png",
+    category: "latest",
+    karaoke: ["JOYSOUND","DAM"],
+    members: [
+      "Bang Chan",
+      "Lee Know",
+      "Changbin",
+      "Hyunjin",
+      "HAN",
+      "Felix",
+      "Seungmin",
+      "I.N"
+    ]
+  },
 
   {
-    title: "I Like It",
+    id: "CEREMONY",
+    title: "CEREMONY",
+    album: "KARMA",
+    type: "Original Song",
+    date: "2026.08.29",
+    release: "2025.08.22",
+    url: "song/CEREMONY.html",
+    image: "images/song/CEREMONY.jpg",
+    category: "latest",
+    karaoke: ["JOYSOUND","DAM"],
+    members: [
+      "Bang Chan",
+      "Lee Know",
+      "Changbin",
+      "Hyunjin",
+      "HAN",
+      "Felix",
+      "Seungmin",
+      "I.N"
+    ]
+  },
+
+  {
+    id: "CREED",
+    title: "CREED",
+    album: "KARMA",
+    type: "Original Song",
+    date: "2026.08.26",
+    release: "2025.08.22",
+    url: "song/CREED.html",
+    image: "images/albums/KARMA.png",
+    category: "latest",
+    karaoke: ["JOYSOUND","DAM"],
+    members: [
+      "Bang Chan",
+      "Lee Know",
+      "Changbin",
+      "Hyunjin",
+      "HAN",
+      "Felix",
+      "Seungmin",
+      "I.N"
+    ]
+  },
+
+  {
+    id: "MESS",
+    title: "MESS",
+    album: "KARMA",
+    type: "Original Song",
+    date: "2026.08.26",
+    release: "2025.08.22",
+    url: "song/MESS.html",
+    image: "images/albums/KARMA.png",
+    category: "latest",
+    karaoke: ["JOYSOUND","DAM"],
+    members: [
+      "Bang Chan",
+      "Lee Know",
+      "Changbin",
+      "Hyunjin",
+      "HAN",
+      "Felix",
+      "Seungmin",
+      "I.N"
+    ]
+  },
+
+  {
+    id: "InMyHead",
+    title: "In My Head",
+    album: "KARMA",
+    type: "Original Song",
+    date: "2026.08.26",
+    release: "2025.08.22",
+    url: "song/InMyHead.html",
+    image: "images/albums/KARMA.png",
+    category: "latest",
+    karaoke: ["JOYSOUND","DAM"],
+    members: [
+      "Bang Chan",
+      "Lee Know",
+      "Changbin",
+      "Hyunjin",
+      "HAN",
+      "Felix",
+      "Seungmin",
+      "I.N"
+    ]
+  },
+
+  {
+    id: "half-time",
+    title: "Half Time",
+    album: "KARMA",
+    type: "Original Song",
+    date: "2026.08.26",
+    release: "2025.08.22",
+    url: "song/Half_Time.html",
+    image: "images/albums/KARMA.png",
+    category: "latest",
+    karaoke: ["JOYSOUND","DAM"],
+    members: [
+      "Bang Chan",
+      "Lee Know",
+      "Changbin",
+      "Hyunjin",
+      "HAN",
+      "Felix",
+      "Seungmin",
+      "I.N"
+    ]
+  },
+
+  {
+    id: "Phoenix",
+    title: "Phoenix",
+    album: "KARMA",
+    type: "Original Song",
+    date: "2026.09.06",
+    release: "2025.08.22",
+    url: "song/Phoenix.html",
+    image: "images/albums/KARMA.png",
+    category: "latest",
+    karaoke: ["JOYSOUND","DAM"],
+    members: [
+      "Bang Chan",
+      "Lee Know",
+      "Changbin",
+      "Hyunjin",
+      "HAN",
+      "Felix",
+      "Seungmin",
+      "I.N",
+    ]
+  },
+
+  {
+    id: "ghost",
+    title: "Ghost",
+    album: "KARMA",
+    type: "Original Song",
+    date: "2026.08.26",
+    release: "2025.08.22",
+    url: "song/Ghost.html",
+    image: "images/albums/KARMA.png",
+    category: "latest",
+    karaoke: ["JOYSOUND","DAM"],
+    members: [
+      "Bang Chan",
+      "Lee Know",
+      "Changbin",
+      "Hyunjin",
+      "HAN",
+      "Felix",
+      "Seungmin",
+      "I.N"
+    ]
+  },
+
+  {
+    id: "0801",
+    title: "0801",
+    album: "KARMA",
+    type: "Original Song",
+    date: "2026.08.26",
+    release: "2025.08.22",
+    url: "song/0801.html",
+    image: "images/albums/KARMA.png",
+    category: "latest",
+    karaoke: ["JOYSOUND","DAM"],
+    members: [
+      "Bang Chan",
+      "Lee Know",
+      "Changbin",
+      "Hyunjin",
+      "HAN",
+      "Felix",
+      "Seungmin",
+      "I.N"
+    ]
+  },
+
+  // ===== Hollow =====
+  {
+    id: "Hollow",
+    title: "Hollow",
+    album: "Hollow",
+    type: "Original Song",
+    date: "2026.08.26",
+    release: "2025.06.11",
+    url: "song/Hollow.html",
+    image: "images/albums/Hollow.jpg",
+    category: "latest",
+    karaoke: ["JOYSOUND","DAM"],
+    members: [
+      "Bang Chan",
+      "Lee Know",
+      "Changbin",
+      "Hyunjin",
+      "HAN",
+      "Felix",
+      "Seungmin",
+      "I.N"
+    ]
+  },
+
+  {
+    id: "Parade",
+    title: "Parade",
+    album: "Parade",
+    type: "Original Song",
+    date: "2026.08.26",
+    release: "2024.07.23",
+    url: "song/Parade.html",
+    image: "images/song/Hollow_HAN.jpg",
+    category: "latest",
+    karaoke: ["JOYSOUND","DAM"],
+    members: [
+      "Bang Chan",
+      "Lee Know",
+      "Changbin",
+      "Hyunjin",
+      "HAN",
+      "Felix",
+      "Seungmin",
+      "I.N"
+    ]
+  },
+
+  {
+    id: "Never_Alone",
+    title: "Never Alone",
+    album: "Parade",
+    type: "Original Song",
+    date: "2026.08.26",
+    release: "2024.07.23",
+    url: "song/Never_Alone.html",
+    image: "images/song/Hollow_FL.jpg",
+    category: "latest",
+    karaoke: ["JOYSOUND","DAM"],
+    members: [
+      "Bang Chan",
+      "Lee Know",
+      "Changbin",
+      "Hyunjin",
+      "HAN",
+      "Felix",
+      "Seungmin",
+      "I.N"
+    ]
+  },
+
+  {
+    id: "just_a_little",
+    title: "just a little",
+    album: "Hollow",
+    type: "Original Song",
+    date: "2026.08.26",
+    release: "2024.07.23",
+    url: "song/just_a_little.html",
+    image: "images/song/Hollow_SM.jpg",
+    category: "latest",
+    karaoke: ["JOYSOUND","DAM"],
+    members: [
+      "Bang Chan",
+      "Lee Know",
+      "Changbin",
+      "Hyunjin",
+      "HAN",
+      "Felix",
+      "Seungmin",
+      "I.N"
+    ]
+  },
+
+  {
+    id: "FATE",
+    title: "宿命",
+    album: "FATE",
+    type: "Original Song",
+    date: "2026.08.26",
+    release: "2024.07.23",
+    url: "song/FATE.html",
+    image: "images/song/Hollow_IN.jpg",
+    category: "latest",
+    karaoke: ["JOYSOUND","DAM"],
+    members: [
+      "Bang Chan",
+      "Lee Know",
+      "Changbin",
+      "Hyunjin",
+      "HAN",
+      "Felix",
+      "Seungmin",
+      "I.N"
+    ]
+  },
+
+  // ===== SLASH =====
+  {
+    id: "SLASH",
+    title: "SLASH",
+    album: "SLASH",
+    type: "Original Song",
+    date: "2026.08.26",
+    release: "2024.07.23",
+    url: "song/SLASH.html",
+    image: "images/song/SLASH.jpg",
+    category: "latest",
+    karaoke: ["JOYSOUND","DAM"],
+    members: [
+      "Bang Chan",
+      "Lee Know",
+      "Changbin",
+      "Hyunjin",
+      "HAN",
+      "Felix",
+      "Seungmin",
+      "I.N"
+    ]
+  },
+
+  // ===== ATE =====
+  {
+    id: "CHK-CHK-BOOM",
+    title: "CHK CHK BOOM",
     album: "ATE",
     type: "Original Song",
-    date: "2026.06.29",
+    date: "2026.08.26",
     release: "2024.07.19",
-    url: "song/I Like It.html",
-    image: "images/song/I Like It.jpg",
-    karaoke: ["JOYSOUND", "DAM"],
+    url: "song/CHK-CHK-BOOM.html",
+    image: "images/song/CHK-CHK-BOOM.jpg",
     category: "latest",
+    karaoke: ["JOYSOUND","DAM"],
     members: [
       "Bang Chan",
       "Lee Know",
@@ -357,21 +1025,124 @@ const songs = [
   },
 
   {
-    title: "back to life",
-    album: "back to life",
-    type: "Solo Song",
+    title: "I Like It",
+    album: "ATE",
+    type: "Original Song",
     date: "2026.06.29",
-    release: "2026.06.11",
-    url: "song/backtolife.html",
-    image: "images/albums/back to life.jpg",
-    karaoke: ["JOYSOUND"],
-    category: "unit",
+    release: "2024.07.19",
+    url: "song/I Like It.html",
+    image: "images/song/I Like It.jpg",
+    karaoke: ["JOYSOUND", "DAM"],
+    category: "latest",
     members: [
+      "Bang Chan",
+      "Lee Know",
+      "Changbin",
+      "Hyunjin",
       "HAN",
-      "ハン"
+      "Felix",
+      "Seungmin",
+      "I.N"
     ]
   },
 
+  {
+    id: "Stray-Kids",
+    title: "Stray Kids",
+    album: "ATE",
+    type: "Original Song",
+    date: "2026.08.29",
+    release: "2024.07.19",
+    url: "song/Stray-Kids.html",
+    image: "images/albums/ATE.jpg",
+    category: "latest",
+    karaoke: ["JOYSOUND","DAM"],
+    members: [
+      "Bang Chan",
+      "Lee Know",
+      "Changbin",
+      "Hyunjin",
+      "HAN",
+      "Felix",
+      "Seungmin",
+      "I.N",
+    ]
+  },
+
+  // ===== 樂-STAR =====
+  {
+    id: "LALALALA",
+    title: "LALALALA（樂）",
+    album: "樂-STAR",
+    type: "Original Song",
+    date: "2026.08.29",
+    release: "2023.11.10",
+    url: "song/LALALALA.html",
+    image: "images/song/LALALALA.jpg",
+    category: "latest",
+    karaoke: ["JOYSOUND","DAM"],
+    members: [
+      "Bang Chan",
+      "Lee Know",
+      "Changbin",
+      "Hyunjin",
+      "HAN",
+      "Felix",
+      "Seungmin",
+      "I.N"
+    ]
+  },
+
+  {
+    id: "BLINDSPOT",
+    title: "BLIND SPOT",
+    album: "樂-STAR",
+    type: "Original Song",
+    date: "2026.08.26",
+    release: "2023.11.10",
+    url: "song/BLINDSPOT.html",
+    image: "images/song/BLINDSPOT.jpg",
+    category: "latest",
+    karaoke: ["JOYSOUND","DAM"],
+    members: [
+      "Bang Chan",
+      "Lee Know",
+      "Changbin",
+      "Hyunjin",
+      "HAN",
+      "Felix",
+      "Seungmin",
+      "I.N"
+    ]
+  },
+
+  // ===== ROCK-STAR =====
+  {
+    id: "Social-Path",
+    title: "Social Path",
+    album: "Social Path",
+    album: "ROCK-STAR",
+    type: "Original Song",
+    date: "2026.08.29",
+    release: "2025.08.22",
+    url: "song/Social-Path.html",
+    image: "images/albums/Social-Path.jpg",
+    category: "latest",
+    karaoke: ["JOYSOUND","DAM"],
+    members: [
+      "Bang Chan",
+      "Lee Know",
+      "Changbin",
+      "Hyunjin",
+      "HAN",
+      "Felix",
+      "Seungmin",
+      "I.N",
+      "LISA"
+    ]
+  },
+
+  // ===== 5-STAR =====
   {
     title: "Hall of fame",
     album: "5-STAR",
@@ -394,7 +1165,244 @@ const songs = [
     ]
   },
 
-    {
+  {
+    id: "S-Class",
+    title: "S-Class",
+    album: "5-STAR",
+    type: "Original Song",
+    date: "2026.08.29",
+    release: "2023.06.02",
+    url: "song/S-Class.html",
+    image: "images/song/S-Class.jpg",
+    category: "latest",
+    karaoke: ["JOYSOUND","DAM"],
+    members: [
+      "Bang Chan",
+      "Lee Know",
+      "Changbin",
+      "Hyunjin",
+      "HAN",
+      "Felix",
+      "Seungmin",
+      "I.N"
+    ]
+  },
+
+  {
+    id: "TOPLINE",
+    title: "TOPLINE",
+    album: "5-STAR",
+    type: "Original Song",
+    date: "2026.08.29",
+    release: "2023.06.02",
+    url: "song/TOPLINE.html",
+    image: "images/albums/5-STAR.jpg",
+    category: "latest",
+    karaoke: ["JOYSOUND","DAM"],
+    members: [
+      "Bang Chan",
+      "Lee Know",
+      "Changbin",
+      "Hyunjin",
+      "HAN",
+      "Felix",
+      "Seungmin",
+      "I.N",
+    ]
+  },
+
+  // ===== ODDINARY =====
+  {
+    title: "MANIAC",
+    album: "ODDINARY",
+    type: "Original Song",
+    date: "2026.06.12",
+    release: "2022.03.18",
+    url: "song/MANIAC.html",
+    image: "images/song/MANIAC.jpg",
+    karaoke: ["JOYSOUND", "DAM"],
+    category: "latest",
+    members: [
+      "Bang Chan",
+      "Lee Know",
+      "Changbin",
+      "Hyunjin",
+      "HAN",
+      "Felix",
+      "Seungmin",
+      "I.N"
+    ]
+  },
+
+  // ===== NOEASY =====
+  {
+    id: "Thunderous",
+    title: "Thunderous",
+    album: "NOEASY",
+    type: "Original Song",
+    date: "2026.08.26",
+    release: "2021.08.23",
+    url: "song/Thunderous.html",
+    image: "images/song/Thunderous.jpg",
+    karaoke: ["JOYSOUND","DAM"],
+    category: "latest",
+    karaoke: ["JOYSOUND","DAM"],
+    members: [
+      "Bang Chan",
+      "Lee Know",
+      "Changbin",
+      "Hyunjin",
+      "HAN",
+      "Felix",
+      "Seungmin",
+      "I.N"
+    ]
+  },
+
+  {
+    id: "StarLost",
+    title: "Star Lost",
+    album: "NOEASY",
+    type: "Original Song",
+    date: "2026.09.06",
+    release: "2021.08.23",
+    url: "song/StarLost.html",
+    image: "images/albums/NOEASY.jpg",
+    category: "latest",
+    karaoke: ["JOYSOUND","DAM"],
+    members: [
+      "Bang Chan",
+      "Lee Know",
+      "Changbin",
+      "Hyunjin",
+      "HAN",
+      "Felix",
+      "Seungmin",
+      "I.N",
+    ]
+  },
+
+  // ===== IN LIFE =====
+  {
+    id: "BackDoor",
+    title: "Back Door",
+    album: "IN LIFE",
+    type: "Original Song",
+    date: "2026.08.26",
+    release: "2020.09.14",
+    url: "song/BackDoor.html",
+    image: "images/song/Back Door.jpg",
+    category: "latest",
+    karaoke: ["JOYSOUND","DAM"],
+    members: [
+      "Bang Chan",
+      "Lee Know",
+      "Changbin",
+      "Hyunjin",
+      "HAN",
+      "Felix",
+      "Seungmin",
+      "I.N"
+    ]
+  },
+
+  // ===== GO LIVE =====
+  {
+    id: "God'sMenu",
+    title: "God's Menu",
+    album: "GO LIVE",
+    type: "Original Song",
+    date: "2026.08.26",
+    release: "2020.06.17",
+    url: "song/God'sMenu.html",
+    image: "images/song/God's Menu.jpg",
+    category: "latest",
+    karaoke: ["JOYSOUND","DAM"],
+    members: [
+      "Bang Chan",
+      "Lee Know",
+      "Changbin",
+      "Hyunjin",
+      "HAN",
+      "Felix",
+      "Seungmin",
+      "I.N"
+    ]
+  },
+
+  // ===== Clé : LEVANTER =====
+  {
+    id: "DoubleKnot",
+    title: "Double Knot",
+    album: "Clé : LEVANTER",
+    type: "Original Song",
+    date: "2026.08.26",
+    release: "2019.12.11",
+    url: "song/Double Knot.html",
+    image: "images/albums/Double Knot.jpg",
+    category: "latest",
+    karaoke: ["JOYSOUND","DAM"],
+    members: [
+      "Bang Chan",
+      "Lee Know",
+      "Changbin",
+      "Hyunjin",
+      "HAN",
+      "Felix",
+      "Seungmin",
+      "I.N"
+    ]
+  },
+
+  // ===== Clé 2 : Yellow Wood =====
+  {
+    id: "Side Effects",
+    title: "Side Effects",
+    album: "Clé 2 : Yellow Wood",
+    type: "Original Song",
+    date: "2026.08.25",
+    release: "2019.06.19",
+    url: "song/SideEffects.html",
+    image: "images/albums/YellowWood.jpg",
+    category: "latest",
+    members: [
+      "Bang Chan",
+      "Lee Know",
+      "Changbin",
+      "Hyunjin",
+      "HAN",
+      "Felix",
+      "Seungmin",
+      "I.N"
+    ]
+  },
+
+  // ===== Clé 1 : MIROH =====
+  {
+    id: "MIROH",
+    title: "MIROH",
+    album: "Clé 1 : MIROH",
+    type: "Original Song",
+    date: "2026.08.29",
+    release: "2019.03.25",
+    url: "song/MIROH.html",
+    image: "images/albums/Cle 1 MIROH.jpg",
+    category: "latest",
+    karaoke: ["JOYSOUND","DAM"],
+    members: [
+      "Bang Chan",
+      "Lee Know",
+      "Changbin",
+      "Hyunjin",
+      "HAN",
+      "Felix",
+      "Seungmin",
+      "I.N",
+    ]
+  },
+
+  // ===== SKZ2020 =====
+  {
     title: "Hellevator",
     album: "Mixtape",
     album: "SKZ2020",
@@ -439,812 +1447,6 @@ const songs = [
       "I.N"
     ]
   },
-
-    {
-    id: "Side Effects",
-    title: "Side Effects",
-    album: "Clé 2 : Yellow Wood",
-    type: "Original Song",
-    date: "2026.08.25",
-    release: "2019.06.19",
-    url: "song/SideEffects.html",
-    image: "images/albums/YellowWood.jpg",
-    category: "latest",
-    members: [
-      "Bang Chan",
-      "Lee Know",
-      "Changbin",
-      "Hyunjin",
-      "HAN",
-      "Felix",
-      "Seungmin",
-      "I.N"
-    ]
-
-  },
-
-  {
-    id: "DoubleKnot",
-    title: "Double Knot",
-    album: "Clé : LEVANTER",
-    type: "Original Song",
-    date: "2026.08.26",
-    release: "2019.12.11",
-    url: "song/Double Knot.html",
-    image: "images/albums/Double Knot.jpg",
-    category: "latest",
-    karaoke: ["JOYSOUND","DAM"],
-    members: [
-      "Bang Chan",
-      "Lee Know",
-      "Changbin",
-      "Hyunjin",
-      "HAN",
-      "Felix",
-      "Seungmin",
-      "I.N"
-    ]
-
-  },
-
-  {
-    id: "BackDoor",
-    title: "Back Door",
-    album: "IN LIFE",
-    type: "Original Song",
-    date: "2026.08.26",
-    release: "2020.09.14",
-    url: "song/BackDoor.html",
-    image: "images/song/Back Door.jpg",
-    category: "latest",
-    karaoke: ["JOYSOUND","DAM"],
-    members: [
-      "Bang Chan",
-      "Lee Know",
-      "Changbin",
-      "Hyunjin",
-      "HAN",
-      "Felix",
-      "Seungmin",
-      "I.N"
-    ]
-
-  },
-
-    {
-    id: "God'sMenu",
-    title: "God's Menu",
-    album: "GO LIVE",
-    type: "Original Song",
-    date: "2026.08.26",
-    release: "2020.06.17",
-    url: "song/God'sMenu.html",
-    image: "images/song/God's Menu.jpg",
-    category: "latest",
-    karaoke: ["JOYSOUND","DAM"],
-    members: [
-      "Bang Chan",
-      "Lee Know",
-      "Changbin",
-      "Hyunjin",
-      "HAN",
-      "Felix",
-      "Seungmin",
-      "I.N"
-    ]
-
-  },
-
-  {
-    id: "CREED",
-    title: "CREED",
-    album: "KARMA",
-    type: "Original Song",
-    date: "2026.08.26",
-    release: "2025.08.22",
-    url: "song/CREED.html",
-    image: "images/albums/KARMA.png",
-    category: "latest",
-    karaoke: ["JOYSOUND","DAM"],
-    members: [
-      "Bang Chan",
-      "Lee Know",
-      "Changbin",
-      "Hyunjin",
-      "HAN",
-      "Felix",
-      "Seungmin",
-      "I.N"
-    ]
-
-  },
-
-  {
-    id: "SLASH",
-    title: "SLASH",
-    album: "SLASH",
-    type: "Original Song",
-    date: "2026.08.26",
-    release: "2024.07.23",
-    url: "song/SLASH.html",
-    image: "images/song/SLASH.jpg",
-    category: "latest",
-    karaoke: ["JOYSOUND","DAM"],
-    members: [
-      "Bang Chan",
-      "Lee Know",
-      "Changbin",
-      "Hyunjin",
-      "HAN",
-      "Felix",
-      "Seungmin",
-      "I.N"
-    ]
-
-  },
-
-  {
-    id: "CHK-CHK-BOOM",
-    title: "CHK CHK BOOM",
-    album: "ATE",
-    type: "Original Song",
-    date: "2026.08.26",
-    release: "2024.07.19",
-    url: "song/CHK-CHK-BOOM.html",
-    image: "images/song/CHK-CHK-BOOM.jpg",
-    category: "latest",
-    karaoke: ["JOYSOUND","DAM"],
-    members: [
-      "Bang Chan",
-      "Lee Know",
-      "Changbin",
-      "Hyunjin",
-      "HAN",
-      "Felix",
-      "Seungmin",
-      "I.N"
-    ]
-
-  },
-
-
-    {
-    id: "Thunderous",
-    title: "Thunderous",
-    album: "NOEASY",
-    type: "Original Song",
-    date: "2026.08.26",
-    release: "2021.08.23",
-    url: "song/Thunderous.html",
-    image: "images/song/Thunderous.jpg",
-    karaoke: ["JOYSOUND","DAM"],
-    category: "latest",
-    karaoke: ["JOYSOUND","DAM"],
-    members: [
-      "Bang Chan",
-      "Lee Know",
-      "Changbin",
-      "Hyunjin",
-      "HAN",
-      "Felix",
-      "Seungmin",
-      "I.N"
-    ]
-  },
-
-  {
-    id: "InMyHead",
-    title: "In My Head",
-    album: "KARMA",
-    type: "Original Song",
-    date: "2026.08.26",
-    release: "2025.08.22",
-    url: "song/InMyHead.html",
-    image: "images/albums/KARMA.png",
-    category: "latest",
-    karaoke: ["JOYSOUND","DAM"],
-    members: [
-      "Bang Chan",
-      "Lee Know",
-      "Changbin",
-      "Hyunjin",
-      "HAN",
-      "Felix",
-      "Seungmin",
-      "I.N"
-    ]
-
-  },
-
-  {
-    id: "BLINDSPOT",
-    title: "BLIND SPOT",
-    album: "樂-STAR",
-    type: "Original Song",
-    date: "2026.08.26",
-    release: "2023.11.10",
-    url: "song/BLINDSPOT.html",
-    image: "images/song/BLINDSPOT.jpg",
-    category: "latest",
-    karaoke: ["JOYSOUND","DAM"],
-    members: [
-      "Bang Chan",
-      "Lee Know",
-      "Changbin",
-      "Hyunjin",
-      "HAN",
-      "Felix",
-      "Seungmin",
-      "I.N"
-    ]
-
-  },
-
-
-  {
-    id: "BLEEP",
-    title: "BLEEP",
-    album: "KARMA",
-    type: "Original Song",
-    date: "2026.08.29",
-    release: "2025.08.22",
-    url: "song/BLEEP.html",
-    image: "images/albums/KARMA.png",
-    category: "latest",
-    karaoke: ["JOYSOUND","DAM"],
-    members: [
-      "Bang Chan",
-      "Lee Know",
-      "Changbin",
-      "Hyunjin",
-      "HAN",
-      "Felix",
-      "Seungmin",
-      "I.N"
-    ]
-
-  },
-
-
-   {
-    id: "LALALALA",
-    title: "LALALALA（樂）",
-    album: "樂-STAR",
-    type: "Original Song",
-    date: "2026.08.29",
-    release: "2023.11.10",
-    url: "song/LALALALA.html",
-    image: "images/song/LALALALA.jpg",
-    category: "latest",
-    karaoke: ["JOYSOUND","DAM"],
-    members: [
-      "Bang Chan",
-      "Lee Know",
-      "Changbin",
-      "Hyunjin",
-      "HAN",
-      "Felix",
-      "Seungmin",
-      "I.N"
-    ]
-
-  },
-
-    {
-    id: "S-Class",
-    title: "S-Class",
-    album: "5-STAR",
-    type: "Original Song",
-    date: "2026.08.29",
-    release: "2023.06.02",
-    url: "song/S-Class.html",
-    image: "images/song/S-Class.jpg",
-    category: "latest",
-    karaoke: ["JOYSOUND","DAM"],
-    members: [
-      "Bang Chan",
-      "Lee Know",
-      "Changbin",
-      "Hyunjin",
-      "HAN",
-      "Felix",
-      "Seungmin",
-      "I.N"
-    ]
-
-  },
-
-  {
-    id: "CEREMONY",
-    title: "CEREMONY",
-    album: "KARMA",
-    type: "Original Song",
-    date: "2026.08.29",
-    release: "2025.08.22",
-    url: "song/CEREMONY.html",
-    image: "images/song/CEREMONY.jpg",
-    category: "latest",
-    karaoke: ["JOYSOUND","DAM"],
-    members: [
-      "Bang Chan",
-      "Lee Know",
-      "Changbin",
-      "Hyunjin",
-      "HAN",
-      "Felix",
-      "Seungmin",
-      "I.N"
-    ]
-
-  },
-
-    {
-    id: "Social-Path",
-    title: "Social Path",
-    album: "Social Path",
-    album: "ROCK-STAR",
-    type: "Original Song",
-    date: "2026.08.29",
-    release: "2025.08.22",
-    url: "song/Social-Path.html",
-    image: "images/albums/Social-Path.jpg",
-    category: "latest",
-    karaoke: ["JOYSOUND","DAM"],
-    members: [
-      "Bang Chan",
-      "Lee Know",
-      "Changbin",
-      "Hyunjin",
-      "HAN",
-      "Felix",
-      "Seungmin",
-      "I.N",
-      "LISA"
-    ]
-
-  },
-
-    {
-    id: "Stray-Kids",
-    title: "Stray Kids",
-    album: "ATE",
-    type: "Original Song",
-    date: "2026.08.29",
-    release: "2024.07.19",
-    url: "song/Stray-Kids.html",
-    image: "images/albums/ATE.jpg",
-    category: "latest",
-    karaoke: ["JOYSOUND","DAM"],
-    members: [
-      "Bang Chan",
-      "Lee Know",
-      "Changbin",
-      "Hyunjin",
-      "HAN",
-      "Felix",
-      "Seungmin",
-      "I.N",
-    ]
-
-  },
-
-      {
-    id: "TOPLINE",
-    title: "TOPLINE",
-    album: "5-STAR",
-    type: "Original Song",
-    date: "2026.08.29",
-    release: "2023.06.02",
-    url: "song/TOPLINE.html",
-    image: "images/albums/5-STAR.jpg",
-    category: "latest",
-    karaoke: ["JOYSOUND","DAM"],
-    members: [
-      "Bang Chan",
-      "Lee Know",
-      "Changbin",
-      "Hyunjin",
-      "HAN",
-      "Felix",
-      "Seungmin",
-      "I.N",
-    ]
-
-  },
-
-      {
-    id: "MIROH",
-    title: "MIROH",
-    album: "Clé 1 : MIROH",
-    type: "Original Song",
-    date: "2026.08.29",
-    release: "2019.03.25",
-    url: "song/MIROH.html",
-    image: "images/albums/Cle 1 MIROH.jpg",
-    category: "latest",
-    karaoke: ["JOYSOUND","DAM"],
-    members: [
-      "Bang Chan",
-      "Lee Know",
-      "Changbin",
-      "Hyunjin",
-      "HAN",
-      "Felix",
-      "Seungmin",
-      "I.N",
-    ]
-
-  },
-
-  {
-    id: "Phoenix",
-    title: "Phoenix",
-    album: "KARMA",
-    type: "Original Song",
-    date: "2026.09.06",
-    release: "2025.08.22",
-    url: "song/Phoenix.html",
-    image: "images/albums/KARMA.png",
-    category: "latest",
-    karaoke: ["JOYSOUND","DAM"],
-    members: [
-      "Bang Chan",
-      "Lee Know",
-      "Changbin",
-      "Hyunjin",
-      "HAN",
-      "Felix",
-      "Seungmin",
-      "I.N",
-    ]
-
-  },
-
-
-    {
-    id: "StarLost",
-    title: "Star Lost",
-    album: "NOEASY",
-    type: "Original Song",
-    date: "2026.09.06",
-    release: "2021.08.23",
-    url: "song/StarLost.html",
-    image: "images/albums/NOEASY.jpg",
-    category: "latest",
-    karaoke: ["JOYSOUND","DAM"],
-    members: [
-      "Bang Chan",
-      "Lee Know",
-      "Changbin",
-      "Hyunjin",
-      "HAN",
-      "Felix",
-      "Seungmin",
-      "I.N",
-    ]
-
-  },
-
-
-    {
-    id: "SUIATSU",
-    title: "SUIATSU",
-    album: "SUIATSU",
-    type: "Original Song",
-    date: "2026.11.10",
-    release: "2026.11.25",
-    url: "song/SUIATSU.html",
-    image: "images/song/SUIATSU_BC.jpg",
-    category: "latest",
-    members: [
-      "Bang Chan",
-      "Lee Know",
-      "Changbin",
-      "Hyunjin",
-      "HAN",
-      "Felix",
-      "Seungmin",
-      "I.N"
-    ]
-  },
-
-  {
-    id: "TEMPLE",
-    title: "TEMPLE",
-    album: "SUIATSU",
-    type: "Original Song",
-    date: "2026.11.10",
-    release: "2026.11.25",
-    url: "song/TEMPLE.html",
-    image: "images/song/SUIATSU_LK.jpg",
-    category: "latest",
-    members: [
-      "Bang Chan",
-      "Lee Know",
-      "Changbin",
-      "Hyunjin",
-      "HAN",
-      "Felix",
-      "Seungmin",
-      "I.N"
-    ]
-  },
-
-{
-    id: "Lonely_Night",
-    title: "Lonely Night",
-    album: "SUIATSU",
-    type: "Original Song",
-    date: "2026.11.10",
-    release: "2026.11.25",
-    url: "song/Lonely_Night.html",
-    image: "images/song/SUIATSU_CB.jpg",
-    category: "latest",
-    members: [
-      "Bang Chan",
-      "Lee Know",
-      "Changbin",
-      "Hyunjin",
-      "HAN",
-      "Felix",
-      "Seungmin",
-      "I.N"
-    ]
-  },
-
-  {
-    id: "LAST_TAKE",
-    title: "LAST_TAKE",
-    album: "SUIATSU",
-    type: "Original Song",
-    date: "2026.11.10",
-    release: "2026.11.25",
-    url: "song/LAST_TAKE.html",
-    image: "images/song/SUIATSU_HJ.jpg",
-    category: "latest",
-    members: [
-      "Bang Chan",
-      "Lee Know",
-      "Changbin",
-      "Hyunjin",
-      "HAN",
-      "Felix",
-      "Seungmin",
-      "I.N"
-    ]
-  },
-
-
-    {
-    id: "Battle Ground",
-    title: "Battle Ground",
-    album: "SKZ-REPLAY 2026 Pt.1",
-    type: "Original Song",
-    date: "2026.11.10",
-    release: "2023.02.22",
-    url: "song/Battle Ground.html",
-    image: "images/albums/SKZ-REPLAY1.jpg",
-    category: "latest",
-    karaoke: ["JOYSOUND","DAM"],
-    members: [
-      "Bang Chan",
-      "Lee Know",
-      "Changbin",
-      "Hyunjin",
-      "HAN",
-      "Felix",
-      "Seungmin",
-      "I.N"
-    ]
-  },
-
-    {
-    id: "Roman Empire",
-    title: "Roman Empire",
-    album: "SKZ-REPLAY 2026 Pt.1",
-    type: "Original Song",
-    date: "2026.11.10",
-    release: "2025.11.03",
-    url: "song/Roman_Empire.html",
-    image: "images/song/Roman_Empire.jpg",
-    karaoke: ["JOYSOUND","DAM"],
-    category: "latest",
-    members: [
-      "Bang Chan",
-          ]
-  },
-
-  {
-    id: "LOVER",
-    title: "LOVER",
-    album: "SKZ-REPLAY 2026 Pt.1",
-    type: "Original Song",
-    date: "2026.11.10",
-    release: "2026.03.20",
-    url: "song/LOVER.html",
-    image: "images/song/LOVER.jpg",
-   karaoke: ["JOYSOUND","DAM"],
-    category: "latest",
-    members: [
-      "Hyunjin"
-    ]
-  },
-
-  {
-    id: "Raining Stars",
-    title: "Raining Stars",
-    album: "SKZ-REPLAY 2026 Pt.1",
-    type: "Original Song",
-    date: "2026.11.10",
-    release: "2025.12.27",
-    url: "song/raining stars.html",
-    image: "images/song/raining_stars.jpg",
-   karaoke: ["JOYSOUND","DAM"],
-    category: "latest",
-    members: [
-      "HAN"
-    ]
-  },
-
-  {
-    id: "The Little Things",
-    title: "The Little Things",
-    album: "SKZ-REPLAY 2026 Pt.1",
-    type: "Original Song",
-    date: "2026.11.10",
-    release: "2026.03.07",
-    url: "song/The_Little_Things.html",
-    image: "images/song/The Little Things.jpg",
-    karaoke: ["JOYSOUND","DAM"],
-    category: "latest",
-    members: [
-      "I.N",
-          ]
-  },
-
-  {
-    id: "Goodbye",
-    title: "Goodbye",
-    album: "SKZ-REPLAY 2026 Pt.1",
-    type: "Original Song",
-    date: "2026.11.10",
-    release: "2025.07.06",
-    url: "song/Goodbye.html",
-    image: "images/song/GOODBYE.jpg",
-   karaoke: ["JOYSOUND","DAM"],
-    category: "latest",
-    members: [
-      "Seungmin"
-    ]
-  },
-
-  {
-    id: "Still Here",
-    title: "Still Here",
-    album: "SKZ-REPLAY 2026 Pt.1",
-    type: "Original Song",
-    date: "2026.11.10",
-    release: "2026.01.28",
-    url: "song/still here.html",
-    image: "images/song/Still_Here.jpg",
-   karaoke: ["JOYSOUND","DAM"],
-    category: "latest",
-    members: [
-      "Seungmin"
-    ]
-  },
-
-    {
-    id: "Into the Current",
-    title: "Into the Current",
-    album: "SKZ-REPLAY 2026 Pt.1",
-    type: "Original Song",
-    date: "2026.11.10",
-    release: "2026.05.02",
-    url: "song/into_the_Current.html",
-    image: "images/song/Into_The_Current.jpg",
-   karaoke: ["JOYSOUND","DAM"],
-    category: "latest",
-    members: [
-      "Seungmin"
-    ]
-  },
-      {
-    id: "MIC & BRUSH",
-    title: "MIC & BRUSH",
-    album: "SKZ-REPLAY 2026 Pt.1",
-    type: "Original Song",
-    date: "2026.11.10",
-    release: "2026.05.02",
-    url: "song/MIC_&_BRUSH.html",
-    image: "images/song/MIC_BRUSH.jpg",
-   karaoke: ["JOYSOUND","DAM"],
-    category: "latest",
-    members: [
-      "HYUNJIN"
-    ]
-  },
-
-      {
-    id: "PERFUME",
-    title: "PERFUME",
-    album: "SKZ-REPLAY 2026 Pt.1",
-    type: "Original Song",
-    date: "2026.11.10",
-    release: "2026.05.02",
-    url: "song/PERFUME.html",
-    image: "images/albums/SKZ-REPLAY1.jpg",
-   karaoke: ["JOYSOUND","DAM"],
-    category: "latest",
-    members: [
-      "Seungmin"
-    ]
-  },
-
-        {
-    id: "BABY",
-    title: "BABY",
-    album: "SKZ-REPLAY 2026 Pt.1",
-    type: "Original Song",
-    date: "2026.11.10",
-    release: "2026.08.01",
-    url: "song/BABY.html",
-    image: "images/albums/SKZ-REPLAY1.jpg",
-   karaoke: ["JOYSOUND","DAM"],
-    category: "latest",
-    members: [
-      "BANG CHAN"
-    ]
-  },
-      {
-    id: "Don’t Say",
-    title: "Don’t Say",
-    album: "SKZ-REPLAY 2026 Pt.1",
-    type: "Original Song",
-    date: "2026.11.10",
-    release: "2026.08.01",
-    url: "song/Dont_Say.html",
-    image: "images/song/Don't_Say.jpg",
-   karaoke: ["JOYSOUND","DAM"],
-    category: "latest",
-    members: [
-      "HAN"
-    ]
-  },
-      {
-    id: "My Name",
-    title: "My Name",
-    album: "SKZ-REPLAY 2026 Pt.1",
-    type: "Original Song",
-    date: "2026.11.10",
-    release: "2026.08.01",
-    url: "song/My_Name.html",
-    image: "images/albums/SKZ-REPLAY1.jpg",
-   karaoke: ["JOYSOUND","DAM"],
-    category: "latest",
-    members: [
-      "CHANGBIN"
-    ]
-  },
-
-        {
-    id: "REV IT UP",
-    title: "REV IT UP",
-    album: "SKZ-REPLAY 2026 Pt.1",
-    type: "Original Song",
-    date: "2026.11.10",
-    release: "2026.08.01",
-    url: "song/REV_IT_UP.html",
-    image: "images/albums/SKZ-REPLAY1.jpg",
-   karaoke: ["JOYSOUND","DAM"],
-    category: "latest",
-    members: [
-      "FELIX"
-    ]
-  },
-
-
-
 
 /* ========================================
   {
@@ -1292,6 +1494,7 @@ const songs = [
   }
 ======================================== */
 ];
+    
 
 
 /* ========================================
@@ -1367,16 +1570,16 @@ const albums = [
     title: "KARMA",
     year: "2025",
     image: "images/albums/KARMA.png",
-    url: "",
-    available: false
+    url: "albums/KARMA.html",
+    available: true
   },
 
   {
     title: "Hollow",
     year: "2025",
     image: "images/albums/Hollow.jpg",
-    url: "",
-    available: false
+    url: "albums/Hollow.html",
+    available: true
   },
 
   {
