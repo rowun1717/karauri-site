@@ -1,49 +1,49 @@
 {
-  "version": 3,
+  "version": 4,
   "files": {
     "about.html": {
-      "size": 24861,
-      "hash": "bd9bc7b932a4a4b6b39812127604bc74a49a016d2d309e28052ed03a26c2b897"
+      "size": 25302,
+      "hash": "8b7fe6acfb48a39f2c6c089fa8c46e3d658ec4753ec7281be2d9be9cbdfbd8c3"
     },
     "albums.html": {
-      "size": 12285,
-      "hash": "0971fb2d4dfe8564344087e3e553fd458791fd73398991f5305069d603c4c434"
+      "size": 12874,
+      "hash": "9ab9dd64dbd416e268a3f35185efa15bcc3763545f236122ee6bd378bc71bb30"
     },
     "albums/5-STAR.html": {
-      "size": 16702,
-      "hash": "53169776b9e56a968a237756fd60be5ab821b98d47945c0a7570902a4dd5a704"
+      "size": 16897,
+      "hash": "464a97f7d6377a8e005c44c933b78a80400fc0aa191c38bff5f4524f48ad32eb"
     },
     "albums/Do It.html": {
-      "size": 12736,
-      "hash": "f2050f4e177f9c3006642b02c0350ec446c29e033a0fb03c16ff3ef13cc44e1f"
+      "size": 12953,
+      "hash": "a5d82aa6f37a695f19e563f1b9608fdebc07c9218f02d4c6c6115af8a87ad7d6"
     },
     "albums/Endless-Sun.html": {
-      "size": 9765,
-      "hash": "7912eef538fe69fbbe40dca60a1cfd561839a673d7e4212ab45f723668c03faa"
+      "size": 9961,
+      "hash": "ca85351411b9e3597b763adfe741f9a2420f49e23e3d8bca06150be95d9e490b"
     },
     "albums/KARMA.html": {
-      "size": 14763,
-      "hash": "09187f1436edd87455db06a2b4a18c962579e07b37e2c12b6982eb270ba5b1ec"
+      "size": 16987,
+      "hash": "89de1e09e032d34732ce5bf0b2418190086d15507f20124aa44613b6e0297850"
     },
     "albums/RUN-IT.html": {
-      "size": 9677,
-      "hash": "161dc02eaa1881fc68deadcd8a5b5072845d1318fa81a0e95abdab7999a493e5"
+      "size": 9872,
+      "hash": "e83c25eabc729f68331b4e3068663e8697fe832789cabbaeeaf9adf37383fc0d"
     },
     "albums/SKZ-REPLAY1.html": {
-      "size": 22535,
-      "hash": "50756dba6869ede7170f214767fcf59b53c3108b1d86dd200f8d5c7f87561689"
+      "size": 22730,
+      "hash": "ce2918a1015ab51b828737fd79fe236b2b1b02cc1b1604117ddc0dffcf99e78e"
     },
     "albums/STAY.html": {
-      "size": 9645,
-      "hash": "c6fb55b46286d60d3ff33ec7dee750a274d9d2b0ed8c7f6e166ce22be595f807"
+      "size": 9840,
+      "hash": "d5ef7f236ab399e24c074083045163700c33e100219f0e140aee2b937a589ed9"
     },
     "albums/SUIATSU.html": {
-      "size": 13400,
-      "hash": "5451177372d63e26ed41a9ffacbdc790239524a2c6eb8dcb7011af6b3a9c77a0"
+      "size": 13628,
+      "hash": "654fb9de68c3a3dc5a153d62033cfee529d4c6a1937b88ee02731342e09b0c77"
     },
     "albums/THISTHAT.html": {
-      "size": 15272,
-      "hash": "841827f596fd12ba1647f907777f1c024ca11cdabbc73dfe43564a4dada56d86"
+      "size": 15467,
+      "hash": "7924ae755cf0655eaed416c385f5f4b7bd069f287e197a77a9c9e8a8ff2db343"
     },
     "css/about.css": {
       "size": 33947,
@@ -58,8 +58,8 @@
       "hash": "65caf52ebd4a0231a40cdafc90bdd3bd2b77e3ec621422e0b76baf7836f546ad"
     },
     "css/common-header.css": {
-      "size": 32249,
-      "hash": "1fc3962814e1d47a137acd0fe18ae9a2e36076c875693bee8ce4bb8add7d4e1d"
+      "size": 32792,
+      "hash": "d1a413c0d12df632effb41f163cca90db5622331489e99b85719e929ecc14f9e"
     },
     "css/editorial-permanent.css": {
       "size": 8965,
@@ -70,8 +70,8 @@
       "hash": "2cfff4ad1b9263ef0a7bbbc7ea1a4a037236ce211079f8c620632b41b896c683"
     },
     "css/members.css": {
-      "size": 23723,
-      "hash": "0402f2417646577384ffd14c0b4b6b089f16a8115e8bbcf0be1c3e9e6d625991"
+      "size": 25342,
+      "hash": "3a4b3f1c03e77d0f855a071c2a0013406c81c3d7da0f33d25732d5e81a145aff"
     },
     "css/no-audio.css": {
       "size": 439,
@@ -86,12 +86,12 @@
       "hash": "8cfa6a0c8b0d8d2198afb28e498da376bc7a9518040e143a46eff005c94e0d02"
     },
     "css/song.css": {
-      "size": 62619,
-      "hash": "ca3c4995feefc39f5e37859c112806268300d318ab33d66f44d56a8114d3737b"
+      "size": 66383,
+      "hash": "a57e76b6555e1efd3deda105cbe17f9667e288ce2938ac2e495a2032177a8119"
     },
     "css/style.css": {
-      "size": 47104,
-      "hash": "b3136c999c0b11af21d09658694317499777a7676291521b2eb6f71b89728957"
+      "size": 68069,
+      "hash": "aa705f168bdfd2a44f3869bef02df91e4258c497e347abf9e5bfe3d569ab91b4"
     },
     "images/SideEffect.jpg": {
       "size": 98802,
@@ -237,10 +237,6 @@
       "size": 52534,
       "hash": "428011d42e376b535d69a76b7a2e5711a3f8cf582b946a8ca34cae150a4ad2bb"
     },
-    "images/dennyangz.jpg": {
-      "size": 82026,
-      "hash": "19ce2e0a80662d4a16e00cc58f38bfe118a959468d70baf68b54e710916bfc9f"
-    },
     "images/editorial-grain.svg": {
       "size": 250,
       "hash": "3ce727eaa5a3696b54840aecc54ad64f7b3295c3017b373ee87e9d625687b62b"
@@ -268,10 +264,6 @@
     "images/logo.png": {
       "size": 512090,
       "hash": "03ba8b60d7806dc57da0aa814b2d655254419e6b134321893fb8573bfc6a8597"
-    },
-    "images/maknaez.jpg": {
-      "size": 142905,
-      "hash": "b5c03ea278aaa5290f75d581bc75b51e9bf4dc0bd7963e2df5b2e1eb524eeec7"
     },
     "images/member/Bang Chan.jpg": {
       "size": 258323,
@@ -336,14 +328,6 @@
     "images/member/leebit.png": {
       "size": 135379,
       "hash": "bffb712d9d25068b13bc4d370624364fbe19d1857ce5c479b1c9762769757b3f"
-    },
-    "images/pochakz.jpg": {
-      "size": 72594,
-      "hash": "105bbef4a059cc7f754df8f764a8d6a1155db3597a125ee9c94aa05debcded56"
-    },
-    "images/poppoz.jpg": {
-      "size": 121961,
-      "hash": "a5b66053241380314017514599fbc89664ef7641d31ab6ab86b1ca4ccf04666c"
     },
     "images/song/BLINDSPOT.jpg": {
       "size": 116151,
@@ -457,10 +441,6 @@
       "size": 88499,
       "hash": "bbe6a048d48a71807567e9e9f75a58542751bd7a17ddb64cb15d239e61b85491"
     },
-    "images/song/SUIATYU.jpg": {
-      "size": 52916,
-      "hash": "5bc46e91cf0ef88a06692180a4f079f7c23215b92af62ed24afe76a1d026262b"
-    },
     "images/song/Still_Here.jpg": {
       "size": 56398,
       "hash": "49cbc5a39da4739b4189db90f34a32e1e46e2919c17b0de428519d16a3007ff1"
@@ -486,8 +466,8 @@
       "hash": "9f3f824e00e3ea51ec678a757c820cf6a89fe27d176169f42780af8909e54589"
     },
     "index.html": {
-      "size": 13868,
-      "hash": "3064dafd75b54eae0da6973f20d2f1591183291d0c3c4e5579b00ce05b4ef235"
+      "size": 15252,
+      "hash": "3fbe3df428ddb1d6a29d776cb7b4cccf1cc86b76e35ac6868cab616c437c56dc"
     },
     "js/about.js": {
       "size": 8260,
@@ -498,8 +478,8 @@
       "hash": "70340db6052259fa01e88c041eb9ffc0c529f70d478f36ae23cea92f50ab79b9"
     },
     "js/albums.js": {
-      "size": 28894,
-      "hash": "7bed59c14c8f1abbe7fc4f862bc859ce24a35e7640b20fd8e8b6a4f779b25366"
+      "size": 28911,
+      "hash": "8def483e237a01c92d537d6b7e14e75b0d8a504098abcf1f18cea6eb8b80a07b"
     },
     "js/audio-status.js": {
       "size": 595,
@@ -518,20 +498,20 @@
       "hash": "5490e63ca4c09efd5047286013c830ea81f8a352dda88c0aa1ccc51381e2ed83"
     },
     "js/script.js": {
-      "size": 49770,
-      "hash": "9a9454d692417f22177bc0ebfa2c86f5f982fda89481b6b7baf2d4e355a0e006"
+      "size": 28293,
+      "hash": "b081bf9a29af1e726279994b3638b3fb4f9da976f271d3ca86da514097a84a47"
     },
     "js/search.js": {
-      "size": 26468,
-      "hash": "a8d59e396d8cad506cf9a8d4744930aecf12d8290c565bd67b0d4bfd7393175f"
+      "size": 18703,
+      "hash": "933ce879b0fa310cf18cf07f40a12797c312feb91d7dc190ebb0b50d5ea12069"
     },
     "js/setlist.js": {
-      "size": 117488,
-      "hash": "1d6855deddcb5613a84901ccb78d855e3c81527ea1406c002bce19aa2af94ffc"
+      "size": 57751,
+      "hash": "87d6d896603af5ed01a421a713468dd5c22a5209a18557fe19355f7c5c1811fa"
     },
     "js/song.js": {
-      "size": 12421,
-      "hash": "ed6f00037bd229564d72f474e1aba0435169baaf14734b590de2798aebf91bcf"
+      "size": 14223,
+      "hash": "491b774f26b5affa9f69a28de7e3f402926ca7e38a90ce092e929d3744d92009"
     },
     "js/youtube-player-japanese-main.js": {
       "size": 15100,
@@ -546,252 +526,316 @@
       "hash": "26cb33493c74bbd16dc204c70a5c8e01df7d6607f8b9192b92b42cbda6a009e3"
     },
     "members.html": {
-      "size": 19619,
-      "hash": "9fb1da7499890eff5a4fb97e78856f92091bdd95e3ab52079940a12139ec6695"
+      "size": 21229,
+      "hash": "804095718daee8cf1494d52ff351ca52f6677b345bedb959114f3f23595e1dde"
     },
     "offline.html": {
       "size": 2944,
       "hash": "9e0bf5f97c3c6aff7b5a1bd9f45d369d69b681b55b6722c931b63b402b9117bb"
     },
     "search.html": {
-      "size": 10146,
-      "hash": "bea9dc1f68da1aadff2146e0af6c5ad29787660f1740707d87f48921c0cf8371"
+      "size": 10769,
+      "hash": "b60bea08117da49ddadd9258b603b6ef700b920127d4d0c6264962fa81f5d38c"
     },
     "setlist.html": {
-      "size": 20054,
-      "hash": "cb349f6183422f68f0a1c4815597b64af001ed75aebc0cabb2e4c9b9ecabf599"
+      "size": 20786,
+      "hash": "8f773c386af28ddc38ae3f5055b8254c6aaca7b1e6db806e2faabb99babd51ed"
     },
     "song/AfterYou.html": {
-      "size": 26142,
-      "hash": "3d793fe9f8cb9c0c7d5d6d40b2f8d96883eb36307f3936f0ab3403648993c488"
+      "size": 26193,
+      "hash": "43be0d2933de86e3814cdbce32480c1422741edf18fe30cb68c4068dc5220013"
     },
     "song/BLEEP.html": {
-      "size": 35312,
-      "hash": "0aa8f17f9fbf3ca491a8eea0c5b66c6be2f5759ba3ab4d2abd9adfee4dc40774"
+      "size": 35446,
+      "hash": "37d90f3b2c47e3fddcee42a5dde7073e69148af1e8461c742fba13dbdfdcee00"
     },
     "song/BLINDSPOT.html": {
-      "size": 30624,
-      "hash": "7a31534e7bbb553cf8b6b0563c8dd5b00228d869b21f39cf68ce79b15e3ae462"
+      "size": 30758,
+      "hash": "10299d75ba2f04635fb5183d5a26b5337080f75077a15a27b28638144417257d"
     },
     "song/Baby.html": {
-      "size": 21516,
-      "hash": "dab3c6f575564f6def056f5b8a69bada3b9d56388523145cbf30a5ef9fd8801f"
+      "size": 21570,
+      "hash": "a56a5c2d01e1d2f4f197daee14d5a32aeca23edba90e828d99d212eb57cdef1f"
     },
     "song/BackDoor.html": {
-      "size": 32436,
-      "hash": "49b46637a51bf6a75f8e890499d5b63c355a00e1c35e019f802cd51c7f57fa3a"
+      "size": 32486,
+      "hash": "a9d3d949e9a6d1c30b12bc466d1b0b2a3351cd50aac0df5d69b55c4ea63a4eee"
     },
     "song/BackThen.html": {
-      "size": 32152,
-      "hash": "1cafd8c75ca4b290562203862b62e190e4ddb46a4373302f1d6ecfe5ddbd58c2"
+      "size": 31328,
+      "hash": "00f635be937f402345f4bef954b99765f81103d4875ef30c441c073b17337066"
     },
     "song/Battle_Ground.html": {
-      "size": 46653,
-      "hash": "8ecd8a4bd3f5c27987052c320eedf7f9ee29f0cda15576db8b9220b6ef73eaa2"
+      "size": 46707,
+      "hash": "67c87bf589c080f3ae40ef533e18c34f8bb519caf60bbe9c9f7830691004de4a"
     },
     "song/CEREMONY.html": {
-      "size": 30980,
-      "hash": "339c60577782d0fa2e55d9d6d1d6392757332edfa60948047fee2f6cf7e80e43"
+      "size": 31114,
+      "hash": "f71130e1013cb896ba12b9952f5be9cb166d44a4c84b3feecfaaf90c0843ab9f"
     },
     "song/CHK-CHK-BOOM.html": {
-      "size": 24695,
-      "hash": "35f6b61cf4915336d8f34455ee63b2fba3bb818451212750ec723d22db966c93"
+      "size": 24829,
+      "hash": "8f5761f3b2cb7aaa90c67984fe81e6ee297b05456cb390fb2818c526905f9cf4"
     },
     "song/CREED.html": {
-      "size": 38224,
-      "hash": "2973161fb0a5b682dea35cbe1da7c0a12f60a1824125af20703668fdd54d5e08"
+      "size": 38344,
+      "hash": "52017ec94c386e43b639ee7483ca727195a7d962572b441723c95c1b289f305d"
     },
     "song/DIVINE.html": {
-      "size": 36899,
-      "hash": "608b65774d952254a0db890f9ead72d0dc7bc465ac2f90bcf06c5e713c6afee8"
+      "size": 36953,
+      "hash": "c1ba8bbcfc4be9cc25f999296d2b0dafe4b45033c0aeceb42a36b552efc4b319"
     },
     "song/District9.html": {
-      "size": 36218,
-      "hash": "dc4aa234f392a267c0580ba12b4d6ea01c2c18fca2419a85b8ba5bee7bd6064b"
+      "size": 36264,
+      "hash": "3e199351357264a04a31ca9d0de4a99f287be56f22077e4840abcdb7880af990"
     },
     "song/DoIt.html": {
-      "size": 34601,
-      "hash": "2f76943b713e6d20384e0dd11ac8a5f119df6c696baddc2c46e67f2149031376"
+      "size": 34655,
+      "hash": "21ec4b0d1e3a37441a4309eee31ae1a85cdcbddbef5ab339282a16d3e9f55d57"
     },
     "song/Dont_Say.html": {
-      "size": 21603,
-      "hash": "c458a7f5676390be3cd10fc6fd9a6cbb49cff901eb9539c8b571eb2a577459f6"
+      "size": 21657,
+      "hash": "85ef564a49aac7f9e62d7e966bcfc0e0c4530f7438215ad5d787948f687983a3"
     },
     "song/Double Knot.html": {
-      "size": 30966,
-      "hash": "73bc27d1c13bf6b58b54066fc48dc32880df49bbc8503c42c18d38378bc4c0b6"
-    },
-    "song/EndlessSun.html": {
-      "size": 26864,
-      "hash": "b8227a48b41a53d3536511d1548e41e25f33b2c33916f2bbf43f3debbf22bd42"
+      "size": 31016,
+      "hash": "54c87ec3d87edac19f054f269a97567dc86da374d46d716555abbf9c98b61476"
     },
     "song/FARMING.html": {
-      "size": 37325,
-      "hash": "568937ab402b4e1f8f1089963d8b873bf88223bedf8567cc48d8bc853eeda6a1"
+      "size": 37375,
+      "hash": "029db06816f1e727d4ed644352efdfad8c2b8ac7ceffa50419e2751ff39d1522"
     },
     "song/God'sMenu.html": {
-      "size": 28253,
-      "hash": "64fda013ef7d65141231b8353bda4b28f96fc1d0587f088063ad68712619731d"
+      "size": 28303,
+      "hash": "a9dd079df0b16d7ff4365bfcc10696bc2b4e45560d1b8fbb64e6281437841bda"
     },
     "song/Goodbye.html": {
-      "size": 22404,
-      "hash": "9efd5fcde7f8742e3c7cdc6f964bba05039c05b65414be9659778b0942448d1c"
+      "size": 22458,
+      "hash": "87e3b25201b6b5078a1910325a571cb88e2665340ba0bb32bee604dbe4aac840"
     },
     "song/HELLEVATOR.html": {
-      "size": 30705,
-      "hash": "1e8e8014975815d35ad7b62ad3e7284bb80843f0e46578c5e2b980592b362afb"
+      "size": 30755,
+      "hash": "e10031072c87343be548080fa9d72809f518abe97d4d70e3063a856b98a6d6b7"
     },
     "song/Hall of fame.html": {
-      "size": 32727,
-      "hash": "2e42a852a476a654ac2047e5df69b991da0262fe17abf404d63b32264f76ba58"
+      "size": 32777,
+      "hash": "f546bd446fa8da870cb92f9698dfaa5da4c15500e6bf4b57b2b944164a3a1e63"
     },
     "song/Happiness.html": {
-      "size": 26781,
-      "hash": "68ea6a43777120dcbb681702c286be8444a625cc5c0eae2d1dde243a77660127"
+      "size": 26835,
+      "hash": "5edf7f240d7bd2ff4f14ced0429bcbb50cd3eca0048d4d39818faf1ed2d7834c"
     },
     "song/Holiday.html": {
-      "size": 26864,
-      "hash": "b8227a48b41a53d3536511d1548e41e25f33b2c33916f2bbf43f3debbf22bd42"
+      "size": 27500,
+      "hash": "642175edc46bf626f1dcee25930e8816ee8995175741a07710a7a2c4c8d0c01f"
     },
     "song/Hug_Me.html": {
-      "size": 15718,
-      "hash": "a709fab2c59aad55c7391e0bb1963e24c987ba1f3463397876f75fec82c74175"
+      "size": 15772,
+      "hash": "7c8251122e9d5d37bebb39988825a8638b3f94ba8dc311a1d23e9e528b9fcd04"
     },
     "song/I Like It.html": {
-      "size": 29679,
-      "hash": "1ea02d857061cc5996ce7f713d80fa795d60c44f467f3181ae9e7e97d6f666c7"
+      "size": 29739,
+      "hash": "c6daac4bc9d1e3332f496d75a9d7055020857d85059173d25fc835e442520259"
     },
     "song/IDO.html": {
-      "size": 33968,
-      "hash": "eb2d1841cddbc83a48ac665996933560298174205fde66be8c5d06475fbe94c3"
+      "size": 34022,
+      "hash": "5bb68215270c0bb8e831ff72793834f77686d4e828ee6f1ba665ac791b2cbe67"
     },
     "song/InMyHead.html": {
-      "size": 27711,
-      "hash": "4d592552ed6e65a195e6be1b1ff1749c2c0f9a51e172522474eb4929f19d36ff"
+      "size": 27845,
+      "hash": "cdf242b31a5eb3f875082a61ebf333b38436b9335ee07e4ad358c90969b46670"
     },
     "song/JJAM.html": {
-      "size": 44830,
-      "hash": "8c6a0186801f036233ecdd38397a4cd7b05657f2efd17d75bf76a99e40396e91"
+      "size": 44880,
+      "hash": "ccb693345277e06a875c63e6417474e3d48b2b679d59defb454adf7e51409a0e"
     },
     "song/LALALALA.html": {
-      "size": 31897,
-      "hash": "991bc5b8880ed80d4479b034ebe3ffc13c61a2910f66bd3c7e8f78a4d2e94c14"
+      "size": 32031,
+      "hash": "38cc68d6a302a1d4f4402436e1d1fe0adad8d4354dce7a195cd417e96cf6e907"
     },
     "song/LIMBO_Lee_Know_Live_CREED.html": {
-      "size": 19069,
-      "hash": "315b700ba51a7ff3e81279811d0b2b335555c302615842f24c2c51712421fe76"
+      "size": 19123,
+      "hash": "9a315af455a5f32d98fe9ad2591847468b8fb28eb00aaa8c8f53376c73169620"
     },
     "song/LOVER.html": {
-      "size": 34220,
-      "hash": "5b4535d5aa56be75af54f43ee388ec8183ef0bed7c3c74606b2799df3d9a11f4"
+      "size": 34274,
+      "hash": "5f7b1e502e8ca0b082e06ea9137ed98331fadfc1d179e9363ea9773b99a612b7"
     },
     "song/MANIAC.html": {
-      "size": 39647,
-      "hash": "f0c62ced91dc37ce8e185ac0a1f5c2ce4f23ec70c5f38e13e8f511ed0f690c45"
+      "size": 39701,
+      "hash": "bb0ba9d5d08bbdf6126a1162a6872edafc1a23eda23dacfd7ac719a20233f455"
     },
     "song/MIC_BRUSH.html": {
-      "size": 16185,
-      "hash": "89370fd98bfa0f7aa871b7b0555af64359afe985697973c27ffc62b6943e5d2e"
+      "size": 16239,
+      "hash": "855ced0f9677de15577f50a35c32cf3fa53e9743ab8cfc8b8bad2d5b17b57f68"
     },
     "song/MIROH.html": {
-      "size": 33083,
-      "hash": "b602bd45dc65723877c309c6664e3b536545765cdb01ca8d3bfb76e4a3b03a29"
+      "size": 33193,
+      "hash": "b51fde234c55a3092f5dec64bc19b38832c841c66d86e81b981f1aa34398c7ba"
     },
     "song/My_Name.html": {
-      "size": 21398,
-      "hash": "9fa1e44f02b8351fe827a09b97008191cdfd983a19d552993b6e59b5d78360c2"
+      "size": 21452,
+      "hash": "91086d41c760aa6cc11a6da7bbb26e91dfbc23cc21131f7042bceb5ce07fd25b"
     },
     "song/PERFUME.html": {
-      "size": 26046,
-      "hash": "82c1c253ef80a74c2a3e6422eb093bb27ea7aad543d5f7b006a54bb1c9b1c024"
+      "size": 26100,
+      "hash": "29fba08fa519a5f7aa56c03b29e6af35540a1753a51d4bacb61c8acf103b1dc5"
     },
     "song/Phoenix.html": {
-      "size": 29574,
-      "hash": "cddbafaf9893239c0b96da37b1e0305c17a31fd2ca8da7d0afb73910774e3f1e"
+      "size": 29708,
+      "hash": "90a8aae1220fe8a96d01c212cef1f016cb777e9f68f9c1ee1e0a38f9f7237945"
     },
     "song/REV_IT_UP.html": {
-      "size": 23465,
-      "hash": "1ba3dc99256472161480757680fe77a2205c7dafc38d3c2db801119ac29ef66f"
+      "size": 23519,
+      "hash": "504a23e377eda40911b1fde9b426f53c8b85e3765f509690f16fb0b170372afc"
     },
     "song/RUN IT.html": {
-      "size": 36997,
-      "hash": "74d4344dbaf100e804a25d40eb300a0f8edd3aec6a01d44c3e9e6b582be3e084"
+      "size": 37047,
+      "hash": "6ab0d11a471d3e971e80ffb8f56f8722e8a31bc457b02f95bf81731de9bc1579"
     },
     "song/Roman_Empire.html": {
-      "size": 30049,
-      "hash": "ed959fa5576f54b683b4ba58def938db48a7fae4f313e640a5e0ee07ef644eb7"
+      "size": 30103,
+      "hash": "ace9949a965a6935aff887d9be9ef925f4ec8f3478643a10647e8d8529b4cfb3"
     },
     "song/S-Class.html": {
-      "size": 38960,
-      "hash": "8c3990e65434975fc02f6b928ac4f9b8d54bf0afa79772d0ab931042408068c3"
+      "size": 39094,
+      "hash": "cdca7fd314bbfbcbe777727a51f689122333877c31aa9f3abb93334f1c44f4ff"
     },
     "song/SLASH.html": {
-      "size": 32130,
-      "hash": "efa0984ad2a0d1b7bb3ac17c9d6652c2f0fe379fa1040933d6875e46b87f491f"
+      "size": 32250,
+      "hash": "7ff91c53c43d43f2ad60800b9d96289a7f45d10733b41dd11ea0af7777c4b2d9"
     },
     "song/STAY.html": {
-      "size": 26723,
-      "hash": "09936eca9c84291cf14e0f16bcd810c32547a4a9b7a4f4c76b6e443bf8d1239d"
+      "size": 26773,
+      "hash": "dc936cb39631731b2af5f3e50a26a2a1206f16aeaf816810d8bb2c422c9a41f0"
     },
     "song/SUIATSU.html": {
-      "size": 40674,
-      "hash": "917638bc6a00a6fcbc9cac77fb2bb56895a333b9def6fb2c7602ae2515500abd"
+      "size": 41414,
+      "hash": "79fe1e63184014a0a8b2d8b55d4488f8fb1da0e4dcab8e49ed23a8c2afd65d5d"
     },
     "song/SideEffects.html": {
-      "size": 29272,
-      "hash": "d50973076e6e6cb6339f9d6d58e6771fb80c35a668dc9eb76e7fed2b943edfc6"
+      "size": 29322,
+      "hash": "83db59ed78ff1d2e6970a43a06e0f1f476679ad71b87e79cb2440062875e2e7f"
     },
     "song/Social-Path.html": {
-      "size": 37896,
-      "hash": "b2dace8934dcf58d03ce53e0d1a5934f4853a97a3ba3f64740ced4c4b9f72c0e"
+      "size": 38450,
+      "hash": "705d51029f03153bc8212091bf4ea4bac90ff5039f58c933f0c3f206c776efdf"
     },
     "song/StarLost.html": {
-      "size": 29505,
-      "hash": "f068ecfc18b472358e12acf960ceb815d24dfa7eea1756fd952e667f1235b661"
+      "size": 29639,
+      "hash": "38cd5af0af596e8fb7a82c1729f08b9ec0c58f9f3b71904678608b52b6ee112c"
     },
     "song/Stray-Kids.html": {
-      "size": 26765,
-      "hash": "ff0c15136151b8bc0c9e4bb3986d8582f551bfd32cd85d68eab127f2852b8380"
+      "size": 26899,
+      "hash": "b9bad205bb9a81dc445f0ff33ce9c0bbc0b80d5edfb2281d6d34dcdbbe7cf8fa"
     },
     "song/THIS&THAT.html": {
-      "size": 35119,
-      "hash": "0d37cbbd3156faafd45db21e1431b2022db5ec0c973a26f18f834c95c95a41a2"
+      "size": 35169,
+      "hash": "8e76870b195906f33741fd7857468a7e28f0571ddc5d26e20fd3ede1a3f994a7"
     },
     "song/TOPLINE.html": {
-      "size": 34475,
-      "hash": "9216c33d0f1b0e92806bd92ccbd952f468c7c7dda85642f5c22e371e18b73420"
+      "size": 34609,
+      "hash": "cec23389a3a13c34f8dc70b7630f07fd1ded5040defc3d9ae00f4c982438a6af"
     },
     "song/The_Little_Things.html": {
-      "size": 26823,
-      "hash": "65a0676e15af8552bc202a4e0e3c38067e57224ee89bc3abfd6eaca2166468cc"
+      "size": 26877,
+      "hash": "6067ea52611c7a32e925f7b49999f236890a892e2450c9aed466218e9bf2f27a"
     },
     "song/Thunderous.html": {
-      "size": 39154,
-      "hash": "7113c80a18e149170332542eca2d661a987e9d4c497b3ff70e01f67b860263f5"
+      "size": 39288,
+      "hash": "2e203bfdfdbcf18d7cd530c34e47f4f4de1829da952fc0af331d5d9ae8140638"
     },
     "song/WayOut.html": {
-      "size": 21974,
-      "hash": "7308bd3ef54fdd8ce8acbb95d5fff4ee7fe4f02bc2604f93f00a6ff38255beb2"
+      "size": 21821,
+      "hash": "b97236e106809db5a6578769d20265298d9b1a4dc769ab2275f1e17f3b0cedd8"
     },
     "song/backtolife.html": {
-      "size": 32854,
-      "hash": "f1d1b63b06522f31544ad32cc88626b54a6e949099573d2619517dfec48cb3c1"
+      "size": 32908,
+      "hash": "c3b1c6585b8dc6a2ac629721d17cf3d64aabe88c1c17df1ca2ddbb044b324e0a"
     },
     "song/into_the_Current.html": {
-      "size": 29574,
-      "hash": "06a9b4e221186559c4a1f1fb25c9f0ecc5962e6f76ba6ee9713fdcb24ae392f4"
+      "size": 29628,
+      "hash": "fad195688164ea5cd2fe4aedc30b887f9ee3432ae81df8433091878acc705924"
     },
     "song/raining stars.html": {
-      "size": 33324,
-      "hash": "cabd51df590f85aa35d6177a8c8b22bfd6a1b9f3b2d38c5da6537f9860c6c02b"
+      "size": 33378,
+      "hash": "951e9b2162f712dcbb8dd7b479d76d2fcca309db16abe6ccade2368e645a21d0"
     },
     "song/still here.html": {
-      "size": 21981,
-      "hash": "c99985f0433576f467a361ac5d5f2f034151c180e015892e02a16b574bc62738"
+      "size": 22035,
+      "hash": "ec3dbba561a9f539979591d075d4f3950104808297258c5f872d5b35e847045e"
     },
     "service-worker.js": {
       "size": 1003,
       "hash": "58f2b1ec606b9711fce51c5d1b5a0a31515b232c0f1af9930aae4438c70c11d7"
+    },
+    "song/Photobook.html": {
+      "size": 23394,
+      "hash": "eb34e0c0244a3f5f5b0e9f98b50e537b138fde6e6c276e2f3644e3746ea04b5d"
+    },
+    "song/TEMPLE.html": {
+      "size": 34839,
+      "hash": "38f3709396c17c29b7e0e68299291295d58ffda0525fcddf6186524307d0d08c"
+    },
+    "song/MESS.html": {
+      "size": 36366,
+      "hash": "5c22894cd0a5c3db45f0201df21ce8358d1256e47b98eb78260986ecdcc9b90f"
+    },
+    "song/FATE.html": {
+      "size": 25214,
+      "hash": "73659eea061d78cf0ab3f5bdeed67f7b1e3c900328de4e9c8c1e39a0bc077ac9"
+    },
+    "song/0801.html": {
+      "size": 34180,
+      "hash": "c94448e7af5991015cfeacbf66f37e75760e5bb7702b5f91534936c7c517288e"
+    },
+    "song/LAST_TAKE.html": {
+      "size": 34675,
+      "hash": "f44baa7e62b283e6623cc8048fa82df15368ec4bca5da1d978085eb4fe10a9ed"
+    },
+    "song/just_a_little.html": {
+      "size": 27810,
+      "hash": "c98b89507de5f799df331f5c29933d3f22a5ac27e2e82d4355a0254aba3dd5d7"
+    },
+    "song/Parade.html": {
+      "size": 31570,
+      "hash": "e8550f72f66890875dfb41e52c64aaa10b340ec2ab22e4695eff24ac3055b13b"
+    },
+    "song/Lonely_Night.html": {
+      "size": 29196,
+      "hash": "1ca2fb6f6645322be69019172cb08fac4cd2dc2f3a1312eb553aa1af7181becc"
+    },
+    "song/Hollow.html": {
+      "size": 26693,
+      "hash": "c8846b37e7c559a64d923024e8535f7764a812dc2a588d228a84e34e36bb905d"
+    },
+    "song/Never_Alone.html": {
+      "size": 22811,
+      "hash": "e43cd6d177531a3f73d2520161d98ff79b73607e53474f00fef8addbb8407082"
+    },
+    "song/Endless_Sun.html": {
+      "size": 20996,
+      "hash": "df924fd8d1c89613914f5503f18b6fabf0524bdfa1fb1a4f35208345d7d1a97f"
+    },
+    "js/setlist-songs.js": {
+      "size": 91,
+      "hash": "c69b60e610002e4094b22e165a377b13db3665817e91d6b66fc40231e49fc279"
+    },
+    "song/Half_Time.html": {
+      "size": 35338,
+      "hash": "ae915ebcd2ed035a54cf49e0e352f667642d5744092e6d1e324fcb954df40998"
+    },
+    "js/songs-data.js": {
+      "size": 28390,
+      "hash": "e8f41ebf6fd95fea3851be3b5a24691a27c6ac527d96220225be3011c686fe0d"
+    },
+    "song/Ghost.html": {
+      "size": 29259,
+      "hash": "47b65a1c5ff7c723ca6ca177d49ed83b58fc2b8d593eda79fb00c394c4ebd9b2"
+    },
+    "js/setlist-live.js": {
+      "size": 44996,
+      "hash": "98cd7e371cc0096561413fb55f297bcdc103f4a4008960da6f9d7f6316b64e4c"
     }
   }
 }
