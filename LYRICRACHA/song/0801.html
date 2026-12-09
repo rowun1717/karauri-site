@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>0801 | LYRICRACHA</title>
+<link href="../css/song.css" rel="stylesheet"/>
+<link href="../css/common-header.css?v=unified-1" rel="stylesheet"/>
+<link href="../images/logo.png" rel="icon" type="image/png"/>
+<link href="../images/icon.png" rel="apple-touch-icon"/>
+
+<meta content="#050505" name="theme-color"/>
+<link href="../css/editorial-permanent.css?v=3" rel="stylesheet"/><link href="../css/no-audio.css?v=1" rel="stylesheet"/><link rel="manifest" href="../manifest.json">
+<meta name="theme-color" content="#050505">
+</head>
+<body>
+<!-- ファイル起動演出 -->
+<div class="file-loader" id="fileLoader">
+<div class="file-loader-inner">
+<p class="loader-code">LYRICRACHA / NOW OPENING</p>
+<h1 data-text="0801">
+        0801
+      </h1>
+<p id="loaderMessage">
+        OPENING LYRIC FILE...
+      </p>
+<div class="loader-bar">
+<span id="loaderProgress"></span>
+</div>
+<p id="loaderPercent">
+        0%
+      </p>
+</div>
+</div>
+<!-- 背景演出 -->
+<div class="song-grid-background"></div>
+<div class="song-scanlines"></div>
+<div class="song-pointer-glow" id="songPointerGlow"></div>
+
+<!-- 共通ヘッダー -->
+<header class="site-header">
+  <a class="header-logo" href="../index.html">
+    <span class="header-logo-main">LYRIC</span>
+    <span class="header-logo-sub">RACHA</span>
+  </a>
+  <nav class="global-nav" id="globalNav" aria-label="メインメニュー">
+    <a href="../index.html">HOME</a>
+    <a href="../about.html">ABOUT</a>
+    <a href="../news.html">NEWS</a>
+    <a href="../index.html#database">LYRICS</a>
+    <a href="../albums.html">ALBUMS</a>
+    <a href="../setlist.html">SETLIST</a>
+    <a href="../search.html">SEARCH</a>
+    <a href="../members.html">MEMBERS</a>
+  </nav>
+  <button class="menu-button" id="menuButton" type="button" aria-controls="globalNav" aria-expanded="false" aria-label="メニューを開く">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+<main>
+<!-- 曲ヒーロー -->
+<section class="song-hero">
+<div class="song-hero-background">
+<img alt="" src="../images/albums/KARMA.png"/>
+</div>
+<div class="song-hero-overlay"></div>
+<div class="song-hero-content">
+<div class="song-cover-panel reveal">
+<div class="cover-header">
+<span>TRACK / SKZ-TBD</span>
+<span class="active-status">
+              ACTIVE
+            </span>
+</div>
+<div class="cover-frame">
+<img alt="0801" src="../images/albums/KARMA.png"/>
+<span class="corner top-left"></span>
+<span class="corner top-right"></span>
+<span class="corner bottom-left"></span>
+<span class="corner bottom-right"></span>
+<div class="cover-scan"></div>
+</div>
+<div class="cover-footer">
+<span>ARTIST / STRAY KIDS</span>
+<span>MADE FOR STAY</span>
+</div>
+</div>
+<div class="song-main-data reveal">
+<p class="song-eyebrow">THE TRACK / LYRICRACHA</p>
+<div class="song-tags">
+<span class="song-tag">
+              Original Song
+            </span>
+<span class="song-tag">
+              KARMA
+            </span>
+</div>
+<h1 class="song-title">
+            0801
+          </h1>
+<p class="song-subtitle">
+            Stray Kids
+          </p>
+<!-- 基本情報＋Credits -->
+<dl class="song-data-table">
+<div>
+<dt>
+         ALBUM
+        </dt>
+<dd>
+         KARMA
+        </dd>
+</div>
+<div>
+<dt>
+         RELEASE
+        </dt>
+<dd>
+         2025.8.22
+        </dd>
+</div>
+<div>
+<dt>
+         UPDATED
+        </dt>
+<dd>
+         2026.12.07
+        </dd>
+</div>
+<div>
+<dt>
+         LANGUAGE
+        </dt>
+<dd>
+         KOREAN / ENGLISH
+        </dd>
+</div>
+<!-- Credits情報 -->
+<div>
+<dt>LYRICS</dt>
+<dd>BANG CHAN, VERSACHOI</dd>
+</div>
+<div>
+<dt>COMPOSED</dt>
+<dd>
+                BANG CHAN, VERSACHOI
+              </dd>
+</div>
+</dl>
+<div class="song-hero-number">NOW FEATURING / 0801</div></div>
+
+</div></section>
+<!-- メンバーカラー -->
+<section class="member-file-section">
+<div class="section-label reveal">
+<p>02 / THE VOICES</p>
+<h2>
+          Part Colors
+        </h2>
+</div>
+<div class="member-filter reveal">
+<button class="member-filter-button active" data-member="all" type="button">
+          ALL
+        </button>
+<button class="member-filter-button chan" data-member="bangchan" type="button">
+          BANG CHAN
+        </button>
+<button class="member-filter-button leeknow" data-member="leeknow" type="button">
+          LEE KNOW
+        </button>
+<button class="member-filter-button changbin" data-member="changbin" type="button">
+          CHANGBIN
+        </button>
+<button class="member-filter-button hyunjin" data-member="hyunjin" type="button">
+          HYUNJIN
+        </button>
+<button class="member-filter-button han" data-member="han" type="button">
+          HAN
+        </button>
+<button class="member-filter-button felix" data-member="felix" type="button">
+          FELIX
+        </button>
+<button class="member-filter-button seungmin" data-member="seungmin" type="button">
+          SEUNGMIN
+        </button>
+<button class="member-filter-button in" data-member="in" type="button">
+          I.N
+        </button>
+</div>
+</section>
+<!-- 歌詞 -->
+<section class="lyrics-section" id="lyrics">
+<div class="lyrics-header reveal">
+<div>
+<p>
+            03 / LYRIC DATABASE
+          </p>
+<h2>
+            Lyrics
+          </h2>
+</div>
+<div class="lyrics-view-controls">
+<button class="view-button active" data-view="all">
+            ALL DATA
+          </button>
+<button class="view-button" data-view="original">
+            ORIGINAL
+          </button>
+<button class="view-button" data-view="kana">
+            KANA
+          </button>
+<button class="view-button" data-view="japanese">
+            JAPANESE
+          </button>
+<button aria-pressed="false" class="view-button fanchant-toggle" id="fanchantToggle" type="button">
+            FANCHANT OFF
+          </button>
+</div>
+</div>
+<div class="lyrics-console">
+<div class="lyrics-console-top">
+<span>
+            FILE : 0801.LYRIC
+          </span>
+<span>
+            STATUS : DECODED
+          </span>
+</div>
+        <!-- SEUNGMIN -->
+        <section class="lyric-block" data-member="seungmin">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">07</span>
+              <span class="member-name">SEUNGMIN</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">アイ ノウ ザット ユア ホールディング オン</p>
+              <p class="line original">I know that you're holding on</p>
+              <p class="line translation">君が必死に耐えていることを知っているよ</p>
+              <p class="line ruby">ユー セイ ザット ユア オーケイ ウェン ユア ノット、ンー</p>
+              <p class="line original">You say that you're okay when you're not, mm</p>
+              <p class="line translation">大丈夫じゃないのに大丈夫だと言うんだね</p>
+            </div>
+          </div>
+        </section>
+        <!-- HAN -->
+        <section class="lyric-block" data-member="han">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">05</span>
+              <span class="member-name">HAN</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">バット ウェン ユア スタック インサイド ザ ダーク（ダーク）</p>
+              <p class="line original">But when you're stuck inside the dark (Dark)</p>
+              <p class="line translation">でも暗闇から抜け出せない時</p>
+              <p class="line ruby">ジャスト ノウ ザット アイム ライト ヒア ウェイティング、レッツ ゴー アンド シー ザ ライト</p>
+              <p class="line original">Just know that I'm right here waiting, let's go and see the light</p>
+              <p class="line translation">僕がここで待っていることを忘れないで 光を見に行こう</p>
+            </div>
+          </div>
+        </section>
+        <!-- FELIX -->
+        <section class="lyric-block" data-member="felix">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">06</span>
+              <span class="member-name">FELIX</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">ゆなに ちゅうぉっとん きょうれ たし（たし）</p>
+              <p class="line original">유난히 추웠던 겨울에 다시 (다시)</p>
+              <p class="line translation">ひときわ寒かった冬に再び（再び）</p>
+              <p class="line ruby">ぽみ おぬん ごっちょろむ</p>
+              <p class="line original">봄이 오는 것처럼</p>
+              <p class="line translation">春が訪れるように</p>
+            </div>
+          </div>
+        </section>
+        <!-- BANG CHAN -->
+        <section class="lyric-block" data-member="bangchan">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">01</span>
+              <span class="member-name">BANG CHAN</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">（オー、ウォー、ウォー）</p>
+              <p class="line original">(Oh, woah, woah)</p>
+              <p class="line translation">（オー、ウォー、ウォー）</p>
+            </div>
+          </div>
+        </section>
+        <!-- HYUNJIN -->
+        <section class="lyric-block" data-member="hyunjin">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">04</span>
+              <span class="member-name">HYUNJIN</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">ゆなに めまるらっとん ったんえ っこち</p>
+              <p class="line original">유난히 메말랐던 땅에 꽃이</p>
+              <p class="line translation">ひときわ乾ききった大地に花が</p>
+            </div>
+          </div>
+        </section>
+        <!-- BANG CHAN -->
+        <section class="lyric-block" data-member="bangchan">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">01</span>
+              <span class="member-name">BANG CHAN</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">（っこち）</p>
+              <p class="line original">(꽃이)</p>
+              <p class="line translation">（花が）</p>
+            </div>
+          </div>
+        </section>
+        <!-- HYUNJIN -->
+        <section class="lyric-block" data-member="hyunjin">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">04</span>
+              <span class="member-name">HYUNJIN</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">ぴおなぬん ごっちょろむ</p>
+              <p class="line original">피어나는 것처럼</p>
+              <p class="line translation">咲くように</p>
+            </div>
+          </div>
+        </section>
+        <!-- I.N -->
+        <section class="lyric-block" data-member="in">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">08</span>
+              <span class="member-name">I.N</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">アイ ノウ ハウ イット フィールズ トゥ ビー アローン</p>
+              <p class="line original">I know how it feels to be alone</p>
+              <p class="line translation">ひとりでいる気持ちは分かるよ</p>
+              <p class="line ruby">アイヴ ワンダード アストレイ、オー、アイヴ ビーン ロスト</p>
+              <p class="line original">I've wandered astray, oh, I've been lost</p>
+              <p class="line translation">僕もさまよい、道に迷ったことがある</p>
+            </div>
+          </div>
+        </section>
+        <!-- SEUNGMIN -->
+        <section class="lyric-block" data-member="seungmin">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">07</span>
+              <span class="member-name">SEUNGMIN</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">レット アウト オール ユア ティアーズ、アイル キープ ユー クロース</p>
+              <p class="line original">Let out all your tears, I'll keep you close</p>
+              <p class="line translation">涙を全部流していいよ、そばにいるから</p>
+              <p class="line ruby">ホールド オン トゥ マイ ハンズ、ドント ギヴ アップ</p>
+              <p class="line original">Hold on to my hands, don't give up</p>
+              <p class="line translation">僕の手を握って、諦めないで</p>
+            </div>
+          </div>
+        </section>
+        <!-- BANG CHAN -->
+        <section class="lyric-block" data-member="bangchan">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">01</span>
+              <span class="member-name">BANG CHAN</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">っこっちょろむ とぅくぴょらん のる うぃへ</p>
+              <p class="line original">꽃처럼 특별한 널 위해</p>
+              <p class="line translation">花のように特別な君のために</p>
+              <p class="line ruby">へっさり どぇお じゅるけ</p>
+              <p class="line original">햇살이 되어 줄게</p>
+              <p class="line translation">日差しになってあげる</p>
+              <p class="line ruby">イッツ ゴナ ビー オーケイ</p>
+              <p class="line original">It's gonna be okay</p>
+              <p class="line translation">きっと大丈夫</p>
+              <p class="line ruby">アイム ライト ヒア</p>
+              <p class="line original">I'm right here</p>
+              <p class="line translation">僕はここにいるよ</p>
+            </div>
+          </div>
+        </section>
+        <!-- LEE KNOW -->
+        <section class="lyric-block" data-member="leeknow">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">02</span>
+              <span class="member-name">LEE KNOW</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">ひむどぅる って のる うぃろへ じゅるけ</p>
+              <p class="line original">힘들 때 널 위로해 줄게</p>
+              <p class="line translation">つらい時は君を慰めてあげる</p>
+              <p class="line ruby">のる うぃへそ ぴょんせん</p>
+              <p class="line original">널 위해서 평생</p>
+              <p class="line translation">君のために一生</p>
+              <p class="line ruby">のれ ぷるろ じゅるけ</p>
+              <p class="line original">노래 불러 줄게</p>
+              <p class="line translation">歌を歌ってあげる</p>
+              <p class="line ruby">アイム ライト ヒア、イェー</p>
+              <p class="line original">I'm right here, yeah</p>
+              <p class="line translation">僕はここにいるよ</p>
+            </div>
+          </div>
+        </section>
+        <!-- I.N -->
+        <section class="lyric-block" data-member="in">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">08</span>
+              <span class="member-name">I.N</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">アイル ステイ フォーエヴァー</p>
+              <p class="line original">I'll stay forever</p>
+              <p class="line translation">ずっとそばにいるよ</p>
+              <p class="line ruby">オー、アイル ステイ ヒア</p>
+              <p class="line original">Oh, I'll stay here</p>
+              <p class="line translation">ここにいるよ</p>
+              <p class="line ruby">アイル ステイ フォーエヴァー</p>
+              <p class="line original">I'll stay forever</p>
+              <p class="line translation">ずっとそばにいるよ</p>
+              <p class="line ruby">オー、アイル ステイ ヒア</p>
+              <p class="line original">Oh, I'll stay here</p>
+              <p class="line translation">ここにいるよ</p>
+            </div>
+          </div>
+        </section>
+        <!-- HYUNJIN -->
+        <section class="lyric-block" data-member="hyunjin">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">04</span>
+              <span class="member-name">HYUNJIN</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">アイル ステイ フォーエヴァー</p>
+              <p class="line original">I'll stay forever</p>
+              <p class="line translation">ずっとそばにいるよ</p>
+              <p class="line ruby">オー、アイル ステイ ヒア</p>
+              <p class="line original">Oh, I'll stay here</p>
+              <p class="line translation">ここにいるよ</p>
+              <p class="line ruby">アイル ステイ フォーエヴァー</p>
+              <p class="line original">I'll stay forever</p>
+              <p class="line translation">ずっとそばにいるよ</p>
+            </div>
+          </div>
+        </section>
+        <!-- LEE KNOW -->
+        <section class="lyric-block" data-member="leeknow">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">02</span>
+              <span class="member-name">LEE KNOW</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">アイム ライト ヒア</p>
+              <p class="line original">I'm right here</p>
+              <p class="line translation">僕はここにいるよ</p>
+            </div>
+          </div>
+        </section>
+        <!-- CHANGBIN -->
+        <section class="lyric-block" data-member="changbin">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">03</span>
+              <span class="member-name">CHANGBIN</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">ちゃる はご いっそ</p>
+              <p class="line original">잘 하고 있어</p>
+              <p class="line translation">よくやっているよ</p>
+              <p class="line ruby">らぬん まるる すべく ぽん とぅろど</p>
+              <p class="line original">라는 말을 수백 번 들어도</p>
+              <p class="line translation">という言葉を何百回聞いても</p>
+              <p class="line ruby">ね まむでろ あんどぇぬん なるどぅり</p>
+              <p class="line original">내 맘대로 안되는 날들이</p>
+              <p class="line translation">思い通りにならない日々が</p>
+              <p class="line ruby">ぷんみょん いんぬん ごっと のむな ちゃる あるご いんぬん ごる</p>
+              <p class="line original">분명 있는 것도 너무나 잘 알고 있는 걸</p>
+              <p class="line translation">確かにあることもよく分かっているよ</p>
+              <p class="line ruby">ひむどぅるだご くにゃん うぇちょ</p>
+              <p class="line original">힘들다고 그냥 외쳐</p>
+              <p class="line translation">つらいって思いきり叫んで</p>
+              <p class="line ruby">そく しうぉなん ちぇ なわ はむっけ たるりょ</p>
+              <p class="line original">속 시원한 채 나와 함께 달려</p>
+              <p class="line translation">すっきりした気持ちで僕と一緒に走ろう</p>
+              <p class="line ruby">はん がじまん やくっそけ じゅぉ ちょるて いっち ま</p>
+              <p class="line original">한 가지만 약속해 줘 절대 잊지 마</p>
+              <p class="line translation">一つだけ約束して 絶対に忘れないで</p>
+              <p class="line ruby">ほんじゃが あにん ごる</p>
+              <p class="line original">혼자가 아닌 걸</p>
+              <p class="line translation">ひとりじゃないことを</p>
+            </div>
+          </div>
+        </section>
+        <!-- HAN -->
+        <section class="lyric-block" data-member="han">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">05</span>
+              <span class="member-name">HAN</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">アイ ノウ ハウ イット フィールズ トゥ ビー アローン</p>
+              <p class="line original">I know how it feels to be alone</p>
+              <p class="line translation">ひとりでいる気持ちは分かるよ</p>
+              <p class="line ruby">アイヴ ワンダード アストレイ、オー、アイヴ ビーン ロスト</p>
+              <p class="line original">I've wandered astray, oh, I've been lost</p>
+              <p class="line translation">僕もさまよい、道に迷ったことがある</p>
+            </div>
+          </div>
+        </section>
+        <!-- BANG CHAN -->
+        <section class="lyric-block" data-member="bangchan">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">01</span>
+              <span class="member-name">BANG CHAN</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">レット アウト オール ユア ティアーズ、アイル キープ ユー クロース</p>
+              <p class="line original">Let out all your tears, I'll keep you close</p>
+              <p class="line translation">涙を全部流していいよ、そばにいるから</p>
+              <p class="line ruby">ホールド オン トゥ マイ ハンズ、ドント ギヴ アップ</p>
+              <p class="line original">Hold on to my hands, don't give up</p>
+              <p class="line translation">僕の手を握って、諦めないで</p>
+            </div>
+          </div>
+        </section>
+        <!-- FELIX -->
+        <section class="lyric-block" data-member="felix">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">06</span>
+              <span class="member-name">FELIX</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">ユア ドゥーイング グレイト、オーケイ？</p>
+              <p class="line original">You're doing great, okay?</p>
+              <p class="line translation">よくやっているよ、いいね？</p>
+              <p class="line ruby">ブルーミング イン ザ レイン</p>
+              <p class="line original">Blooming in the rain</p>
+              <p class="line translation">雨の中で花を咲かせて</p>
+              <p class="line ruby">アイル オールウェイズ ステイ</p>
+              <p class="line original">I'll always stay</p>
+              <p class="line translation">いつもそばにいるよ</p>
+              <p class="line ruby">ライト ヒア、オール デイ</p>
+              <p class="line original">Right here, all day</p>
+              <p class="line translation">一日中ここにいるよ</p>
+            </div>
+          </div>
+        </section>
+        <!-- HAN -->
+        <section class="lyric-block" data-member="han">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">05</span>
+              <span class="member-name">HAN</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">ユア ドゥーイング グレイト</p>
+              <p class="line original">You're doing great</p>
+              <p class="line translation">よくやっているよ</p>
+              <p class="line ruby">ブルーミング イン ザ レイン</p>
+              <p class="line original">Blooming in the rain</p>
+              <p class="line translation">雨の中で花を咲かせて</p>
+              <p class="line ruby">アイル オールウェイズ ステイ</p>
+              <p class="line original">I'll always stay</p>
+              <p class="line translation">いつもそばにいるよ</p>
+              <p class="line ruby">ライト ヒア</p>
+              <p class="line original">Right here</p>
+              <p class="line translation">ここにいるよ</p>
+            </div>
+          </div>
+        </section>
+        <!-- LEE KNOW -->
+        <section class="lyric-block" data-member="leeknow">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">02</span>
+              <span class="member-name">LEE KNOW</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">っこっちょろむ とぅくぴょらん のる うぃへ</p>
+              <p class="line original">꽃처럼 특별한 널 위해</p>
+              <p class="line translation">花のように特別な君のために</p>
+              <p class="line ruby">へっさり どぇお じゅるけ</p>
+              <p class="line original">햇살이 되어 줄게</p>
+              <p class="line translation">日差しになってあげる</p>
+              <p class="line ruby">イッツ ゴナ ビー オーケイ</p>
+              <p class="line original">It's gonna be okay</p>
+              <p class="line translation">きっと大丈夫</p>
+              <p class="line ruby">アイム ライト ヒア</p>
+              <p class="line original">I'm right here</p>
+              <p class="line translation">僕はここにいるよ</p>
+            </div>
+          </div>
+        </section>
+        <!-- SEUNGMIN -->
+        <section class="lyric-block" data-member="seungmin">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">07</span>
+              <span class="member-name">SEUNGMIN</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">ひむどぅる って のる うぃろへ じゅるけ</p>
+              <p class="line original">힘들 때 널 위로해 줄게</p>
+              <p class="line translation">つらい時は君を慰めてあげる</p>
+              <p class="line ruby">のる うぃへそ ぴょんせん</p>
+              <p class="line original">널 위해서 평생</p>
+              <p class="line translation">君のために一生</p>
+              <p class="line ruby">のれ ぷるろ じゅるけ</p>
+              <p class="line original">노래 불러 줄게</p>
+              <p class="line translation">歌を歌ってあげる</p>
+              <p class="line ruby">アイム ライト ヒア、イェー</p>
+              <p class="line original">I'm right here, yeah</p>
+              <p class="line translation">僕はここにいるよ</p>
+            </div>
+          </div>
+        </section>
+        <!-- HYUNJIN -->
+        <section class="lyric-block" data-member="hyunjin">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">04</span>
+              <span class="member-name">HYUNJIN</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">アイル ステイ フォーエヴァー</p>
+              <p class="line original">I'll stay forever</p>
+              <p class="line translation">ずっとそばにいるよ</p>
+              <p class="line ruby">オー、アイル ステイ ヒア</p>
+              <p class="line original">Oh, I'll stay here</p>
+              <p class="line translation">ここにいるよ</p>
+              <p class="line ruby">アイル ステイ フォーエヴァー</p>
+              <p class="line original">I'll stay forever</p>
+              <p class="line translation">ずっとそばにいるよ</p>
+              <p class="line ruby">オー、アイル ステイ ヒア</p>
+              <p class="line original">Oh, I'll stay here</p>
+              <p class="line translation">ここにいるよ</p>
+            </div>
+          </div>
+        </section>
+        <!-- I.N -->
+        <section class="lyric-block" data-member="in">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">08</span>
+              <span class="member-name">I.N</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">アイル ステイ フォーエヴァー</p>
+              <p class="line original">I'll stay forever</p>
+              <p class="line translation">ずっとそばにいるよ</p>
+              <p class="line ruby">オー、アイル ステイ ヒア</p>
+              <p class="line original">Oh, I'll stay here</p>
+              <p class="line translation">ここにいるよ</p>
+              <p class="line ruby">アイル ステイ フォーエヴァー</p>
+              <p class="line original">I'll stay forever</p>
+              <p class="line translation">ずっとそばにいるよ</p>
+            </div>
+          </div>
+        </section>
+        <!-- LEE KNOW -->
+        <section class="lyric-block" data-member="leeknow">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">02</span>
+              <span class="member-name">LEE KNOW</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">アイム ライト ヒア</p>
+              <p class="line original">I'm right here</p>
+              <p class="line translation">僕はここにいるよ</p>
+            </div>
+          </div>
+        </section>
+        <!-- CHANGBIN -->
+        <section class="lyric-block" data-member="changbin">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">03</span>
+              <span class="member-name">CHANGBIN</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">アイル ステイ フォーエヴァー</p>
+              <p class="line original">I'll stay forever</p>
+              <p class="line translation">ずっとそばにいるよ</p>
+              <p class="line ruby">オー、アイル ステイ ヒア</p>
+              <p class="line original">Oh, I'll stay here</p>
+              <p class="line translation">ここにいるよ</p>
+              <p class="line ruby">アイル ステイ フォーエヴァー</p>
+              <p class="line original">I'll stay forever</p>
+              <p class="line translation">ずっとそばにいるよ</p>
+              <p class="line ruby">オー、アイル ステイ ヒア</p>
+              <p class="line original">Oh, I'll stay here</p>
+              <p class="line translation">ここにいるよ</p>
+            </div>
+          </div>
+        </section>
+        <!-- FELIX -->
+        <section class="lyric-block" data-member="felix">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">06</span>
+              <span class="member-name">FELIX</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">アイル ステイ フォーエヴァー</p>
+              <p class="line original">I'll stay forever</p>
+              <p class="line translation">ずっとそばにいるよ</p>
+              <p class="line ruby">オー、アイル ステイ ヒア</p>
+              <p class="line original">Oh, I'll stay here</p>
+              <p class="line translation">ここにいるよ</p>
+              <p class="line ruby">アイル ステイ フォーエヴァー</p>
+              <p class="line original">I'll stay forever</p>
+              <p class="line translation">ずっとそばにいるよ</p>
+            </div>
+          </div>
+        </section>
+        <!-- BANG CHAN -->
+        <section class="lyric-block" data-member="bangchan">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">01</span>
+              <span class="member-name">BANG CHAN</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">アイム ライト ヒア</p>
+              <p class="line original">I'm right here</p>
+              <p class="line translation">僕はここにいるよ</p>
+            </div>
+          </div>
+        </section>
+<div class="lyrics-console-bottom">
+<span>
+            END OF FILE
+          </span>
+<span>
+            DATA VERIFIED
+          </span>
+</div>
+</div>
+</section>
+</main>
+<footer class="song-footer">
+<div>
+<strong>
+        SKZ LYRIC LAB
+      </strong>
+<p>
+        Stray Kids unofficial lyrics fan site.
+      </p>
+</div>
+<span class="footer-online">
+      DATABASE ONLINE
+    </span>
+<a href="../offline.html" style="display:inline-block;margin:12px 20px;color:#d9d9df;font-size:12px;text-decoration:underline;text-underline-offset:4px">OFFLINE MODE / オフライン保存</a>
+</footer>
+<button aria-label="ページ上部へ戻る" class="song-page-top" id="songPageTop" type="button">
+    ↑
+  </button>
+<script src="../js/song.js"></script>
+<script src="../js/offline-register.js" defer></script>
+</body>
+</html>

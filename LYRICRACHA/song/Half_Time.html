@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Half Time | LYRICRACHA</title>
+<link href="../css/song.css" rel="stylesheet"/>
+<link href="../css/common-header.css?v=unified-1" rel="stylesheet"/>
+<link href="../images/logo.png" rel="icon" type="image/png"/>
+<link href="../images/icon.png" rel="apple-touch-icon"/>
+
+<meta content="#050505" name="theme-color"/>
+<link href="../css/editorial-permanent.css?v=3" rel="stylesheet"/><link href="../css/no-audio.css?v=1" rel="stylesheet"/><link rel="manifest" href="../manifest.json">
+<meta name="theme-color" content="#050505">
+</head>
+<body>
+<!-- ファイル起動演出 -->
+<div class="file-loader" id="fileLoader">
+<div class="file-loader-inner">
+<p class="loader-code">LYRICRACHA / NOW OPENING</p>
+<h1 data-text="Half Time">
+        Half Time
+      </h1>
+<p id="loaderMessage">
+        OPENING LYRIC FILE...
+      </p>
+<div class="loader-bar">
+<span id="loaderProgress"></span>
+</div>
+<p id="loaderPercent">
+        0%
+      </p>
+</div>
+</div>
+<!-- 背景演出 -->
+<div class="song-grid-background"></div>
+<div class="song-scanlines"></div>
+<div class="song-pointer-glow" id="songPointerGlow"></div>
+
+<!-- 共通ヘッダー -->
+<header class="site-header">
+  <a class="header-logo" href="../index.html">
+    <span class="header-logo-main">LYRIC</span>
+    <span class="header-logo-sub">RACHA</span>
+  </a>
+  <nav class="global-nav" id="globalNav" aria-label="メインメニュー">
+    <a href="../index.html">HOME</a>
+    <a href="../about.html">ABOUT</a>
+    <a href="../news.html">NEWS</a>
+    <a href="../index.html#database">LYRICS</a>
+    <a href="../albums.html">ALBUMS</a>
+    <a href="../setlist.html">SETLIST</a>
+    <a href="../search.html">SEARCH</a>
+    <a href="../members.html">MEMBERS</a>
+  </nav>
+  <button class="menu-button" id="menuButton" type="button" aria-controls="globalNav" aria-expanded="false" aria-label="メニューを開く">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+<main>
+<!-- 曲ヒーロー -->
+<section class="song-hero">
+<div class="song-hero-background">
+<img alt="" src="../images/albums/KARMA.png"/>
+</div>
+<div class="song-hero-overlay"></div>
+<div class="song-hero-content">
+<div class="song-cover-panel reveal">
+<div class="cover-header">
+<span>TRACK / SKZ-TBD</span>
+<span class="active-status">
+              ACTIVE
+            </span>
+</div>
+<div class="cover-frame">
+<img alt="Half Time" src="../images/albums/KARMA.png"/>
+<span class="corner top-left"></span>
+<span class="corner top-right"></span>
+<span class="corner bottom-left"></span>
+<span class="corner bottom-right"></span>
+<div class="cover-scan"></div>
+</div>
+<div class="cover-footer">
+<span>ARTIST / STRAY KIDS</span>
+<span>MADE FOR STAY</span>
+</div>
+</div>
+<div class="song-main-data reveal">
+<p class="song-eyebrow">THE TRACK / LYRICRACHA</p>
+<div class="song-tags">
+<span class="song-tag">
+              Original Song
+            </span>
+<span class="song-tag">
+              KARMA
+            </span>
+</div>
+<h1 class="song-title">
+            Half Time
+          </h1>
+<p class="song-subtitle">
+            Stray Kids
+          </p>
+<!-- 基本情報＋Credits -->
+<dl class="song-data-table">
+<div>
+<dt>
+         ALBUM
+        </dt>
+<dd>
+         KARMA
+        </dd>
+</div>
+<div>
+<dt>
+         RELEASE
+        </dt>
+<dd>
+         2025.08.22
+        </dd>
+</div>
+<div>
+<dt>
+         UPDATED
+        </dt>
+<dd>
+         2026.12.07
+        </dd>
+</div>
+<div>
+<dt>
+         LANGUAGE
+        </dt>
+<dd>
+         KOREAN / ENGLISH
+        </dd>
+</div>
+<!-- Credits情報 -->
+<div>
+<dt>LYRICS</dt>
+<dd>	BANG CHAN, CHANGBIN, HAN</dd>
+</div>
+<div>
+<dt>COMPOSED</dt>
+<dd>
+                BANG CHAN, CHANGBIN, HAN, VERSACHOI
+              </dd>
+</div>
+</dl>
+<div class="song-hero-number">NOW FEATURING / Half Time</div></div>
+
+</div></section>
+<!-- メンバーカラー -->
+<section class="member-file-section">
+<div class="section-label reveal">
+<p>02 / THE VOICES</p>
+<h2>
+          Part Colors
+        </h2>
+</div>
+<div class="member-filter reveal">
+<button class="member-filter-button active" data-member="all" type="button">
+          ALL
+        </button>
+<button class="member-filter-button chan" data-member="bangchan" type="button">
+          BANG CHAN
+        </button>
+<button class="member-filter-button leeknow" data-member="leeknow" type="button">
+          LEE KNOW
+        </button>
+<button class="member-filter-button changbin" data-member="changbin" type="button">
+          CHANGBIN
+        </button>
+<button class="member-filter-button hyunjin" data-member="hyunjin" type="button">
+          HYUNJIN
+        </button>
+<button class="member-filter-button han" data-member="han" type="button">
+          HAN
+        </button>
+<button class="member-filter-button felix" data-member="felix" type="button">
+          FELIX
+        </button>
+<button class="member-filter-button seungmin" data-member="seungmin" type="button">
+          SEUNGMIN
+        </button>
+<button class="member-filter-button in" data-member="in" type="button">
+          I.N
+        </button>
+</div>
+</section>
+<!-- 歌詞 -->
+<section class="lyrics-section" id="lyrics">
+<div class="lyrics-header reveal">
+<div>
+<p>
+            03 / LYRIC DATABASE
+          </p>
+<h2>
+            Lyrics
+          </h2>
+</div>
+<div class="lyrics-view-controls">
+<button class="view-button active" data-view="all">
+            ALL DATA
+          </button>
+<button class="view-button" data-view="original">
+            ORIGINAL
+          </button>
+<button class="view-button" data-view="kana">
+            KANA
+          </button>
+<button class="view-button" data-view="japanese">
+            JAPANESE
+          </button>
+<button aria-pressed="false" class="view-button fanchant-toggle" id="fanchantToggle" type="button">
+            FANCHANT OFF
+          </button>
+</div>
+</div>
+<div class="lyrics-console">
+<div class="lyrics-console-top">
+<span>
+            FILE : Half_Time.LYRIC
+          </span>
+<span>
+            STATUS : DECODED
+          </span>
+</div>
+        <!-- CHANGBIN -->
+        <section class="lyric-block" data-member="changbin">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">03</span>
+              <span class="member-name">CHANGBIN</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">ちょんばんじょん あじっかじん ちょんばんじょん っくち ぼよ? こんばんじょ</p>
+              <p class="line original">전반전 아직까진 전반전 끝이 보여? 건방져</p>
+              <p class="line translation">前半戦、まだまだこれからだ　終わりが見えるって？ 生意気言うなよ</p>
+              <p class="line ruby">しじゃぎ ばにに いじぇ しじゃぎじ てじゃんじょん</p>
+              <p class="line original">시작이 반이니 이제 시작이지 대장정</p>
+              <p class="line translation">始まりが半分っていうなら、今からが本当の長い戦いだ</p>
+              <p class="line ruby">うるりぬん ウィッスル た もんちたる て ハッスル</p>
+              <p class="line original">울리는 whistle, 다 멈칫할 때 hustle</p>
+              <p class="line translation">笛が鳴り響き、みんなが止まるその瞬間にも走り続ける</p>
+              <p class="line ruby">ばるふぃはじ ほるる ちるる きする</p>
+              <p class="line original">발휘하지 허를 찌를 기술</p>
+              <p class="line translation">相手の意表を突く技を繰り出す</p>
+            </div>
+          </div>
+        </section>
+        <!-- HYUNJIN -->
+        <section class="lyric-block" data-member="hyunjin">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">04</span>
+              <span class="member-name">HYUNJIN</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">きふぇるる もっ ちゃっこ ほっぱるじる</p>
+              <p class="line original">기회를 못 잡고 헛발질</p>
+              <p class="line translation">チャンスを掴めず空振りする奴らとは</p>
+              <p class="line ruby">はぬん えどぅるぐぁん たるげ なん ほったり</p>
+              <p class="line original">하는 애들관 다르게 난 헛다리</p>
+              <p class="line translation">俺は違う、外さない</p>
+              <p class="line ruby">いぇすれ きょんじえ おるる ファンタスティッかん</p>
+              <p class="line original">예술의 경지에 오를 fantastic한</p>
+              <p class="line translation">芸術の域に達するほどの</p>
+            </div>
+          </div>
+        </section>
+        <!-- CHANGBIN -->
+        <section class="lyric-block" data-member="changbin">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">03</span>
+              <span class="member-name">CHANGBIN</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">なまね リズム リズム リードゼム</p>
+              <p class="line original">나만의 rhythm, rhythm, lead them</p>
+              <p class="line translation">俺だけのリズムで導いていく</p>
+            </div>
+          </div>
+        </section>
+        <!-- SEUNGMIN -->
+        <section class="lyric-block" data-member="seungmin">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">07</span>
+              <span class="member-name">SEUNGMIN</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">ゼイドン ノウ ワッツ カミン ネクスト</p>
+              <p class="line original">They don’t know what’s coming next</p>
+              <p class="line translation">誰も次に何が起こるか分からない</p>
+              <p class="line ruby">ちょんするじょぎん ムービン</p>
+              <p class="line original">전술적인 movin’</p>
+              <p class="line translation">戦略的に動き続ける</p>
+              <p class="line ruby">ぱんじょね ぱんじょね よんげ</p>
+              <p class="line original">반전의 반전의 연계</p>
+              <p class="line translation">逆転に次ぐ逆転の連携プレー</p>
+              <p class="line ruby">トゥリッピン エン トゥリッピン てそんごんうる トゥラッピン</p>
+              <p class="line original">Trippin’ and trippin’, 대성공을 trappin’</p>
+              <p class="line translation">つまずきながらも、大成功をつかむ</p>
+            </div>
+          </div>
+        </section>
+        <!-- LEE KNOW -->
+        <section class="lyric-block" data-member="leeknow">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">02</span>
+              <span class="member-name">LEE KNOW</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">ぷでぃちご のもじょど</p>
+              <p class="line original">부딪히고 넘어져도</p>
+              <p class="line translation">ぶつかっても、転んでも</p>
+              <p class="line ruby">ゼアズ ノー トラブル オン マイ ウェイ</p>
+              <p class="line original">There’s no trouble on my way-ay</p>
+              <p class="line translation">俺の道を止めるものはない</p>
+              <p class="line ruby">すまぬん くぁじょんい まんどぅろねる リザルト</p>
+              <p class="line original">수많은 과정이 만들어 낼 resu-u-ult</p>
+              <p class="line translation">数え切れない過程が結果を生み出す</p>
+            </div>
+          </div>
+        </section>
+        <!-- BANG CHAN -->
+        <section class="lyric-block" data-member="bangchan">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">01</span>
+              <span class="member-name">BANG CHAN</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">アイム アット ザ ハーフタイム プレイタイム</p>
+              <p class="line original">I’m at the half time, play time</p>
+              <p class="line translation">ハーフタイム、遊びの時間</p>
+              <p class="line ruby">ナウ アイム ジャスト ゲッティン スターテッド</p>
+              <p class="line original">Now I’m (Now I’m) just getting started</p>
+              <p class="line translation">でも今がようやく始まりなんだ</p>
+              <p class="line ruby">アット マイ プライムタイム</p>
+              <p class="line original">At my prime time</p>
+              <p class="line translation">俺の全盛期はこれから</p>
+              <p class="line ruby">ノー アイム ノット ゴナ ストップ イット ナウ</p>
+              <p class="line original">No, I’m (No, I’m) not gonna stop it now</p>
+              <p class="line translation">止まるつもりなんてない</p>
+            </div>
+          </div>
+        </section>
+        <!-- I.N -->
+        <section class="lyric-block" data-member="in">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">08</span>
+              <span class="member-name">I.N</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">はむそんうる だ とっとぅりょ ゲッ アウト マイ ウェイ</p>
+              <p class="line original">함성을 다 터뜨려, get out my way</p>
+              <p class="line translation">歓声を爆発させろ、どけよ俺の前から</p>
+              <p class="line ruby">あじっ のもがぎど ちょにや たうむ チャプター</p>
+              <p class="line original">아직 넘어가기도 전이야 다음 chapter</p>
+              <p class="line translation">まだ次の章に入る前の段階だ</p>
+              <p class="line ruby">いるきじ シンドローム ディス イズ アワ プレイ</p>
+              <p class="line original">일으키지 syndrome, this is our play</p>
+              <p class="line translation">新しいシンドロームを巻き起こす、これが俺たちのプレイ</p>
+            </div>
+          </div>
+        </section>
+        <!-- HAN -->
+        <section class="lyric-block" data-member="han">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">05</span>
+              <span class="member-name">HAN</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">ちょんばんじょん ぱんじょね ぱんじょん</p>
+              <p class="line original">전반전 반전의 반전</p>
+              <p class="line translation">前半戦の“逆転の逆転”</p>
+            </div>
+          </div>
+        </section>
+        <!-- FELIX -->
+        <section class="lyric-block" data-member="felix">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">06</span>
+              <span class="member-name">FELIX</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">ウィア ノット ダン イェッ ぱむせ たるりょど たんちぇ</p>
+              <p class="line original">We’re not done yet, 밤새 달려도 당최</p>
+              <p class="line translation">まだ終わってない、夜通し走り続けても</p>
+              <p class="line ruby">くんなじ あぬん きょんぎ ほるっしん ばんで</p>
+              <p class="line original">끝나지 않은 경기, 훨씬 방대</p>
+              <p class="line translation">終わらない試合は、もっと広がっていく</p>
+              <p class="line ruby">はげ こじょが プレイ ウィ ゴ バモス</p>
+              <p class="line original">하게 커져가 play, we go vamos</p>
+              <p class="line translation">プレイはどんどん大きくなる、さあ行こう</p>
+            </div>
+          </div>
+        </section>
+        <!-- ALL -->
+        <section class="lyric-block all-members-part" data-member="all-members">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">00</span>
+              <span class="member-name">ALL</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">ウノ ドス トレス クアトロ</p>
+              <p class="line original">Uno, dos, tres, cuatro</p>
+              <p class="line translation">1、2、3、4！</p>
+            </div>
+          </div>
+        </section>
+        <!-- HAN -->
+        <section class="lyric-block" data-member="han">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">05</span>
+              <span class="member-name">HAN</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">ちゅるばるそんぶと いみ もどぅ そんじょむ</p>
+              <p class="line original">출발선부터 이미 모두 선점</p>
+              <p class="line translation">スタートからすでに俺たちのものだ</p>
+              <p class="line ruby">ウォント フォール ダウン アイ ウォント フォール ダウン</p>
+              <p class="line original">Won’t fall down, I won’t fall down</p>
+              <p class="line translation">倒れることはない、絶対に負けない</p>
+              <p class="line ruby">アイマ ムーヴ オン あん どぇど どぇりょ ぺろ ど</p>
+              <p class="line original">I’ma move on, 안 돼도 되려 배로 더</p>
+              <p class="line translation">ダメでもむしろ倍にして取り返す</p>
+            </div>
+          </div>
+        </section>
+        <!-- HYUNJIN -->
+        <section class="lyric-block" data-member="hyunjin">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">04</span>
+              <span class="member-name">HYUNJIN</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">ちゃむかん たらじゃばったご ぴしっ ア</p>
+              <p class="line original">잠깐 따라잡았다고 피식, ah</p>
+              <p class="line translation">ちょっと追いついたくらいで笑ってんじゃねえよ</p>
+            </div>
+          </div>
+        </section>
+        <!-- FELIX -->
+        <section class="lyric-block" data-member="felix">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">06</span>
+              <span class="member-name">FELIX</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">ゼイドン ノウ ワッツ カミン ネクスト</p>
+              <p class="line original">They don’t know what’s coming next</p>
+              <p class="line translation">誰も次に何が起こるか分からない</p>
+              <p class="line ruby">ちょんするじょぎん ムービン</p>
+              <p class="line original">전술적인 movin’</p>
+              <p class="line translation">戦略的に動き続ける</p>
+              <p class="line ruby">ぱんじょね ぱんじょね よんげ</p>
+              <p class="line original">반전의 반전의 연계</p>
+              <p class="line translation">逆転に次ぐ逆転の連携プレー</p>
+              <p class="line ruby">トゥリッピン エン トゥリッピン てそんごんうる トゥラッピン</p>
+              <p class="line original">Trippin’ and trippin’, 대성공을 trappin’</p>
+              <p class="line translation">つまずきながらも、大成功をつかむ</p>
+            </div>
+          </div>
+        </section>
+        <!-- I.N -->
+        <section class="lyric-block" data-member="in">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">08</span>
+              <span class="member-name">I.N</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">ぷでぃちご のもじょど</p>
+              <p class="line original">부딪히고 넘어져도</p>
+              <p class="line translation">ぶつかっても、転んでも</p>
+              <p class="line ruby">ゼアズ ノー トラブル オン マイ ウェイ</p>
+              <p class="line original">There’s no trouble on my way-ay</p>
+              <p class="line translation">俺の道を止めるものはない</p>
+              <p class="line ruby">すまぬん くぁじょんい まんどぅろねる リザルト</p>
+              <p class="line original">수많은 과정이 만들어 낼 resu-u-ult</p>
+              <p class="line translation">数え切れない過程が結果を生み出す</p>
+            </div>
+          </div>
+        </section>
+        <!-- SEUNGMIN -->
+        <section class="lyric-block" data-member="seungmin">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">07</span>
+              <span class="member-name">SEUNGMIN</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">アイム アット ザ ハーフタイム プレイタイム</p>
+              <p class="line original">I’m at the half time, play time</p>
+              <p class="line translation">ハーフタイム、遊びの時間</p>
+              <p class="line ruby">ナウ アイム ジャスト ゲッティン スターテッド</p>
+              <p class="line original">Now I’m (Now I’m) just getting started</p>
+              <p class="line translation">でも今がようやく始まりなんだ</p>
+              <p class="line ruby">アット マイ プライムタイム</p>
+              <p class="line original">At my prime time</p>
+              <p class="line translation">俺の全盛期はこれから</p>
+              <p class="line ruby">ノー アイム ノット ゴナ ストップ イット ナウ</p>
+              <p class="line original">No, I’m (No, I’m) not gonna stop it now</p>
+              <p class="line translation">止まるつもりなんてない</p>
+            </div>
+          </div>
+        </section>
+        <!-- LEE KNOW -->
+        <section class="lyric-block" data-member="leeknow">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">02</span>
+              <span class="member-name">LEE KNOW</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">はむそんうる だ とっとぅりょ ゲッ アウト マイ ウェイ</p>
+              <p class="line original">함성을 다 터뜨려, get out my way</p>
+              <p class="line translation">歓声を爆発させろ、どけよ俺の前から</p>
+              <p class="line ruby">あじっ のもがぎど ちょにや たうむ チャプター</p>
+              <p class="line original">아직 넘어가기도 전이야 다음 chapter</p>
+              <p class="line translation">まだ次の章に入る前の段階だ</p>
+              <p class="line ruby">いるきじ シンドローム ディス イズ アワ プレイ</p>
+              <p class="line original">일으키지 syndrome, this is our play</p>
+              <p class="line translation">新しいシンドロームを巻き起こす、これが俺たちのプレイ</p>
+            </div>
+          </div>
+        </section>
+        <!-- CHANGBIN -->
+        <section class="lyric-block" data-member="changbin">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">03</span>
+              <span class="member-name">CHANGBIN</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">ちょんばんじょん ぱんじょね ぱんじょん</p>
+              <p class="line original">전반전 반전의 반전</p>
+              <p class="line translation">前半戦の“逆転の逆転”</p>
+            </div>
+          </div>
+        </section>
+        <!-- HYUNJIN -->
+        <section class="lyric-block" data-member="hyunjin">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">04</span>
+              <span class="member-name">HYUNJIN</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">バーン ザ スウェット オフ マイ フェイス</p>
+              <p class="line original">Burn the sweat off my face</p>
+              <p class="line translation">汗を燃やし尽くして</p>
+              <p class="line ruby">アイム オールウェイズ レディ アット マイ ペイス</p>
+              <p class="line original">I’m always ready at my pace</p>
+              <p class="line translation">自分のペースで常に準備万端</p>
+              <p class="line ruby">ソー イーヴン イフ アイ フォール</p>
+              <p class="line original">So even if I fall</p>
+              <p class="line translation">たとえ倒れても</p>
+              <p class="line ruby">オール ザ ギャラクシーズ ウィル ノウ マイ ネーム イェー</p>
+              <p class="line original">All the galaxies will know my name, yeah</p>
+              <p class="line translation">銀河すべてに俺の名前を響かせる</p>
+            </div>
+          </div>
+        </section>
+        <!-- CHANGBIN -->
+        <section class="lyric-block" data-member="changbin">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">03</span>
+              <span class="member-name">CHANGBIN</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">ちょんばんじょぎん うむじぎめ とぅるる けご カーヴィング</p>
+              <p class="line original">전반적인 움직임에 틀을 깨고 curving</p>
+              <p class="line translation">型にはまらない動きで、自由に曲線を描く</p>
+            </div>
+          </div>
+        </section>
+        <!-- HAN -->
+        <section class="lyric-block" data-member="han">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">05</span>
+              <span class="member-name">HAN</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">レット マイ ムーヴズ ジャスト ゴー アイ サーヴ イット</p>
+              <p class="line original">Let my moves just go, I serve it</p>
+              <p class="line translation">俺のムーブを解き放ち、見せつける</p>
+            </div>
+          </div>
+        </section>
+        <!-- CHANGBIN + HAN -->
+        <section class="lyric-block chemistry" data-member="dduriracha">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">03 + 05</span>
+              <span class="member-name">CHANGBIN + HAN</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">ぷらんどぅる かどぅけど くるはじ あんこ ドゥリブリング</p>
+              <p class="line original">불안들 가득해도, 굴하지 않고 dribbling</p>
+              <p class="line translation">不安が押し寄せても、ひるまずドリブルを続ける</p>
+            </div>
+          </div>
+        </section>
+        <!-- ALL -->
+        <section class="lyric-block all-members-part" data-member="all-members">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">00</span>
+              <span class="member-name">ALL</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">アイム アット ザ ハーフタイム ショータイム</p>
+              <p class="line original">I’m at the half time, (Half time) show time (Show time)</p>
+              <p class="line translation">ハーフタイム、ショータイム</p>
+              <p class="line ruby">ナウ アイム ジャスト ゲッティン スターテッド</p>
+              <p class="line original">Now, I’m (Now, I’m) just getting started</p>
+              <p class="line translation">でも今がようやく始まりなんだ</p>
+              <p class="line ruby">アット マイ プライムタイム</p>
+              <p class="line original">At my (At my) prime time</p>
+              <p class="line translation">俺の全盛期はこれから</p>
+            </div>
+          </div>
+        </section>
+        <!-- LEE KNOW -->
+        <section class="lyric-block" data-member="leeknow">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">02</span>
+              <span class="member-name">LEE KNOW</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">アイム ノット ゴナ ストップ</p>
+              <p class="line original">I’m not gonna stop</p>
+              <p class="line translation">止まらない</p>
+            </div>
+          </div>
+        </section>
+        <!-- HAN -->
+        <section class="lyric-block" data-member="han">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">05</span>
+              <span class="member-name">HAN</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">ぷでぃちご のもじょど</p>
+              <p class="line original">부딪히고 넘어져도</p>
+              <p class="line translation">ぶつかっても、転んでも</p>
+              <p class="line ruby">ゼアズ ノー トラブル オン マイ ウェイ</p>
+              <p class="line original">There’s no trouble on my way-ay</p>
+              <p class="line translation">俺の道を止めるものはない</p>
+            </div>
+          </div>
+        </section>
+        <!-- I.N -->
+        <section class="lyric-block" data-member="in">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">08</span>
+              <span class="member-name">I.N</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">すまぬん くぁじょんい まんどぅろねる リザルト</p>
+              <p class="line original">수많은 과정이 만들어 낼 result, oh</p>
+              <p class="line translation">数え切れない過程が結果を生み出す</p>
+            </div>
+          </div>
+        </section>
+        <!-- BANG CHAN -->
+        <section class="lyric-block" data-member="bangchan">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">01</span>
+              <span class="member-name">BANG CHAN</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">アイム アット ザ ハーフタイム プレイタイム</p>
+              <p class="line original">I’m at the half time, play time</p>
+              <p class="line translation">ハーフタイム、遊びの時間</p>
+              <p class="line ruby">ナウ アイム ジャスト ゲッティン スターテッド</p>
+              <p class="line original">Now, I’m (Now, I’m) just getting started</p>
+              <p class="line translation">でも今がようやく始まりなんだ</p>
+              <p class="line ruby">アット マイ プライムタイム</p>
+              <p class="line original">At my prime time (Oh)</p>
+              <p class="line translation">俺の全盛期はこれから</p>
+            </div>
+          </div>
+        </section>
+        <!-- ALL -->
+        <section class="lyric-block all-members-part" data-member="all-members">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">00</span>
+              <span class="member-name">ALL</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">アイム アット ザ ハーフタイム ショータイム</p>
+              <p class="line original">I’m at the half time, (Half time) show time (Show time)</p>
+              <p class="line translation">ハーフタイム、ショータイム</p>
+              <p class="line ruby">ナウ アイム ジャスト ゲッティン スターテッド</p>
+              <p class="line original">Now, I’m (Now, I’m) just getting started</p>
+              <p class="line translation">でも今がようやく始まりなんだ</p>
+              <p class="line ruby">アット マイ プライムタイム</p>
+              <p class="line original">At my (At my) prime time</p>
+              <p class="line translation">俺の全盛期はこれから</p>
+            </div>
+          </div>
+        </section>
+        <!-- FELIX -->
+        <section class="lyric-block" data-member="felix">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">06</span>
+              <span class="member-name">FELIX</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">ちょんばんじょん ぱんじょね ぱんじょん</p>
+              <p class="line original">전반전 반전의 반전</p>
+              <p class="line translation">前半戦の“逆転の逆転”</p>
+            </div>
+          </div>
+        </section>
+<div class="lyrics-console-bottom">
+<span>
+            END OF FILE
+          </span>
+<span>
+            DATA VERIFIED
+          </span>
+</div>
+</div>
+</section>
+</main>
+<footer class="song-footer">
+<div>
+<strong>
+        SKZ LYRIC LAB
+      </strong>
+<p>
+        Stray Kids unofficial lyrics fan site.
+      </p>
+</div>
+<span class="footer-online">
+      DATABASE ONLINE
+    </span>
+<a href="../offline.html" style="display:inline-block;margin:12px 20px;color:#d9d9df;font-size:12px;text-decoration:underline;text-underline-offset:4px">OFFLINE MODE / オフライン保存</a>
+</footer>
+<button aria-label="ページ上部へ戻る" class="song-page-top" id="songPageTop" type="button">
+    ↑
+  </button>
+<script src="../js/song.js"></script>
+<script src="../js/offline-register.js" defer></script>
+</body>
+</html>

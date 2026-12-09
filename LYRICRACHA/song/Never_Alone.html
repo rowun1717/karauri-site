@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Never Alone | LYRICRACHA</title>
+<link href="../css/song.css" rel="stylesheet"/>
+<link href="../css/common-header.css?v=unified-1" rel="stylesheet"/>
+<link href="../images/logo.png" rel="icon" type="image/png"/>
+<link href="../images/icon.png" rel="apple-touch-icon"/>
+
+<meta content="#050505" name="theme-color"/>
+<link href="../css/editorial-permanent.css?v=3" rel="stylesheet"/><link href="../css/no-audio.css?v=1" rel="stylesheet"/><link rel="manifest" href="../manifest.json">
+<meta name="theme-color" content="#050505">
+<link href="../css/song-themes.css?v=1" rel="stylesheet"/>
+</head>
+<body data-album="hollow">
+<!-- ファイル起動演出 -->
+<div class="file-loader" id="fileLoader">
+<div class="file-loader-inner">
+<p class="loader-code">LYRICRACHA / NOW OPENING</p>
+<h1 data-text="Never Alone">
+        Never Alone
+      </h1>
+<p id="loaderMessage">
+        OPENING LYRIC FILE...
+      </p>
+<div class="loader-bar">
+<span id="loaderProgress"></span>
+</div>
+<p id="loaderPercent">
+        0%
+      </p>
+</div>
+</div>
+<!-- 背景演出 -->
+<div class="song-grid-background"></div>
+<div class="song-scanlines"></div>
+<div class="song-pointer-glow" id="songPointerGlow"></div>
+
+<!-- 共通ヘッダー -->
+<header class="site-header">
+  <a class="header-logo" href="../index.html">
+    <span class="header-logo-main">LYRIC</span>
+    <span class="header-logo-sub">RACHA</span>
+  </a>
+  <nav class="global-nav" id="globalNav" aria-label="メインメニュー">
+    <a href="../index.html">HOME</a>
+    <a href="../about.html">ABOUT</a>
+    <a href="../news.html">NEWS</a>
+    <a href="../index.html#database">LYRICS</a>
+    <a href="../albums.html">ALBUMS</a>
+    <a href="../setlist.html">SETLIST</a>
+    <a href="../search.html">SEARCH</a>
+    <a href="../members.html">MEMBERS</a>
+  </nav>
+  <button class="menu-button" id="menuButton" type="button" aria-controls="globalNav" aria-expanded="false" aria-label="メニューを開く">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+<main>
+<!-- 曲ヒーロー -->
+<section class="song-hero">
+<div class="song-hero-background">
+<img alt="" src="../images/albums/Hollow.jpg"/>
+</div>
+<div class="song-hero-overlay"></div>
+<div class="song-hero-content">
+<div class="song-cover-panel reveal">
+<div class="cover-header">
+<span>TRACK / SKZ-TBD</span>
+<span class="active-status">
+              ACTIVE
+            </span>
+</div>
+<div class="cover-frame">
+<img alt="Never Alone" src="../images/song/Hollow_LK.jpg"/>
+<span class="corner top-left"></span>
+<span class="corner top-right"></span>
+<span class="corner bottom-left"></span>
+<span class="corner bottom-right"></span>
+<div class="cover-scan"></div>
+</div>
+<div class="cover-footer">
+<span>ARTIST / STRAY KIDS</span>
+<span>MADE FOR STAY</span>
+</div>
+</div>
+<div class="song-main-data reveal">
+<p class="song-eyebrow">THE TRACK / LYRICRACHA</p>
+<div class="song-tags">
+<span class="song-tag">
+              Original Song
+            </span>
+<span class="song-tag">
+              Hollow
+            </span>
+</div>
+<h1 class="song-title">
+            Never Alone
+          </h1>
+<p class="song-subtitle">
+            Stray Kids
+          </p>
+<!-- 基本情報＋Credits -->
+<dl class="song-data-table">
+<div>
+<dt>
+         ALBUM
+        </dt>
+<dd>
+         Hollow
+        </dd>
+</div>
+<div>
+<dt>
+         RELEASE
+        </dt>
+<dd>
+         2025.06.18
+        </dd>
+</div>
+<div>
+<dt>
+         UPDATED
+        </dt>
+<dd>
+         2026.12.09
+        </dd>
+</div>
+<div>
+<dt>
+         LANGUAGE
+        </dt>
+<dd>
+         JAPANESE / ENGLISH
+        </dd>
+</div>
+<!-- Credits情報 -->
+<div>
+<dt>LYRICS</dt>
+<dd>Bang Chan (3RACHA)、Changbin (3RACHA)、HAN (3RACHA)、Yohei</dd>
+</div>
+<div>
+<dt>COMPOSED</dt>
+<dd>
+                Bang Chan (3RACHA)、Changbin (3RACHA)、HAN (3RACHA)、VERSACHOI
+              </dd>
+</div>
+</dl>
+<div class="song-hero-number">NOW FEATURING / Never Alone</div></div>
+
+</div></section>
+<!-- メンバーカラー -->
+<section class="member-file-section">
+<div class="section-label reveal">
+<p>02 / THE VOICES</p>
+<h2>
+          Part Colors
+        </h2>
+</div>
+<div class="member-filter reveal">
+<button class="member-filter-button active" data-member="all" type="button">
+          ALL
+        </button>
+<button class="member-filter-button chan" data-member="bangchan" type="button">
+          BANG CHAN
+        </button>
+<button class="member-filter-button leeknow" data-member="leeknow" type="button">
+          LEE KNOW
+        </button>
+<button class="member-filter-button changbin" data-member="changbin" type="button">
+          CHANGBIN
+        </button>
+<button class="member-filter-button hyunjin" data-member="hyunjin" type="button">
+          HYUNJIN
+        </button>
+<button class="member-filter-button han" data-member="han" type="button">
+          HAN
+        </button>
+<button class="member-filter-button felix" data-member="felix" type="button">
+          FELIX
+        </button>
+<button class="member-filter-button seungmin" data-member="seungmin" type="button">
+          SEUNGMIN
+        </button>
+<button class="member-filter-button in" data-member="in" type="button">
+          I.N
+        </button>
+</div>
+</section>
+<!-- 歌詞 -->
+<section class="lyrics-section" id="lyrics">
+<div class="lyrics-header reveal">
+<div>
+<p>
+            03 / LYRIC DATABASE
+          </p>
+<h2>
+            Lyrics
+          </h2>
+</div>
+<div class="lyrics-view-controls">
+<button class="view-button active" data-view="all">
+            ALL DATA
+          </button>
+<button class="view-button" data-view="original">
+            ORIGINAL
+          </button>
+<button class="view-button" data-view="kana">
+            KANA
+          </button>
+<button class="view-button" data-view="japanese" hidden style="display:none">
+            JAPANESE
+          </button>
+<button aria-pressed="false" class="view-button fanchant-toggle" id="fanchantToggle" type="button">
+            FANCHANT OFF
+          </button>
+</div>
+</div>
+<div class="lyrics-console">
+<div class="lyrics-console-top">
+<span>
+            FILE : Never Alone.LYRIC
+          </span>
+<span>
+            STATUS : DECODED
+          </span>
+</div>
+        <section class="lyric-block" data-member="seungmin">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">07</span>
+              <span class="member-name">SEUNGMIN</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">ネヴァー アローン</p>
+              <p class="line original">Never alone</p>
+              <p class="line ruby">きみといれば ネヴァー アローン</p>
+              <p class="line original">君といれば never alone</p>
+              <p class="line ruby">のりこめば ネヴァー アローン</p>
+              <p class="line original">乗り込めば never alone</p>
+              <p class="line ruby">シップス アホイ コーズ ウィ ゴン ロック アンド ストーン</p>
+              <p class="line original">Ships ahoy 'cause we gon' "Rock and Stone"</p>
+            </div>
+          </div>
+        </section>
+        <section class="lyric-block" data-member="han">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">05</span>
+              <span class="member-name">HAN</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">こぶねのうえ ウィ チェイスト ゴールズ、おわりないぴりおど</p>
+              <p class="line original">小船の上 we chased goals, 終わりないピリオド</p>
+              <p class="line ruby">なみがはげしくなっても ラッシング、とぎれない フロー</p>
+              <p class="line original">波が激しくなっても rushing, 途切れない flow</p>
+            </div>
+          </div>
+        </section>
+        <section class="lyric-block" data-member="bangchan">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">01</span>
+              <span class="member-name">BANG CHAN</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">(ウィ ジャスト ウー、ウーウー)</p>
+              <p class="line original">(We just ooh, ooh-ooh)</p>
+            </div>
+          </div>
+        </section>
+        <section class="lyric-block" data-member="han">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">05</span>
+              <span class="member-name">HAN</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">しずんだとしても</p>
+              <p class="line original">沈んだとしても</p>
+            </div>
+          </div>
+        </section>
+        <section class="lyric-block" data-member="bangchan">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">01</span>
+              <span class="member-name">BANG CHAN</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">(ウー、ウーウー)</p>
+              <p class="line original">(Ooh, ooh-ooh)</p>
+            </div>
+          </div>
+        </section>
+        <section class="lyric-block" data-member="han">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">05</span>
+              <span class="member-name">HAN</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">せかいのはてでも</p>
+              <p class="line original">世界の果てでも</p>
+            </div>
+          </div>
+        </section>
+        <section class="lyric-block" data-member="felix">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">06</span>
+              <span class="member-name">FELIX</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">エンドレス シーズ、サンダー アンド ライトニング</p>
+              <p class="line original">Endless seas, thunder and lightning</p>
+              <p class="line ruby">ゼイ キャント ブレイク アワ シップ</p>
+              <p class="line original">They can't break our ship</p>
+            </div>
+          </div>
+        </section>
+        <section class="lyric-block" data-member="in">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">08</span>
+              <span class="member-name">I.N</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">レッツ ゴー、イッツ タイム フォー アワ ジャーニー トゥ ビギン、ひかりのさきまで</p>
+              <p class="line original">Let's go, it's time for our journey to begin, 光の先まで</p>
+              <p class="line ruby">どこでもいける ぼくらなら</p>
+              <p class="line original">どこでも行ける 僕らなら</p>
+              <p class="line ruby">なみのおとにあわせおどれば</p>
+              <p class="line original">波の音に合わせ踊れば</p>
+              <p class="line ruby">ネヴァー アローン、ネヴァー アローン、アイ ノウ</p>
+              <p class="line original">Never alone, never alone, I know</p>
+            </div>
+          </div>
+        </section>
+        <section class="lyric-block" data-member="leeknow">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">02</span>
+              <span class="member-name">LEE KNOW</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">いなずまはこわくない</p>
+              <p class="line original">稲妻は怖くない</p>
+              <p class="line ruby">てをにぎれば ウィ ステイ トゥゲザー、えいえんに</p>
+              <p class="line original">手を握れば we stay together, 永遠に</p>
+              <p class="line ruby">ネヴァー アローン、ネヴァー アローン</p>
+              <p class="line original">Never alone, never alone</p>
+              <p class="line ruby">ディス アワ シップ</p>
+              <p class="line original">This our ship</p>
+            </div>
+          </div>
+        </section>
+        <section class="lyric-block" data-member="changbin">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">03</span>
+              <span class="member-name">CHANGBIN</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">はなさないよ きみをけっして ぼくらがひとつのぶき</p>
+              <p class="line original">離さないよ 君を決して 僕らが1つの武器</p>
+              <p class="line ruby">かぜにたえながら たおれずにふかくはる トゥリー</p>
+              <p class="line original">風に耐えながら 倒れずに深く張る tree</p>
+              <p class="line ruby">フォーカス、まなざし おなじもくひょうに</p>
+              <p class="line original">Focus, 眼差し 同じ目標に</p>
+              <p class="line ruby">イェー、さらに ハードゥンド もえてくとうし</p>
+              <p class="line original">Yeah, さらに hardened 燃えてく闘志</p>
+              <p class="line ruby">ストレイ キッズ まんとかけてとび</p>
+              <p class="line original">Stray Kids マントかけて飛び</p>
+              <p class="line ruby">ひとりじゃたえれなかった にわかち</p>
+              <p class="line original">一人じゃ耐えれなかった 荷分かち</p>
+              <p class="line ruby">なみよりたかい おおきなみぶり</p>
+              <p class="line original">波より高い 大きな身振り</p>
+              <p class="line ruby">まえにいく まえへむかう</p>
+              <p class="line original">前に行く 前へ向かう</p>
+              <p class="line ruby">ウィア ゴーイング トゥ キープ ゴーイング</p>
+              <p class="line original">Wе're going to keep going</p>
+            </div>
+          </div>
+        </section>
+        <section class="lyric-block" data-member="bangchan">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">01</span>
+              <span class="member-name">BANG CHAN</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">エンドレス シーズ、サンダー アンド ライトニング</p>
+              <p class="line original">Endless seas, thundеr and lightning</p>
+              <p class="line ruby">ゼイ キャント ブレイク アワ シップ</p>
+              <p class="line original">They can't break our ship</p>
+            </div>
+          </div>
+        </section>
+        <section class="lyric-block" data-member="hyunjin">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">04</span>
+              <span class="member-name">HYUNJIN</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">レッツ ゴー、イッツ タイム フォー アワ ジャーニー トゥ ビギン、ひかりのさきまで</p>
+              <p class="line original">Let's go, it's time for our journey to begin, 光の先まで</p>
+              <p class="line ruby">どこでもいける ぼくらなら</p>
+              <p class="line original">どこでも行ける 僕らなら</p>
+              <p class="line ruby">なみのおとにあわせおどれば</p>
+              <p class="line original">波の音に合わせ踊れば</p>
+              <p class="line ruby">ネヴァー アローン、ネヴァー アローン、アイ ノウ</p>
+              <p class="line original">Never alone, never alone, I know</p>
+            </div>
+          </div>
+        </section>
+        <section class="lyric-block" data-member="seungmin">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">07</span>
+              <span class="member-name">SEUNGMIN</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">いなずまはこわくない</p>
+              <p class="line original">稲妻は怖くない</p>
+              <p class="line ruby">てをにぎれば ウィ ステイ トゥゲザー、えいえんに</p>
+              <p class="line original">手を握れば we stay together, 永遠に</p>
+              <p class="line ruby">ネヴァー アローン、ネヴァー アローン</p>
+              <p class="line original">Never alone, never alone</p>
+              <p class="line ruby">ディス アワ シップ</p>
+              <p class="line original">This our ship</p>
+            </div>
+          </div>
+        </section>
+        <section class="lyric-block" data-member="in">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">08</span>
+              <span class="member-name">I.N</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">ネヴァー アローン、ネヴァー アローン、アイ ノウ</p>
+              <p class="line original">Never alone, never alone, I know</p>
+              <p class="line ruby">ネヴァー アローン、ネヴァー アローン</p>
+              <p class="line original">Never alone, never alone</p>
+            </div>
+          </div>
+        </section>
+        <section class="lyric-block" data-member="hyunjin">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">04</span>
+              <span class="member-name">HYUNJIN</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">レイズ ジ アンカー、ウィ エイント ゴン ダイ</p>
+              <p class="line original">Raise the anchor, we ain't gon' die</p>
+              <p class="line ruby">あらなみさいた ムーンライト</p>
+              <p class="line original">荒波咲いた moonlight</p>
+              <p class="line ruby">いくどこえてきた</p>
+              <p class="line original">幾度超えてきた</p>
+              <p class="line ruby">ちゅうやのかず みえてきてる スマイル</p>
+              <p class="line original">昼夜の数 見えてきてる smile</p>
+            </div>
+          </div>
+        </section>
+        <section class="lyric-block" data-member="han">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">05</span>
+              <span class="member-name">HAN</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">ディス ザット シップ、テイキング トゥ ザ スカイ</p>
+              <p class="line original">This that ship, taking to the sky</p>
+              <p class="line ruby">たびじのなか きみが プライズ</p>
+              <p class="line original">旅路の中 君が prize</p>
+              <p class="line ruby">さいごまでぼくらしんじ トライ</p>
+              <p class="line original">最後まで僕ら信じ try</p>
+            </div>
+          </div>
+        </section>
+        <section class="lyric-block" data-member="felix">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">06</span>
+              <span class="member-name">FELIX</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">レッツ ゴー、イッツ タイム フォー アワ ジャーニー トゥ ビギン、ひかりのさきまで</p>
+              <p class="line original">Let's go, it's time for our journey to begin, 光の先まで</p>
+              <p class="line ruby">どこでもいける ぼくらなら</p>
+              <p class="line original">どこでも行ける 僕らなら</p>
+              <p class="line ruby">なみのおとにあわせおどれば</p>
+              <p class="line original">波の音に合わせ踊れば</p>
+              <p class="line ruby">ネヴァー アローン、ネヴァー アローン、アイ ノウ</p>
+              <p class="line original">Never alone, never alone, I know</p>
+            </div>
+          </div>
+        </section>
+        <section class="lyric-block" data-member="leeknow">
+          <div class="lyric-set">
+            <div class="member-column">
+              <span class="member-id">02</span>
+              <span class="member-name">LEE KNOW</span>
+            </div>
+            <div class="lyric-data">
+              <p class="line ruby">いなずまはこわくない</p>
+              <p class="line original">稲妻は怖くない</p>
+              <p class="line ruby">てをにぎれば ウィ ステイ トゥゲザー、えいえんに</p>
+              <p class="line original">手を握れば we stay together, 永遠に</p>
+              <p class="line ruby">ネヴァー アローン、ネヴァー アローン</p>
+              <p class="line original">Never alone, never alone</p>
+              <p class="line ruby">ディス アワ シップ</p>
+              <p class="line original">This our ship</p>
+            </div>
+          </div>
+        </section>
+<div class="lyrics-console-bottom">
+<span>
+            END OF FILE
+          </span>
+<span>
+            DATA VERIFIED
+          </span>
+</div>
+</div>
+</section>
+</main>
+<footer class="song-footer">
+<div>
+<strong>
+        SKZ LYRIC LAB
+      </strong>
+<p>
+        Stray Kids unofficial lyrics fan site.
+      </p>
+</div>
+<span class="footer-online">
+      DATABASE ONLINE
+    </span>
+<a href="../offline.html" style="display:inline-block;margin:12px 20px;color:#d9d9df;font-size:12px;text-decoration:underline;text-underline-offset:4px">OFFLINE MODE / オフライン保存</a>
+</footer>
+<button aria-label="ページ上部へ戻る" class="song-page-top" id="songPageTop" type="button">
+    ↑
+  </button>
+<script src="../js/song.js"></script>
+<script src="../js/offline-register.js" defer></script>
+</body>
+</html>
