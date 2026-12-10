@@ -1,7 +1,7 @@
 "use strict";
 
-// 共通楽曲データ：新曲はここだけに追加
-const SONGS_DATA = [
+// 全楽曲データ（未制作曲は url: ""）
+const SONG_CATALOG = [
 
   // ===== SUIATSU =====
   {
@@ -16,8 +16,28 @@ const SONGS_DATA = [
     karaoke: [],
     category: "group",
     duration: null,
-    members: ["bangchan", "leeknow", "changbin", "hyunjin", "han", "felix", "seungmin", "in"],
-    track: null,
+    members: [
+      "bangchan",
+      "leeknow",
+      "changbin",
+      "hyunjin",
+      "han",
+      "felix",
+      "seungmin",
+      "in"
+    ],
+    track: 1,
+    albumTracks: [
+      {
+        albumId: "suiatsu",
+        track: 1,
+        type: "title",
+        tags: [
+          "Original Song"
+        ],
+        artist: "Stray Kids"
+      }
+    ]
   },
   {
     id: "TEMPLE",
@@ -31,8 +51,28 @@ const SONGS_DATA = [
     karaoke: [],
     category: "group",
     duration: null,
-    members: ["bangchan", "leeknow", "changbin", "hyunjin", "han", "felix", "seungmin", "in"],
-    track: null,
+    members: [
+      "bangchan",
+      "leeknow",
+      "changbin",
+      "hyunjin",
+      "han",
+      "felix",
+      "seungmin",
+      "in"
+    ],
+    track: 2,
+    albumTracks: [
+      {
+        albumId: "suiatsu",
+        track: 2,
+        type: "original",
+        tags: [
+          "Original Song"
+        ],
+        artist: "Stray Kids"
+      }
+    ]
   },
   {
     id: "Lonely_Night",
@@ -46,8 +86,28 @@ const SONGS_DATA = [
     karaoke: [],
     category: "group",
     duration: null,
-    members: ["bangchan", "leeknow", "changbin", "hyunjin", "han", "felix", "seungmin", "in"],
-    track: null,
+    members: [
+      "bangchan",
+      "leeknow",
+      "changbin",
+      "hyunjin",
+      "han",
+      "felix",
+      "seungmin",
+      "in"
+    ],
+    track: 3,
+    albumTracks: [
+      {
+        albumId: "suiatsu",
+        track: 3,
+        type: "original",
+        tags: [
+          "Original Song"
+        ],
+        artist: "Stray Kids"
+      }
+    ]
   },
   {
     id: "LAST_TAKE",
@@ -61,9 +121,110 @@ const SONGS_DATA = [
     karaoke: [],
     category: "group",
     duration: null,
-    members: ["bangchan", "leeknow", "changbin", "hyunjin", "han", "felix", "seungmin", "in"],
-    track: null,
+    members: [
+      "bangchan",
+      "leeknow",
+      "changbin",
+      "hyunjin",
+      "han",
+      "felix",
+      "seungmin",
+      "in"
+    ],
+    track: 4,
+    albumTracks: [
+      {
+        albumId: "suiatsu",
+        track: 4,
+        type: "original",
+        tags: [
+          "Original Song"
+        ],
+        artist: "Stray Kids"
+      }
+    ]
   },
+
+    // ===== SUIATSU =====
+  {
+    id: "suiatsu-track-5",
+    title: "Christmas Love (Party Version)",
+    album: "SUIATSU",
+    type: "Original Song",
+    date: null,
+    release: "2026.11.25",
+    url: "",
+    image: "images/albums/SUIATSU.jpg",
+    karaoke: [],
+    category: "group",
+    duration: null,
+    members: [],
+    track: 5,
+    albumTracks: [
+      {
+        albumId: "suiatsu",
+        track: 5,
+        type: "original",
+        tags: [
+          "Original Song"
+        ],
+        artist: "Stray Kids"
+      }
+    ]
+  },
+  {
+    id: "suiatsu-track-6",
+    title: "SUIATSU (Deep Version)",
+    album: "SUIATSU",
+    type: "Original Song",
+    date: null,
+    release: "2026.11.25",
+    url: "",
+    image: "images/albums/SUIATSU.jpg",
+    karaoke: [],
+    category: "group",
+    duration: null,
+    members: [],
+    track: 6,
+    albumTracks: [
+      {
+        albumId: "suiatsu",
+        track: 6,
+        type: "original",
+        tags: [
+          "Original Song"
+        ],
+        artist: "Stray Kids"
+      }
+    ]
+  },
+  {
+    id: "suiatsu-track-7",
+    title: "SUIATSU (Boost Version)",
+    album: "SUIATSU",
+    type: "Original Song",
+    date: null,
+    release: "2026.11.25",
+    url: "",
+    image: "images/albums/SUIATSU.jpg",
+    karaoke: [],
+    category: "group",
+    duration: null,
+    members: [],
+    track: 7,
+    albumTracks: [
+      {
+        albumId: "suiatsu",
+        track: 7,
+        type: "original",
+        tags: [
+          "Original Song"
+        ],
+        artist: "Stray Kids"
+      }
+    ]
+  },
+
 
   // ===== SKZ-REPLAY 2026 Pt.1 =====
   {
@@ -75,11 +236,35 @@ const SONGS_DATA = [
     release: "2023.02.22",
     url: "song/Battle_Ground.html",
     image: "images/albums/SKZ-REPLAY1.jpg",
-    karaoke: ["JOYSOUND", "DAM"],
+    karaoke: [
+      "JOYSOUND",
+      "DAM"
+    ],
     category: "group",
     duration: null,
-    members: ["bangchan", "leeknow", "changbin", "hyunjin", "han", "felix", "seungmin", "in"],
-    track: null,
+    members: [
+      "bangchan",
+      "leeknow",
+      "changbin",
+      "hyunjin",
+      "han",
+      "felix",
+      "seungmin",
+      "in"
+    ],
+    track: 1,
+    albumTracks: [
+      {
+        albumId: "skz-replay-2026-pt-1",
+        track: 1,
+        displayTitle: "Battle Ground(Korean Version)",
+        type: "title",
+        tags: [
+          "Original Song"
+        ],
+        artist: "Stray Kids"
+      }
+    ]
   },
   {
     id: "roman-empire",
@@ -90,11 +275,27 @@ const SONGS_DATA = [
     release: "2025.11.03",
     url: "song/Roman_Empire.html",
     image: "images/song/Roman_Empire.jpg",
-    karaoke: ["JOYSOUND", "DAM"],
+    karaoke: [
+      "JOYSOUND",
+      "DAM"
+    ],
     category: "solo",
     duration: null,
-    members: ["bangchan"],
-    track: null,
+    members: [
+      "bangchan"
+    ],
+    track: 2,
+    albumTracks: [
+      {
+        albumId: "skz-replay-2026-pt-1",
+        track: 2,
+        type: "original",
+        tags: [
+          "Original Song"
+        ],
+        artist: "BANGCHAN /Stray Kids"
+      }
+    ]
   },
   {
     id: "lover",
@@ -105,11 +306,27 @@ const SONGS_DATA = [
     release: "2026.03.20",
     url: "song/LOVER.html",
     image: "images/song/LOVER.jpg",
-    karaoke: ["JOYSOUND", "DAM"],
+    karaoke: [
+      "JOYSOUND",
+      "DAM"
+    ],
     category: "solo",
     duration: null,
-    members: ["hyunjin"],
-    track: null,
+    members: [
+      "hyunjin"
+    ],
+    track: 3,
+    albumTracks: [
+      {
+        albumId: "skz-replay-2026-pt-1",
+        track: 3,
+        type: "original",
+        tags: [
+          "Original Song"
+        ],
+        artist: "HYUNJIN /Stray Kids"
+      }
+    ]
   },
   {
     id: "raining-stars",
@@ -120,11 +337,27 @@ const SONGS_DATA = [
     release: "2025.12.27",
     url: "song/raining stars.html",
     image: "images/song/raining_stars.jpg",
-    karaoke: ["JOYSOUND", "DAM"],
+    karaoke: [
+      "JOYSOUND",
+      "DAM"
+    ],
     category: "solo",
     duration: null,
-    members: ["han"],
-    track: null,
+    members: [
+      "han"
+    ],
+    track: 4,
+    albumTracks: [
+      {
+        albumId: "skz-replay-2026-pt-1",
+        track: 4,
+        type: "original",
+        tags: [
+          "Original Song"
+        ],
+        artist: "HAN /Stray Kids"
+      }
+    ]
   },
   {
     id: "the-little-things",
@@ -135,11 +368,27 @@ const SONGS_DATA = [
     release: "2026.03.07",
     url: "song/The_Little_Things.html",
     image: "images/song/The Little Things.jpg",
-    karaoke: ["JOYSOUND", "DAM"],
+    karaoke: [
+      "JOYSOUND",
+      "DAM"
+    ],
     category: "solo",
     duration: null,
-    members: ["in"],
-    track: null,
+    members: [
+      "in"
+    ],
+    track: 5,
+    albumTracks: [
+      {
+        albumId: "skz-replay-2026-pt-1",
+        track: 5,
+        type: "original",
+        tags: [
+          "Original Song"
+        ],
+        artist: "I.N /Stray Kids"
+      }
+    ]
   },
   {
     id: "goodbye",
@@ -150,11 +399,27 @@ const SONGS_DATA = [
     release: "2025.07.06",
     url: "song/Goodbye.html",
     image: "images/song/GOODBYE.jpg",
-    karaoke: ["JOYSOUND", "DAM"],
+    karaoke: [
+      "JOYSOUND",
+      "DAM"
+    ],
     category: "solo",
     duration: null,
-    members: ["seungmin"],
-    track: null,
+    members: [
+      "seungmin"
+    ],
+    track: 6,
+    albumTracks: [
+      {
+        albumId: "skz-replay-2026-pt-1",
+        track: 6,
+        type: "original",
+        tags: [
+          "Original Song"
+        ],
+        artist: "SEUNGMIN /Stray Kids"
+      }
+    ]
   },
   {
     id: "still-here",
@@ -165,11 +430,27 @@ const SONGS_DATA = [
     release: "2026.01.28",
     url: "song/still here.html",
     image: "images/song/Still_Here.jpg",
-    karaoke: ["JOYSOUND", "DAM"],
+    karaoke: [
+      "JOYSOUND",
+      "DAM"
+    ],
     category: "solo",
     duration: null,
-    members: ["seungmin"],
-    track: null,
+    members: [
+      "seungmin"
+    ],
+    track: 7,
+    albumTracks: [
+      {
+        albumId: "skz-replay-2026-pt-1",
+        track: 7,
+        type: "original",
+        tags: [
+          "Original Song"
+        ],
+        artist: "SEUNGMIN /Stray Kids"
+      }
+    ]
   },
   {
     id: "into-the-current",
@@ -180,11 +461,27 @@ const SONGS_DATA = [
     release: "2026.05.02",
     url: "song/into_the_Current.html",
     image: "images/song/Into_The_Current.jpg",
-    karaoke: ["JOYSOUND", "DAM"],
+    karaoke: [
+      "JOYSOUND",
+      "DAM"
+    ],
     category: "solo",
     duration: null,
-    members: ["seungmin"],
-    track: null,
+    members: [
+      "seungmin"
+    ],
+    track: 8,
+    albumTracks: [
+      {
+        albumId: "skz-replay-2026-pt-1",
+        track: 8,
+        type: "original",
+        tags: [
+          "Original Song"
+        ],
+        artist: "SEUNGMIN /Stray Kids"
+      }
+    ]
   },
   {
     id: "mic-brush",
@@ -195,11 +492,27 @@ const SONGS_DATA = [
     release: "2026.05.02",
     url: "song/MIC_BRUSH.html",
     image: "images/song/MIC_BRUSH.jpg",
-    karaoke: ["JOYSOUND", "DAM"],
+    karaoke: [
+      "JOYSOUND",
+      "DAM"
+    ],
     category: "solo",
     duration: null,
-    members: ["hyunjin"],
-    track: null,
+    members: [
+      "hyunjin"
+    ],
+    track: 9,
+    albumTracks: [
+      {
+        albumId: "skz-replay-2026-pt-1",
+        track: 9,
+        type: "original",
+        tags: [
+          "Original Song"
+        ],
+        artist: "HYUNJIN /Stray Kids"
+      }
+    ]
   },
   {
     id: "perfume",
@@ -210,11 +523,27 @@ const SONGS_DATA = [
     release: "2026.05.02",
     url: "song/PERFUME.html",
     image: "images/albums/SKZ-REPLAY1.jpg",
-    karaoke: ["JOYSOUND", "DAM"],
+    karaoke: [
+      "JOYSOUND",
+      "DAM"
+    ],
     category: "solo",
     duration: null,
-    members: ["seungmin"],
-    track: null,
+    members: [
+      "seungmin"
+    ],
+    track: 10,
+    albumTracks: [
+      {
+        albumId: "skz-replay-2026-pt-1",
+        track: 10,
+        type: "original",
+        tags: [
+          "Original Song"
+        ],
+        artist: "SEUNGMIN /Stray Kids"
+      }
+    ]
   },
   {
     id: "baby",
@@ -225,11 +554,27 @@ const SONGS_DATA = [
     release: "2026.08.01",
     url: "song/Baby.html",
     image: "images/albums/SKZ-REPLAY1.jpg",
-    karaoke: ["JOYSOUND", "DAM"],
+    karaoke: [
+      "JOYSOUND",
+      "DAM"
+    ],
     category: "solo",
     duration: null,
-    members: ["bangchan"],
-    track: null,
+    members: [
+      "bangchan"
+    ],
+    track: 11,
+    albumTracks: [
+      {
+        albumId: "skz-replay-2026-pt-1",
+        track: 11,
+        type: "original",
+        tags: [
+          "Original Song"
+        ],
+        artist: "BANGCHAN /Stray Kids"
+      }
+    ]
   },
   {
     id: "dont-say",
@@ -240,11 +585,27 @@ const SONGS_DATA = [
     release: "2026.08.01",
     url: "song/Dont_Say.html",
     image: "images/song/Don't_Say.jpg",
-    karaoke: ["JOYSOUND", "DAM"],
+    karaoke: [
+      "JOYSOUND",
+      "DAM"
+    ],
     category: "solo",
     duration: null,
-    members: ["han"],
-    track: null,
+    members: [
+      "han"
+    ],
+    track: 12,
+    albumTracks: [
+      {
+        albumId: "skz-replay-2026-pt-1",
+        track: 12,
+        type: "original",
+        tags: [
+          "Original Song"
+        ],
+        artist: "HAN /Stray Kids"
+      }
+    ]
   },
   {
     id: "my-name",
@@ -255,11 +616,27 @@ const SONGS_DATA = [
     release: "2026.08.01",
     url: "song/My_Name.html",
     image: "images/albums/SKZ-REPLAY1.jpg",
-    karaoke: ["JOYSOUND", "DAM"],
+    karaoke: [
+      "JOYSOUND",
+      "DAM"
+    ],
     category: "solo",
     duration: null,
-    members: ["changbin"],
-    track: null,
+    members: [
+      "changbin"
+    ],
+    track: 13,
+    albumTracks: [
+      {
+        albumId: "skz-replay-2026-pt-1",
+        track: 13,
+        type: "original",
+        tags: [
+          "Original Song"
+        ],
+        artist: "CHANGBIN /Stray Kids"
+      }
+    ]
   },
   {
     id: "rev-it-up",
@@ -270,11 +647,27 @@ const SONGS_DATA = [
     release: "2026.08.01",
     url: "song/REV_IT_UP.html",
     image: "images/albums/SKZ-REPLAY1.jpg",
-    karaoke: ["JOYSOUND", "DAM"],
+    karaoke: [
+      "JOYSOUND",
+      "DAM"
+    ],
     category: "solo",
     duration: null,
-    members: ["felix"],
-    track: null,
+    members: [
+      "felix"
+    ],
+    track: 14,
+    albumTracks: [
+      {
+        albumId: "skz-replay-2026-pt-1",
+        track: 14,
+        type: "original",
+        tags: [
+          "Original Song"
+        ],
+        artist: "FELIX /Stray Kids"
+      }
+    ]
   },
 
   // ===== THIS & THAT =====
@@ -290,8 +683,28 @@ const SONGS_DATA = [
     karaoke: [],
     category: "group",
     duration: null,
-    members: ["bangchan", "leeknow", "changbin", "hyunjin", "han", "felix", "seungmin", "in"],
-    track: null,
+    members: [
+      "bangchan",
+      "leeknow",
+      "changbin",
+      "hyunjin",
+      "han",
+      "felix",
+      "seungmin",
+      "in"
+    ],
+    track: 2,
+    albumTracks: [
+      {
+        albumId: "this-that",
+        track: 2,
+        type: "title",
+        tags: [
+          "Original Song"
+        ],
+        artist: "Stray Kids"
+      }
+    ]
   },
   {
     id: "after-you",
@@ -305,8 +718,28 @@ const SONGS_DATA = [
     karaoke: [],
     category: "group",
     duration: null,
-    members: ["bangchan", "leeknow", "changbin", "hyunjin", "han", "felix", "seungmin", "in"],
-    track: null,
+    members: [
+      "bangchan",
+      "leeknow",
+      "changbin",
+      "hyunjin",
+      "han",
+      "felix",
+      "seungmin",
+      "in"
+    ],
+    track: 3,
+    albumTracks: [
+      {
+        albumId: "this-that",
+        track: 3,
+        type: "bside",
+        tags: [
+          "Original Song"
+        ],
+        artist: "Stray Kids"
+      }
+    ]
   },
   {
     id: "farming",
@@ -320,8 +753,28 @@ const SONGS_DATA = [
     karaoke: [],
     category: "group",
     duration: null,
-    members: ["bangchan", "leeknow", "changbin", "hyunjin", "han", "felix", "seungmin", "in"],
-    track: null,
+    members: [
+      "bangchan",
+      "leeknow",
+      "changbin",
+      "hyunjin",
+      "han",
+      "felix",
+      "seungmin",
+      "in"
+    ],
+    track: 4,
+    albumTracks: [
+      {
+        albumId: "this-that",
+        track: 4,
+        type: "bside",
+        tags: [
+          "Original Song"
+        ],
+        artist: "Stray Kids"
+      }
+    ]
   },
   {
     id: "i-do",
@@ -335,8 +788,28 @@ const SONGS_DATA = [
     karaoke: [],
     category: "group",
     duration: null,
-    members: ["bangchan", "leeknow", "changbin", "hyunjin", "han", "felix", "seungmin", "in"],
-    track: null,
+    members: [
+      "bangchan",
+      "leeknow",
+      "changbin",
+      "hyunjin",
+      "han",
+      "felix",
+      "seungmin",
+      "in"
+    ],
+    track: 5,
+    albumTracks: [
+      {
+        albumId: "this-that",
+        track: 5,
+        type: "bside",
+        tags: [
+          "Original Song"
+        ],
+        artist: "Stray Kids"
+      }
+    ]
   },
   {
     id: "way-out",
@@ -350,8 +823,28 @@ const SONGS_DATA = [
     karaoke: [],
     category: "group",
     duration: null,
-    members: ["bangchan", "leeknow", "changbin", "hyunjin", "han", "felix", "seungmin", "in"],
-    track: null,
+    members: [
+      "bangchan",
+      "leeknow",
+      "changbin",
+      "hyunjin",
+      "han",
+      "felix",
+      "seungmin",
+      "in"
+    ],
+    track: 6,
+    albumTracks: [
+      {
+        albumId: "this-that",
+        track: 6,
+        type: "bside",
+        tags: [
+          "Original Song"
+        ],
+        artist: "Stray Kids"
+      }
+    ]
   },
   {
     id: "back-then",
@@ -365,8 +858,28 @@ const SONGS_DATA = [
     karaoke: [],
     category: "group",
     duration: null,
-    members: ["bangchan", "leeknow", "changbin", "hyunjin", "han", "felix", "seungmin", "in"],
-    track: null,
+    members: [
+      "bangchan",
+      "leeknow",
+      "changbin",
+      "hyunjin",
+      "han",
+      "felix",
+      "seungmin",
+      "in"
+    ],
+    track: 7,
+    albumTracks: [
+      {
+        albumId: "this-that",
+        track: 7,
+        type: "bside",
+        tags: [
+          "Original Song"
+        ],
+        artist: "Stray Kids"
+      }
+    ]
   },
 
   // ===== Endless Sun =====
@@ -379,11 +892,34 @@ const SONGS_DATA = [
     release: "2026.03.13",
     url: "song/Endless_Sun.html",
     image: "images/song/Endless sun.jpg",
-    karaoke: ["JOYSOUND", "DAM"],
+    karaoke: [
+      "JOYSOUND",
+      "DAM"
+    ],
     category: "group",
     duration: 198,
-    members: ["bangchan", "leeknow", "changbin", "hyunjin", "han", "felix", "seungmin", "in"],
-    track: null,
+    members: [
+      "bangchan",
+      "leeknow",
+      "changbin",
+      "hyunjin",
+      "han",
+      "felix",
+      "seungmin",
+      "in"
+    ],
+    track: 1,
+    albumTracks: [
+      {
+        albumId: "endless-sun",
+        track: 1,
+        type: "title",
+        tags: [
+          "Original Song"
+        ],
+        artist: "Stray Kids"
+      }
+    ]
   },
 
   // ===== RUN IT =====
@@ -396,11 +932,42 @@ const SONGS_DATA = [
     release: "2026.06.24",
     url: "song/RUN IT.html",
     image: "images/song/RUN IT.jpg",
-    karaoke: ["JOYSOUND"],
+    karaoke: [
+      "JOYSOUND"
+    ],
     category: "group",
     duration: 186,
-    members: ["bangchan", "leeknow", "changbin", "hyunjin", "han", "felix", "seungmin", "in"],
-    track: null,
+    members: [
+      "bangchan",
+      "leeknow",
+      "changbin",
+      "hyunjin",
+      "han",
+      "felix",
+      "seungmin",
+      "in"
+    ],
+    track: 1,
+    albumTracks: [
+      {
+        albumId: "this-that",
+        track: 1,
+        type: "bside",
+        tags: [
+          "Original Song"
+        ],
+        artist: "Stray Kids"
+      },
+      {
+        albumId: "run-it",
+        track: 1,
+        type: "title",
+        tags: [
+          "Original Song"
+        ],
+        artist: "Stray Kids"
+      }
+    ]
   },
 
   // ===== STAY =====
@@ -413,11 +980,43 @@ const SONGS_DATA = [
     release: "2026.03.25",
     url: "song/STAY.html",
     image: "images/albums/STAY.jpg",
-    karaoke: ["JOYSOUND", "DAM"],
+    karaoke: [
+      "JOYSOUND",
+      "DAM"
+    ],
     category: "group",
     duration: 201,
-    members: ["bangchan", "leeknow", "changbin", "hyunjin", "han", "felix", "seungmin", "in"],
-    track: null,
+    members: [
+      "bangchan",
+      "leeknow",
+      "changbin",
+      "hyunjin",
+      "han",
+      "felix",
+      "seungmin",
+      "in"
+    ],
+    track: 1,
+    albumTracks: [
+      {
+        albumId: "skz-replay-2026-pt-1",
+        track: 17,
+        type: "original",
+        tags: [
+          "Original Song"
+        ],
+        artist: "Stray Kids"
+      },
+      {
+        albumId: "stay",
+        track: 1,
+        type: "title",
+        tags: [
+          "Original Song"
+        ],
+        artist: "Stray Kids"
+      }
+    ]
   },
 
   // ===== back to life =====
@@ -430,11 +1029,15 @@ const SONGS_DATA = [
     release: "2026.06.11",
     url: "song/backtolife.html",
     image: "images/albums/back to life.jpg",
-    karaoke: ["JOYSOUND"],
+    karaoke: [
+      "JOYSOUND"
+    ],
     category: "solo",
     duration: 192,
-    members: ["han"],
-    track: null,
+    members: [
+      "han"
+    ],
+    track: null
   },
 
   // ===== ATE =====
@@ -447,11 +1050,29 @@ const SONGS_DATA = [
     release: "2024.07.19",
     url: "song/JJAM.html",
     image: "images/song/JJAM.jpg",
-    karaoke: ["JOYSOUND", "DAM"],
+    karaoke: [
+      "JOYSOUND",
+      "DAM"
+    ],
     category: "group",
     duration: 185,
-    members: ["bangchan", "leeknow", "changbin", "hyunjin", "han", "felix", "seungmin", "in"],
+    members: [
+      "bangchan",
+      "leeknow",
+      "changbin",
+      "hyunjin",
+      "han",
+      "felix",
+      "seungmin",
+      "in"
+    ],
     track: null,
+    albumTracks: [
+      {
+        albumId: "ate",
+        track: null
+      }
+    ]
   },
   {
     id: "i-like-it",
@@ -462,11 +1083,29 @@ const SONGS_DATA = [
     release: "2024.07.19",
     url: "song/I Like It.html",
     image: "images/song/I Like It.jpg",
-    karaoke: ["JOYSOUND", "DAM"],
+    karaoke: [
+      "JOYSOUND",
+      "DAM"
+    ],
     category: "group",
     duration: 168,
-    members: ["bangchan", "leeknow", "changbin", "hyunjin", "han", "felix", "seungmin", "in"],
+    members: [
+      "bangchan",
+      "leeknow",
+      "changbin",
+      "hyunjin",
+      "han",
+      "felix",
+      "seungmin",
+      "in"
+    ],
     track: 7,
+    albumTracks: [
+      {
+        albumId: "ate",
+        track: 7
+      }
+    ]
   },
   {
     id: "CHK-CHK-BOOM",
@@ -477,11 +1116,29 @@ const SONGS_DATA = [
     release: "2024.07.19",
     url: "song/CHK-CHK-BOOM.html",
     image: "images/song/CHK-CHK-BOOM.jpg",
-    karaoke: ["JOYSOUND", "DAM"],
+    karaoke: [
+      "JOYSOUND",
+      "DAM"
+    ],
     category: "group",
     duration: 189,
-    members: ["bangchan", "leeknow", "changbin", "hyunjin", "han", "felix", "seungmin", "in"],
+    members: [
+      "bangchan",
+      "leeknow",
+      "changbin",
+      "hyunjin",
+      "han",
+      "felix",
+      "seungmin",
+      "in"
+    ],
     track: null,
+    albumTracks: [
+      {
+        albumId: "ate",
+        track: null
+      }
+    ]
   },
   {
     id: "Stray-Kids",
@@ -492,11 +1149,29 @@ const SONGS_DATA = [
     release: "2024.07.19",
     url: "song/Stray-Kids.html",
     image: "images/albums/ATE.jpg",
-    karaoke: ["JOYSOUND", "DAM"],
+    karaoke: [
+      "JOYSOUND",
+      "DAM"
+    ],
     category: "group",
     duration: 161,
-    members: ["bangchan", "leeknow", "changbin", "hyunjin", "han", "felix", "seungmin", "in"],
+    members: [
+      "bangchan",
+      "leeknow",
+      "changbin",
+      "hyunjin",
+      "han",
+      "felix",
+      "seungmin",
+      "in"
+    ],
     track: null,
+    albumTracks: [
+      {
+        albumId: "ate",
+        track: null
+      }
+    ]
   },
 
   // ===== ODDINARY =====
@@ -509,11 +1184,29 @@ const SONGS_DATA = [
     release: "2022.03.18",
     url: "song/MANIAC.html",
     image: "images/song/MANIAC.jpg",
-    karaoke: ["JOYSOUND", "DAM"],
+    karaoke: [
+      "JOYSOUND",
+      "DAM"
+    ],
     category: "group",
     duration: 182,
-    members: ["bangchan", "leeknow", "changbin", "hyunjin", "han", "felix", "seungmin", "in"],
+    members: [
+      "bangchan",
+      "leeknow",
+      "changbin",
+      "hyunjin",
+      "han",
+      "felix",
+      "seungmin",
+      "in"
+    ],
     track: null,
+    albumTracks: [
+      {
+        albumId: "oddinary",
+        track: null
+      }
+    ]
   },
 
   // ===== Do It =====
@@ -526,11 +1219,33 @@ const SONGS_DATA = [
     release: "2025.11.21",
     url: "song/DoIt.html",
     image: "images/song/Do It.jpg",
-    karaoke: ["JOYSOUND"],
+    karaoke: [
+      "JOYSOUND"
+    ],
     category: "group",
     duration: 184,
-    members: ["bangchan", "leeknow", "changbin", "hyunjin", "han", "felix", "seungmin", "in"],
-    track: null,
+    members: [
+      "bangchan",
+      "leeknow",
+      "changbin",
+      "hyunjin",
+      "han",
+      "felix",
+      "seungmin",
+      "in"
+    ],
+    track: 1,
+    albumTracks: [
+      {
+        albumId: "do-it",
+        track: 1,
+        type: "title",
+        tags: [
+          "Original Song"
+        ],
+        artist: "Stray Kids"
+      }
+    ]
   },
   {
     id: "divine",
@@ -544,8 +1259,27 @@ const SONGS_DATA = [
     karaoke: [],
     category: "group",
     duration: 195,
-    members: ["bangchan", "leeknow", "changbin", "hyunjin", "han", "felix", "seungmin", "in"],
+    members: [
+      "bangchan",
+      "leeknow",
+      "changbin",
+      "hyunjin",
+      "han",
+      "felix",
+      "seungmin",
+      "in"
+    ],
     track: 2,
+    albumTracks: [
+      {
+        albumId: "do-it",
+        track: 2,
+        tags: [
+          "Original Song"
+        ],
+        artist: "Stray Kids"
+      }
+    ]
   },
   {
     id: "holiday",
@@ -559,8 +1293,27 @@ const SONGS_DATA = [
     karaoke: [],
     category: "group",
     duration: 203,
-    members: ["bangchan", "leeknow", "changbin", "hyunjin", "han", "felix", "seungmin", "in"],
+    members: [
+      "bangchan",
+      "leeknow",
+      "changbin",
+      "hyunjin",
+      "han",
+      "felix",
+      "seungmin",
+      "in"
+    ],
     track: 3,
+    albumTracks: [
+      {
+        albumId: "do-it",
+        track: 3,
+        tags: [
+          "Original Song"
+        ],
+        artist: "Stray Kids"
+      }
+    ]
   },
   {
     id: "photobook",
@@ -574,8 +1327,53 @@ const SONGS_DATA = [
     karaoke: [],
     category: "group",
     duration: null,
-    members: ["bangchan", "leeknow", "changbin", "hyunjin", "han", "felix", "seungmin", "in"],
-    track: null,
+    members: [
+      "bangchan",
+      "leeknow",
+      "changbin",
+      "hyunjin",
+      "han",
+      "felix",
+      "seungmin",
+      "in"
+    ],
+    track: 4,
+    albumTracks: [
+      {
+        albumId: "do-it",
+        track: 4,
+        tags: [
+          "Original Song"
+        ],
+        artist: "Stray Kids"
+      }
+    ]
+  },
+
+  {
+    id: "do-it-track-5",
+    title: "Do It(Festival Version)",
+    album: "Do It",
+    type: "Original Song",
+    date: null,
+    release: "2025.11.21",
+    url: "",
+    image: "images/albums/album-Do It.jpg",
+    karaoke: [],
+    category: "group",
+    duration: null,
+    members: [],
+    track: 5,
+    albumTracks: [
+      {
+        albumId: "do-it",
+        track: 5,
+        tags: [
+          "Original Song"
+        ],
+        artist: "Stray Kids"
+      }
+    ]
   },
 
   // ===== KARMA =====
@@ -588,11 +1386,34 @@ const SONGS_DATA = [
     release: "2025.08.22",
     url: "song/BLEEP.html",
     image: "images/albums/KARMA.png",
-    karaoke: ["JOYSOUND", "DAM"],
+    karaoke: [
+      "JOYSOUND",
+      "DAM"
+    ],
     category: "group",
     duration: 161,
-    members: ["bangchan", "leeknow", "changbin", "hyunjin", "han", "felix", "seungmin", "in"],
-    track: null,
+    members: [
+      "bangchan",
+      "leeknow",
+      "changbin",
+      "hyunjin",
+      "han",
+      "felix",
+      "seungmin",
+      "in"
+    ],
+    track: 1,
+    albumTracks: [
+      {
+        albumId: "karma",
+        track: 1,
+        type: "bside",
+        tags: [
+          "Original Song"
+        ],
+        artist: "Stray Kids"
+      }
+    ]
   },
   {
     id: "CEREMONY",
@@ -603,11 +1424,34 @@ const SONGS_DATA = [
     release: "2025.08.22",
     url: "song/CEREMONY.html",
     image: "images/song/CEREMONY.jpg",
-    karaoke: ["JOYSOUND", "DAM"],
+    karaoke: [
+      "JOYSOUND",
+      "DAM"
+    ],
     category: "group",
     duration: 161,
-    members: ["bangchan", "leeknow", "changbin", "hyunjin", "han", "felix", "seungmin", "in"],
-    track: null,
+    members: [
+      "bangchan",
+      "leeknow",
+      "changbin",
+      "hyunjin",
+      "han",
+      "felix",
+      "seungmin",
+      "in"
+    ],
+    track: 2,
+    albumTracks: [
+      {
+        albumId: "karma",
+        track: 2,
+        type: "title",
+        tags: [
+          "Original Song"
+        ],
+        artist: "Stray Kids"
+      }
+    ]
   },
   {
     id: "CREED",
@@ -618,11 +1462,34 @@ const SONGS_DATA = [
     release: "2025.08.22",
     url: "song/CREED.html",
     image: "images/albums/KARMA.png",
-    karaoke: ["JOYSOUND", "DAM"],
+    karaoke: [
+      "JOYSOUND",
+      "DAM"
+    ],
     category: "group",
     duration: 189,
-    members: ["bangchan", "leeknow", "changbin", "hyunjin", "han", "felix", "seungmin", "in"],
-    track: null,
+    members: [
+      "bangchan",
+      "leeknow",
+      "changbin",
+      "hyunjin",
+      "han",
+      "felix",
+      "seungmin",
+      "in"
+    ],
+    track: 3,
+    albumTracks: [
+      {
+        albumId: "karma",
+        track: 3,
+        type: "original",
+        tags: [
+          "Original Song"
+        ],
+        artist: "Stray Kids"
+      }
+    ]
   },
   {
     id: "MESS",
@@ -633,11 +1500,34 @@ const SONGS_DATA = [
     release: "2025.08.22",
     url: "song/MESS.html",
     image: "images/albums/KARMA.png",
-    karaoke: ["JOYSOUND", "DAM"],
+    karaoke: [
+      "JOYSOUND",
+      "DAM"
+    ],
     category: "group",
     duration: 161,
-    members: ["bangchan", "leeknow", "changbin", "hyunjin", "han", "felix", "seungmin", "in"],
-    track: null,
+    members: [
+      "bangchan",
+      "leeknow",
+      "changbin",
+      "hyunjin",
+      "han",
+      "felix",
+      "seungmin",
+      "in"
+    ],
+    track: 4,
+    albumTracks: [
+      {
+        albumId: "karma",
+        track: 4,
+        type: "original",
+        tags: [
+          "Original Song"
+        ],
+        artist: "Stray Kids"
+      }
+    ]
   },
   {
     id: "InMyHead",
@@ -648,11 +1538,34 @@ const SONGS_DATA = [
     release: "2025.08.22",
     url: "song/InMyHead.html",
     image: "images/albums/KARMA.png",
-    karaoke: ["JOYSOUND", "DAM"],
+    karaoke: [
+      "JOYSOUND",
+      "DAM"
+    ],
     category: "group",
     duration: 149,
-    members: ["bangchan", "leeknow", "changbin", "hyunjin", "han", "felix", "seungmin", "in"],
-    track: null,
+    members: [
+      "bangchan",
+      "leeknow",
+      "changbin",
+      "hyunjin",
+      "han",
+      "felix",
+      "seungmin",
+      "in"
+    ],
+    track: 5,
+    albumTracks: [
+      {
+        albumId: "karma",
+        track: 5,
+        type: "original",
+        tags: [
+          "Original Song"
+        ],
+        artist: "Stray Kids"
+      }
+    ]
   },
   {
     id: "half-time",
@@ -663,11 +1576,34 @@ const SONGS_DATA = [
     release: "2025.08.22",
     url: "song/Half_Time.html",
     image: "images/albums/KARMA.png",
-    karaoke: ["JOYSOUND", "DAM"],
+    karaoke: [
+      "JOYSOUND",
+      "DAM"
+    ],
     category: "group",
     duration: 149,
-    members: ["bangchan", "leeknow", "changbin", "hyunjin", "han", "felix", "seungmin", "in"],
-    track: null,
+    members: [
+      "bangchan",
+      "leeknow",
+      "changbin",
+      "hyunjin",
+      "han",
+      "felix",
+      "seungmin",
+      "in"
+    ],
+    track: 6,
+    albumTracks: [
+      {
+        albumId: "karma",
+        track: 6,
+        type: "original",
+        tags: [
+          "Original Song"
+        ],
+        artist: "Stray Kids"
+      }
+    ]
   },
   {
     id: "Phoenix",
@@ -678,11 +1614,34 @@ const SONGS_DATA = [
     release: "2025.08.22",
     url: "song/Phoenix.html",
     image: "images/albums/KARMA.png",
-    karaoke: ["JOYSOUND", "DAM"],
+    karaoke: [
+      "JOYSOUND",
+      "DAM"
+    ],
     category: "group",
     duration: 161,
-    members: ["bangchan", "leeknow", "changbin", "hyunjin", "han", "felix", "seungmin", "in"],
-    track: null,
+    members: [
+      "bangchan",
+      "leeknow",
+      "changbin",
+      "hyunjin",
+      "han",
+      "felix",
+      "seungmin",
+      "in"
+    ],
+    track: 7,
+    albumTracks: [
+      {
+        albumId: "karma",
+        track: 7,
+        type: "original",
+        tags: [
+          "Original Song"
+        ],
+        artist: "Stray Kids"
+      }
+    ]
   },
   {
     id: "ghost",
@@ -693,11 +1652,34 @@ const SONGS_DATA = [
     release: "2025.08.22",
     url: "song/Ghost.html",
     image: "images/albums/KARMA.png",
-    karaoke: ["JOYSOUND", "DAM"],
+    karaoke: [
+      "JOYSOUND",
+      "DAM"
+    ],
     category: "group",
     duration: 161,
-    members: ["bangchan", "leeknow", "changbin", "hyunjin", "han", "felix", "seungmin", "in"],
-    track: null,
+    members: [
+      "bangchan",
+      "leeknow",
+      "changbin",
+      "hyunjin",
+      "han",
+      "felix",
+      "seungmin",
+      "in"
+    ],
+    track: 8,
+    albumTracks: [
+      {
+        albumId: "karma",
+        track: 8,
+        type: "original",
+        tags: [
+          "Original Song"
+        ],
+        artist: "Stray Kids"
+      }
+    ]
   },
   {
     id: "0801",
@@ -708,11 +1690,34 @@ const SONGS_DATA = [
     release: "2025.08.22",
     url: "song/0801.html",
     image: "images/albums/KARMA.png",
-    karaoke: ["JOYSOUND", "DAM"],
+    karaoke: [
+      "JOYSOUND",
+      "DAM"
+    ],
     category: "group",
     duration: 161,
-    members: ["bangchan", "leeknow", "changbin", "hyunjin", "han", "felix", "seungmin", "in"],
-    track: null,
+    members: [
+      "bangchan",
+      "leeknow",
+      "changbin",
+      "hyunjin",
+      "han",
+      "felix",
+      "seungmin",
+      "in"
+    ],
+    track: 9,
+    albumTracks: [
+      {
+        albumId: "karma",
+        track: 9,
+        type: "original",
+        tags: [
+          "Original Song"
+        ],
+        artist: "Stray Kids"
+      }
+    ]
   },
 
   // ===== Hollow =====
@@ -725,11 +1730,34 @@ const SONGS_DATA = [
     release: "2025.06.11",
     url: "song/Hollow.html",
     image: "images/albums/Hollow.jpg",
-    karaoke: ["JOYSOUND", "DAM"],
+    karaoke: [
+      "JOYSOUND",
+      "DAM"
+    ],
     category: "group",
     duration: null,
-    members: ["bangchan", "leeknow", "changbin", "hyunjin", "han", "felix", "seungmin", "in"],
-    track: null,
+    members: [
+      "bangchan",
+      "leeknow",
+      "changbin",
+      "hyunjin",
+      "han",
+      "felix",
+      "seungmin",
+      "in"
+    ],
+    track: 1,
+    albumTracks: [
+      {
+        albumId: "hollow",
+        track: 1,
+        type: "title",
+        tags: [
+          "Original Song"
+        ],
+        artist: "Stray Kids"
+      }
+    ]
   },
   {
     id: "just-a-little",
@@ -740,58 +1768,144 @@ const SONGS_DATA = [
     release: "2024.07.23",
     url: "song/just_a_little.html",
     image: "images/song/Hollow_SM.jpg",
-    karaoke: ["JOYSOUND", "DAM"],
+    karaoke: [
+      "JOYSOUND",
+      "DAM"
+    ],
     category: "group",
     duration: null,
-    members: ["bangchan", "leeknow", "changbin", "hyunjin", "han", "felix", "seungmin", "in"],
-    track: null,
+    members: [
+      "bangchan",
+      "leeknow",
+      "changbin",
+      "hyunjin",
+      "han",
+      "felix",
+      "seungmin",
+      "in"
+    ],
+    track: 4,
+    albumTracks: [
+      {
+        albumId: "hollow",
+        track: 4,
+        tags: [
+          "Original Song"
+        ],
+        artist: "Stray Kids"
+      }
+    ]
   },
-
   {
     id: "parade",
     title: "Parade",
-    album: "Parade",
+    album: "Hollow",
     type: "Original Song",
     date: "2026.08.26",
     release: "2024.07.23",
     url: "song/Parade.html",
     image: "images/song/Hollow_HAN.jpg",
-    karaoke: ["JOYSOUND", "DAM"],
+    karaoke: [
+      "JOYSOUND",
+      "DAM"
+    ],
     category: "group",
     duration: null,
-    members: ["bangchan", "leeknow", "changbin", "hyunjin", "han", "felix", "seungmin", "in"],
-    track: null,
+    members: [
+      "bangchan",
+      "leeknow",
+      "changbin",
+      "hyunjin",
+      "han",
+      "felix",
+      "seungmin",
+      "in"
+    ],
+    track: 2,
+    albumTracks: [
+      {
+        albumId: "hollow",
+        track: 2,
+        tags: [
+          "Original Song"
+        ],
+        artist: "Stray Kids"
+      }
+    ]
   },
   {
     id: "never-alone",
     title: "Never Alone",
-    album: "Parade",
+    album: "Hollow",
     type: "Original Song",
     date: "2026.08.26",
     release: "2024.07.23",
     url: "song/Never_Alone.html",
     image: "images/song/Hollow_FL.jpg",
-    karaoke: ["JOYSOUND", "DAM"],
+    karaoke: [
+      "JOYSOUND",
+      "DAM"
+    ],
     category: "group",
     duration: null,
-    members: ["bangchan", "leeknow", "changbin", "hyunjin", "han", "felix", "seungmin", "in"],
-    track: null,
+    members: [
+      "bangchan",
+      "leeknow",
+      "changbin",
+      "hyunjin",
+      "han",
+      "felix",
+      "seungmin",
+      "in"
+    ],
+    track: 3,
+    albumTracks: [
+      {
+        albumId: "hollow",
+        track: 3,
+        tags: [
+          "Original Song"
+        ],
+        artist: "Stray Kids"
+      }
+    ]
   },
-
   {
     id: "fate",
     title: "宿命",
-    album: "FATE",
+    album: "Hollow",
     type: "Original Song",
     date: "2026.08.26",
     release: "2024.07.23",
     url: "song/FATE.html",
     image: "images/song/Hollow_IN.jpg",
-    karaoke: ["JOYSOUND", "DAM"],
+    karaoke: [
+      "JOYSOUND",
+      "DAM"
+    ],
     category: "group",
     duration: null,
-    members: ["bangchan", "leeknow", "changbin", "hyunjin", "han", "felix", "seungmin", "in"],
-    track: null,
+    members: [
+      "bangchan",
+      "leeknow",
+      "changbin",
+      "hyunjin",
+      "han",
+      "felix",
+      "seungmin",
+      "in"
+    ],
+    track: 5,
+    albumTracks: [
+      {
+        albumId: "hollow",
+        track: 5,
+        tags: [
+          "Original Song"
+        ],
+        artist: "Stray Kids"
+      }
+    ]
   },
 
   // ===== SLASH =====
@@ -804,11 +1918,23 @@ const SONGS_DATA = [
     release: "2024.07.23",
     url: "song/SLASH.html",
     image: "images/song/SLASH.jpg",
-    karaoke: ["JOYSOUND", "DAM"],
+    karaoke: [
+      "JOYSOUND",
+      "DAM"
+    ],
     category: "group",
     duration: 189,
-    members: ["bangchan", "leeknow", "changbin", "hyunjin", "han", "felix", "seungmin", "in"],
-    track: null,
+    members: [
+      "bangchan",
+      "leeknow",
+      "changbin",
+      "hyunjin",
+      "han",
+      "felix",
+      "seungmin",
+      "in"
+    ],
+    track: null
   },
 
   // ===== 樂-STAR =====
@@ -821,11 +1947,29 @@ const SONGS_DATA = [
     release: "2023.11.10",
     url: "song/LALALALA.html",
     image: "images/song/LALALALA.jpg",
-    karaoke: ["JOYSOUND", "DAM"],
+    karaoke: [
+      "JOYSOUND",
+      "DAM"
+    ],
     category: "group",
     duration: 161,
-    members: ["bangchan", "leeknow", "changbin", "hyunjin", "han", "felix", "seungmin", "in"],
+    members: [
+      "bangchan",
+      "leeknow",
+      "changbin",
+      "hyunjin",
+      "han",
+      "felix",
+      "seungmin",
+      "in"
+    ],
     track: null,
+    albumTracks: [
+      {
+        albumId: "rock-star",
+        track: null
+      }
+    ]
   },
   {
     id: "BLINDSPOT",
@@ -836,11 +1980,29 @@ const SONGS_DATA = [
     release: "2023.11.10",
     url: "song/BLINDSPOT.html",
     image: "images/song/BLINDSPOT.jpg",
-    karaoke: ["JOYSOUND", "DAM"],
+    karaoke: [
+      "JOYSOUND",
+      "DAM"
+    ],
     category: "group",
     duration: 149,
-    members: ["bangchan", "leeknow", "changbin", "hyunjin", "han", "felix", "seungmin", "in"],
+    members: [
+      "bangchan",
+      "leeknow",
+      "changbin",
+      "hyunjin",
+      "han",
+      "felix",
+      "seungmin",
+      "in"
+    ],
     track: null,
+    albumTracks: [
+      {
+        albumId: "rock-star",
+        track: null
+      }
+    ]
   },
 
   // ===== ROCK-STAR =====
@@ -853,11 +2015,29 @@ const SONGS_DATA = [
     release: "2025.08.22",
     url: "song/Social-Path.html",
     image: "images/albums/Social-Path.jpg",
-    karaoke: ["JOYSOUND", "DAM"],
+    karaoke: [
+      "JOYSOUND",
+      "DAM"
+    ],
     category: "group",
     duration: 161,
-    members: ["bangchan", "leeknow", "changbin", "hyunjin", "han", "felix", "seungmin", "in"],
+    members: [
+      "bangchan",
+      "leeknow",
+      "changbin",
+      "hyunjin",
+      "han",
+      "felix",
+      "seungmin",
+      "in"
+    ],
     track: null,
+    albumTracks: [
+      {
+        albumId: "rock-star",
+        track: null
+      }
+    ]
   },
 
   // ===== 5-STAR =====
@@ -870,11 +2050,33 @@ const SONGS_DATA = [
     release: "2023.06.02",
     url: "song/Hall of fame.html",
     image: "images/albums/5-STAR.jpg",
-    karaoke: ["JOYSOUND"],
+    karaoke: [
+      "JOYSOUND"
+    ],
     category: "group",
     duration: 172,
-    members: ["bangchan", "leeknow", "changbin", "hyunjin", "han", "felix", "seungmin", "in"],
-    track: null,
+    members: [
+      "bangchan",
+      "leeknow",
+      "changbin",
+      "hyunjin",
+      "han",
+      "felix",
+      "seungmin",
+      "in"
+    ],
+    track: 1,
+    albumTracks: [
+      {
+        albumId: "5-star",
+        track: 1,
+        type: "original",
+        tags: [
+          "Original Song"
+        ],
+        artist: "Stray Kids"
+      }
+    ]
   },
   {
     id: "S-Class",
@@ -885,11 +2087,34 @@ const SONGS_DATA = [
     release: "2023.06.02",
     url: "song/S-Class.html",
     image: "images/song/S-Class.jpg",
-    karaoke: ["JOYSOUND", "DAM"],
+    karaoke: [
+      "JOYSOUND",
+      "DAM"
+    ],
     category: "group",
     duration: 161,
-    members: ["bangchan", "leeknow", "changbin", "hyunjin", "han", "felix", "seungmin", "in"],
-    track: null,
+    members: [
+      "bangchan",
+      "leeknow",
+      "changbin",
+      "hyunjin",
+      "han",
+      "felix",
+      "seungmin",
+      "in"
+    ],
+    track: 2,
+    albumTracks: [
+      {
+        albumId: "5-star",
+        track: 2,
+        type: "title",
+        tags: [
+          "Original Song"
+        ],
+        artist: "Stray Kids"
+      }
+    ]
   },
   {
     id: "TOPLINE",
@@ -900,11 +2125,35 @@ const SONGS_DATA = [
     release: "2023.06.02",
     url: "song/TOPLINE.html",
     image: "images/albums/5-STAR.jpg",
-    karaoke: ["JOYSOUND", "DAM"],
+    karaoke: [
+      "JOYSOUND",
+      "DAM"
+    ],
     category: "group",
     duration: 161,
-    members: ["bangchan", "leeknow", "changbin", "hyunjin", "han", "felix", "seungmin", "in"],
-    track: null,
+    members: [
+      "bangchan",
+      "leeknow",
+      "changbin",
+      "hyunjin",
+      "han",
+      "felix",
+      "seungmin",
+      "in"
+    ],
+    track: 5,
+    albumTracks: [
+      {
+        albumId: "5-star",
+        track: 5,
+        displayTitle: "TOPLINE feat. Tiger JK",
+        type: "original",
+        tags: [
+          "Original Song"
+        ],
+        artist: "Stray Kids"
+      }
+    ]
   },
 
   // ===== NOEASY =====
@@ -917,11 +2166,29 @@ const SONGS_DATA = [
     release: "2021.08.23",
     url: "song/Thunderous.html",
     image: "images/song/Thunderous.jpg",
-    karaoke: ["JOYSOUND", "DAM"],
+    karaoke: [
+      "JOYSOUND",
+      "DAM"
+    ],
     category: "group",
     duration: 178,
-    members: ["bangchan", "leeknow", "changbin", "hyunjin", "han", "felix", "seungmin", "in"],
+    members: [
+      "bangchan",
+      "leeknow",
+      "changbin",
+      "hyunjin",
+      "han",
+      "felix",
+      "seungmin",
+      "in"
+    ],
     track: null,
+    albumTracks: [
+      {
+        albumId: "noeasy",
+        track: null
+      }
+    ]
   },
   {
     id: "StarLost",
@@ -932,11 +2199,29 @@ const SONGS_DATA = [
     release: "2021.08.23",
     url: "song/StarLost.html",
     image: "images/albums/NOEASY.jpg",
-    karaoke: ["JOYSOUND", "DAM"],
+    karaoke: [
+      "JOYSOUND",
+      "DAM"
+    ],
     category: "group",
     duration: 161,
-    members: ["bangchan", "leeknow", "changbin", "hyunjin", "han", "felix", "seungmin", "in"],
+    members: [
+      "bangchan",
+      "leeknow",
+      "changbin",
+      "hyunjin",
+      "han",
+      "felix",
+      "seungmin",
+      "in"
+    ],
     track: null,
+    albumTracks: [
+      {
+        albumId: "noeasy",
+        track: null
+      }
+    ]
   },
 
   // ===== IN LIFE =====
@@ -949,11 +2234,29 @@ const SONGS_DATA = [
     release: "2020.09.14",
     url: "song/BackDoor.html",
     image: "images/song/Back Door.jpg",
-    karaoke: ["JOYSOUND", "DAM"],
+    karaoke: [
+      "JOYSOUND",
+      "DAM"
+    ],
     category: "group",
     duration: 189,
-    members: ["bangchan", "leeknow", "changbin", "hyunjin", "han", "felix", "seungmin", "in"],
+    members: [
+      "bangchan",
+      "leeknow",
+      "changbin",
+      "hyunjin",
+      "han",
+      "felix",
+      "seungmin",
+      "in"
+    ],
     track: null,
+    albumTracks: [
+      {
+        albumId: "in-life",
+        track: null
+      }
+    ]
   },
 
   // ===== GO LIVE =====
@@ -966,11 +2269,29 @@ const SONGS_DATA = [
     release: "2020.06.17",
     url: "song/God'sMenu.html",
     image: "images/song/God's Menu.jpg",
-    karaoke: ["JOYSOUND", "DAM"],
+    karaoke: [
+      "JOYSOUND",
+      "DAM"
+    ],
     category: "group",
     duration: 189,
-    members: ["bangchan", "leeknow", "changbin", "hyunjin", "han", "felix", "seungmin", "in"],
+    members: [
+      "bangchan",
+      "leeknow",
+      "changbin",
+      "hyunjin",
+      "han",
+      "felix",
+      "seungmin",
+      "in"
+    ],
     track: null,
+    albumTracks: [
+      {
+        albumId: "go-live",
+        track: null
+      }
+    ]
   },
 
   // ===== Clé : LEVANTER =====
@@ -983,11 +2304,29 @@ const SONGS_DATA = [
     release: "2019.12.11",
     url: "song/Double Knot.html",
     image: "images/albums/Double Knot.jpg",
-    karaoke: ["JOYSOUND", "DAM"],
+    karaoke: [
+      "JOYSOUND",
+      "DAM"
+    ],
     category: "group",
     duration: 213,
-    members: ["bangchan", "leeknow", "changbin", "hyunjin", "han", "felix", "seungmin", "in"],
+    members: [
+      "bangchan",
+      "leeknow",
+      "changbin",
+      "hyunjin",
+      "han",
+      "felix",
+      "seungmin",
+      "in"
+    ],
     track: null,
+    albumTracks: [
+      {
+        albumId: "cl-levanter",
+        track: null
+      }
+    ]
   },
 
   // ===== Clé 2 : Yellow Wood =====
@@ -1000,11 +2339,29 @@ const SONGS_DATA = [
     release: "2019.06.19",
     url: "song/SideEffects.html",
     image: "images/albums/YellowWood.jpg",
-    karaoke: ["JOYSOUND", "DAM"],
+    karaoke: [
+      "JOYSOUND",
+      "DAM"
+    ],
     category: "group",
     duration: 213,
-    members: ["bangchan", "leeknow", "changbin", "hyunjin", "han", "felix", "seungmin", "in"],
+    members: [
+      "bangchan",
+      "leeknow",
+      "changbin",
+      "hyunjin",
+      "han",
+      "felix",
+      "seungmin",
+      "in"
+    ],
     track: null,
+    albumTracks: [
+      {
+        albumId: "cl-2-yellow-wood",
+        track: null
+      }
+    ]
   },
 
   // ===== Clé 1 : MIROH =====
@@ -1017,11 +2374,29 @@ const SONGS_DATA = [
     release: "2019.03.25",
     url: "song/MIROH.html",
     image: "images/albums/Cle 1 MIROH.jpg",
-    karaoke: ["JOYSOUND", "DAM"],
+    karaoke: [
+      "JOYSOUND",
+      "DAM"
+    ],
     category: "group",
     duration: 161,
-    members: ["bangchan", "leeknow", "changbin", "hyunjin", "han", "felix", "seungmin", "in"],
+    members: [
+      "bangchan",
+      "leeknow",
+      "changbin",
+      "hyunjin",
+      "han",
+      "felix",
+      "seungmin",
+      "in"
+    ],
     track: null,
+    albumTracks: [
+      {
+        albumId: "cl-1-miroh",
+        track: null
+      }
+    ]
   },
 
   // ===== SKZ2020 =====
@@ -1034,11 +2409,23 @@ const SONGS_DATA = [
     release: "2018.01.12",
     url: "song/HELLEVATOR.html",
     image: "images/song/HELLEVATOR.jpg",
-    karaoke: ["JOYSOUND", "DAM"],
+    karaoke: [
+      "JOYSOUND",
+      "DAM"
+    ],
     category: "group",
     duration: 240,
-    members: ["bangchan", "leeknow", "changbin", "hyunjin", "han", "felix", "seungmin", "in"],
-    track: null,
+    members: [
+      "bangchan",
+      "leeknow",
+      "changbin",
+      "hyunjin",
+      "han",
+      "felix",
+      "seungmin",
+      "in"
+    ],
+    track: null
   },
   {
     id: "District-9",
@@ -1049,11 +2436,23 @@ const SONGS_DATA = [
     release: "2018.08.26",
     url: "song/District9.html",
     image: "images/albums/SKZ2020.jpg",
-    karaoke: ["JOYSOUND", "DAM"],
+    karaoke: [
+      "JOYSOUND",
+      "DAM"
+    ],
     category: "group",
     duration: 213,
-    members: ["bangchan", "leeknow", "changbin", "hyunjin", "han", "felix", "seungmin", "in"],
-    track: null,
+    members: [
+      "bangchan",
+      "leeknow",
+      "changbin",
+      "hyunjin",
+      "han",
+      "felix",
+      "seungmin",
+      "in"
+    ],
+    track: null
   },
 
   // ===== TBD =====
@@ -1069,8 +2468,10 @@ const SONGS_DATA = [
     karaoke: [],
     category: "solo",
     duration: null,
-    members: ["in"],
-    track: null,
+    members: [
+      "in"
+    ],
+    track: null
   },
   {
     id: "hug-me",
@@ -1084,8 +2485,22 @@ const SONGS_DATA = [
     karaoke: [],
     category: "solo",
     duration: null,
-    members: ["in"],
+    members: [
+      "in"
+    ],
     track: null,
+    albumTracks: [
+      {
+        albumId: "skz-replay-2026-pt-1",
+        track: 16,
+        displayTitle: "HUG ME(LIVE)",
+        type: "original",
+        tags: [
+          "Original Song"
+        ],
+        artist: "I.N /Stray Kids"
+      }
+    ]
   },
   {
     id: "limbo-lee-know-live-creed",
@@ -1099,7 +2514,344 @@ const SONGS_DATA = [
     karaoke: [],
     category: "solo",
     duration: null,
-    members: ["leeknow"],
+    members: [
+      "leeknow"
+    ],
     track: null,
+    albumTracks: [
+      {
+        albumId: "skz-replay-2026-pt-1",
+        track: 15,
+        displayTitle: "LIMBO(LIVE)",
+        type: "original",
+        tags: [
+          "Original Song"
+        ],
+        artist: "LEE KNOW /Stray Kids"
+      }
+    ]
+  },
+
+
+  // ===== THIS & THAT =====
+  {
+    id: "this-that-track-8",
+    title: "This & That (Festival Version)",
+    album: "THIS & THAT",
+    type: "Festival Version",
+    date: null,
+    release: "2026.08.07",
+    url: "",
+    image: "images/albums/THISTHAT.jpg",
+    karaoke: [],
+    category: "group",
+    duration: null,
+    members: [],
+    track: 8,
+    albumTracks: [
+      {
+        albumId: "this-that",
+        track: 8,
+        type: "bside",
+        tags: [
+          "Festival Version"
+        ],
+        artist: "Stray Kids"
+      }
+    ]
+  },
+
+
+  // ===== KARMA =====
+  {
+    id: "karma-track-10",
+    title: "CEREMONY(Festival Version)",
+    album: "KARMA",
+    type: "Original Song",
+    date: null,
+    release: "2025.08.22",
+    url: "",
+    image: "images/albums/KARMA.png",
+    karaoke: [],
+    category: "group",
+    duration: null,
+    members: [],
+    track: 10,
+    albumTracks: [
+      {
+        albumId: "karma",
+        track: 10,
+        type: "original",
+        tags: [
+          "Original Song"
+        ],
+        artist: "Stray Kids"
+      }
+    ]
+  },
+  {
+    id: "karma-track-11",
+    title: "CEREMONY(English Version)",
+    album: "KARMA",
+    type: "Original Song",
+    date: null,
+    release: "2025.08.22",
+    url: "",
+    image: "images/albums/KARMA.png",
+    karaoke: [],
+    category: "group",
+    duration: null,
+    members: [],
+    track: 11,
+    albumTracks: [
+      {
+        albumId: "karma",
+        track: 11,
+        type: "original",
+        tags: [
+          "Original Song"
+        ],
+        artist: "Stray Kids"
+      }
+    ]
+  },
+
+  // ===== ★★★★★ (5-STAR) =====
+  {
+    id: "5-star-track-3",
+    title: "ITEM",
+    album: "★★★★★ (5-STAR)",
+    type: "Original Song",
+    date: null,
+    release: "2023.06.02",
+    url: "",
+    image: "images/albums/5-STAR.jpg",
+    karaoke: [],
+    category: "group",
+    duration: null,
+    members: [],
+    track: 3,
+    albumTracks: [
+      {
+        albumId: "5-star",
+        track: 3,
+        type: "original",
+        tags: [
+          "Original Song"
+        ],
+        artist: "Stray Kids"
+      }
+    ]
+  },
+  {
+    id: "5-star-track-4",
+    title: "Super Bowl",
+    album: "★★★★★ (5-STAR)",
+    type: "Original Song",
+    date: null,
+    release: "2023.06.02",
+    url: "",
+    image: "images/albums/5-STAR.jpg",
+    karaoke: [],
+    category: "group",
+    duration: null,
+    members: [],
+    track: 4,
+    albumTracks: [
+      {
+        albumId: "5-star",
+        track: 4,
+        type: "original",
+        tags: [
+          "Original Song"
+        ],
+        artist: "Stray Kids"
+      }
+    ]
+  },
+  {
+    id: "5-star-track-6",
+    title: "DLC",
+    album: "★★★★★ (5-STAR)",
+    type: "Original Song",
+    date: null,
+    release: "2023.06.02",
+    url: "",
+    image: "images/albums/5-STAR.jpg",
+    karaoke: [],
+    category: "group",
+    duration: null,
+    members: [],
+    track: 6,
+    albumTracks: [
+      {
+        albumId: "5-star",
+        track: 6,
+        type: "original",
+        tags: [
+          "Original Song"
+        ],
+        artist: "Stray Kids"
+      }
+    ]
+  },
+  {
+    id: "5-star-track-7",
+    title: "GET LIT",
+    album: "★★★★★ (5-STAR)",
+    type: "Original Song",
+    date: null,
+    release: "2023.06.02",
+    url: "",
+    image: "images/albums/5-STAR.jpg",
+    karaoke: [],
+    category: "group",
+    duration: null,
+    members: [],
+    track: 7,
+    albumTracks: [
+      {
+        albumId: "5-star",
+        track: 7,
+        type: "original",
+        tags: [
+          "Original Song"
+        ],
+        artist: "Stray Kids"
+      }
+    ]
+  },
+  {
+    id: "5-star-track-8",
+    title: "Collision",
+    album: "★★★★★ (5-STAR)",
+    type: "Original Song",
+    date: null,
+    release: "2023.06.02",
+    url: "",
+    image: "images/albums/5-STAR.jpg",
+    karaoke: [],
+    category: "group",
+    duration: null,
+    members: [],
+    track: 8,
+    albumTracks: [
+      {
+        albumId: "5-star",
+        track: 8,
+        type: "original",
+        tags: [
+          "Original Song"
+        ],
+        artist: "Stray Kids"
+      }
+    ]
+  },
+  {
+    id: "5-star-track-9",
+    title: "FNF",
+    album: "★★★★★ (5-STAR)",
+    type: "Original Song",
+    date: null,
+    release: "2023.06.02",
+    url: "",
+    image: "images/albums/5-STAR.jpg",
+    karaoke: [],
+    category: "group",
+    duration: null,
+    members: [],
+    track: 9,
+    albumTracks: [
+      {
+        albumId: "5-star",
+        track: 9,
+        type: "original",
+        tags: [
+          "Original Song"
+        ],
+        artist: "Stray Kids"
+      }
+    ]
+  },
+  {
+    id: "5-star-track-10",
+    title: "Youtiful",
+    album: "★★★★★ (5-STAR)",
+    type: "Original Song",
+    date: null,
+    release: "2023.06.02",
+    url: "",
+    image: "images/albums/5-STAR.jpg",
+    karaoke: [],
+    category: "group",
+    duration: null,
+    members: [],
+    track: 10,
+    albumTracks: [
+      {
+        albumId: "5-star",
+        track: 10,
+        type: "original",
+        tags: [
+          "Original Song"
+        ],
+        artist: "Stray Kids"
+      }
+    ]
+  },
+  {
+    id: "5-star-track-11",
+    title: "THE SOUND (Korean Ver.)",
+    album: "★★★★★ (5-STAR)",
+    type: "Original Song",
+    date: null,
+    release: "2023.06.02",
+    url: "",
+    image: "images/albums/5-STAR.jpg",
+    karaoke: [],
+    category: "group",
+    duration: null,
+    members: [],
+    track: 11,
+    albumTracks: [
+      {
+        albumId: "5-star",
+        track: 11,
+        type: "original",
+        tags: [
+          "Original Song"
+        ],
+        artist: "Stray Kids"
+      }
+    ]
+  },
+  {
+    id: "5-star-track-12",
+    title: "Mixtape : Time Out",
+    album: "★★★★★ (5-STAR)",
+    type: "Original Song",
+    date: null,
+    release: "2023.06.02",
+    url: "",
+    image: "images/albums/5-STAR.jpg",
+    karaoke: [],
+    category: "group",
+    duration: null,
+    members: [],
+    track: 12,
+    albumTracks: [
+      {
+        albumId: "5-star",
+        track: 12,
+        type: "original",
+        tags: [
+          "Original Song"
+        ],
+        artist: "Stray Kids"
+      }
+    ]
   },
 ];
+
+// 既存のホーム・検索・セトリは制作済み曲だけを参照
+const SONGS_DATA = SONG_CATALOG.filter(song => Boolean(song.url));

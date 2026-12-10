@@ -6,7 +6,7 @@
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <meta content="Stray Kids『THIS &amp; THAT』収録曲一覧・歌詞データ" name="description"/>
 <title>
-    STAY | Album File | LYRICRACHA
+    THIS &amp; THAT | Album File | LYRICRACHA
   </title>
 <!-- アルバム詳細CSS -->
 <link href="../css/album-detail.css" rel="stylesheet"/>
@@ -14,11 +14,12 @@
 <link href="../images/logo.png" rel="icon" type="image/png"/>
 <link href="../images/icon.png" rel="apple-touch-icon"/>
 
-<meta content="#050505" name="theme-color"/>
+<meta content="#17100c" name="theme-color"/>
 <link href="../css/editorial-permanent.css?v=3" rel="stylesheet"/><link rel="manifest" href="../manifest.json">
-<meta name="theme-color" content="#050505">
+<meta name="theme-color" content="#17100c">
+<link href="../css/album-themes.css?v=4" rel="stylesheet"/>
 </head>
-<body>
+<body data-album="this-that">
 <!-- ========================================
        ローディング
   ======================================== -->
@@ -31,7 +32,7 @@
         THIS &amp; THAT
       </h1>
 <p id="albumLoaderMessage">
-        ACCESSING ALBUM FILE...
+        ORDER RECEIVED / PREPARING YOUR ORDER...
       </p>
 <div class="album-loader-bar">
 <span id="albumLoaderProgress"></span>
@@ -142,7 +143,7 @@
 </div>
 <div>
 <dt>RELEASE</dt>
-<dd>2026.03.25</dd>
+<dd>2026.08.07</dd>
 </div>
 <div>
 <dt>TYPE</dt>
@@ -208,7 +209,7 @@
             RELEASE
           </span>
 <strong>
-            2026.03.25
+            2026.08.07
           </strong>
 <p>
             Release date
@@ -268,6 +269,7 @@
 </div>
 </div>
 <!-- 収録曲 -->
+<div class="coffee-order-heading" aria-hidden="true"><span>THIS &amp; THAT / COFFEE ARCHIVE</span><span>ORDER NO. 0807</span></div>
 <div class="track-list" id="trackList">
 <!-- TRACK 01 / RUN IT -->
 <article class="track-card reveal" data-track-status="lyrics" data-track-title="RUN IT" data-track-type="bside">
@@ -302,7 +304,7 @@
 </div>
 </article>
 <!-- TRACK 02 / This & That -->
-<article class="track-card reveal" data-track-status="pending" data-track-title="This &amp; That" data-track-type="title">
+<article class="track-card reveal" data-track-status="lyrics" data-track-title="This &amp; That" data-track-type="title">
 <div class="track-number">
 <span>TRACK</span>
 <strong>02</strong>
@@ -337,7 +339,7 @@
 </div>
 </article>
 <!-- TRACK 03 / After You -->
-<article class="track-card reveal" data-track-status="pending" data-track-title="After You" data-track-type="bside">
+<article class="track-card reveal" data-track-status="lyrics" data-track-title="After You" data-track-type="bside">
 <div class="track-number">
 <span>TRACK</span>
 <strong>03</strong>
@@ -369,7 +371,7 @@
 </div>
 </article>
 <!-- TRACK 04 / FARMING -->
-<article class="track-card reveal" data-track-status="pending" data-track-title="FARMING" data-track-type="bside">
+<article class="track-card reveal" data-track-status="lyrics" data-track-title="FARMING" data-track-type="bside">
 <div class="track-number">
 <span>TRACK</span>
 <strong>04</strong>
@@ -402,7 +404,7 @@
 </div>
 </article>
 <!-- TRACK 05 / I DO -->
-<article class="track-card reveal" data-track-status="pending" data-track-title="I DO" data-track-type="bside">
+<article class="track-card reveal" data-track-status="lyrics" data-track-title="I DO" data-track-type="bside">
 <div class="track-number">
 <span>TRACK</span>
 <strong>05</strong>
@@ -434,7 +436,7 @@
 </div>
 </article>
 <!-- TRACK 06 / Way Out -->
-<article class="track-card reveal" data-track-status="pending" data-track-title="Way Out" data-track-type="bside">
+<article class="track-card reveal" data-track-status="lyrics" data-track-title="Way Out" data-track-type="bside">
 <div class="track-number">
 <span>TRACK</span>
 <strong>06</strong>
@@ -466,7 +468,7 @@
 </div>
 </article>
 <!-- TRACK 07 / Back Then -->
-<article class="track-card reveal" data-track-status="pending" data-track-title="Back Then" data-track-type="bside">
+<article class="track-card reveal" data-track-status="lyrics" data-track-title="Back Then" data-track-type="bside">
 <div class="track-number">
 <span>TRACK</span>
 <strong>07</strong>
@@ -531,6 +533,7 @@
 </div>
 </article>
 </div>
+</section>
 <!-- ========================================
          戻る
     ======================================== -->
@@ -543,11 +546,12 @@
         BACK TO ALBUM FILES
       </a>
 </section>
-</section></main>
+</main>
 <!-- ========================================
        フッター
   ======================================== -->
 <footer class="album-footer">
+<div class="coffee-receipt-end" aria-hidden="true"><span>THANK YOU, STAY!</span><i></i><span>08 / TRACKS • 0807</span></div>
 <div>
 <strong>
         SKZ LYRIC LAB
@@ -568,7 +572,9 @@
     ↑
   </button>
 <!-- アルバム詳細JS -->
-<script src="../js/album-detail.js"></script>
+<script src="../js/songs-data.js?v=albums-1"></script>
+<script src="../js/albums-data.js?v=1"></script>
+<script src="../js/album-detail.js?v=albums-1"></script>
 <script src="../js/offline-register.js" defer></script>
   <script src="../js/common-navigation.js?v=unified-1"></script>
 </body>

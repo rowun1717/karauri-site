@@ -23,34 +23,7 @@
    アルバム順に並べ替え
 ======================================== */
 
-const albumOrder = [
-  "SUIATSU",
-  "SKZ-REPLAY 2026 Pt.1",
-  "THIS & THAT",
-  "STAY",
-  "back to life",
-  "RUN IT",
-  "Endless Sun",
-  "Do It",
-  "KARMA",
-  "SLASH",
-  "ATE",
-  "樂-STAR",
-  "5-STAR",
-  "MAXIDENT",
-  "ODDINARY",
-  "NOEASY",
-  "IN LIFE",
-  "GO LIVE",
-  "Clé : LEVANTER",
-  "Clé 2 : Yellow Wood",
-  "Clé 1 : MIROH",
-  "Social Path",
-  "ROCK-STAR",
-  "Mixtape",
-  "SKZ2020",
-  "I am NOT"
-];
+const albumOrder = getAlbumCatalog().flatMap(album => [album.title, ...(album.aliases || [])]);
 
 // 同じアルバムの曲をまとめる
 setlistSongs.sort((a, b) => {

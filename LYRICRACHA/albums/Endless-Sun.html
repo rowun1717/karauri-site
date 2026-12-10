@@ -14,11 +14,23 @@
 <link href="../images/logo.png" rel="icon" type="image/png"/>
 <link href="../images/icon.png" rel="apple-touch-icon"/>
 
-<meta content="#050505" name="theme-color"/>
+<meta content="#87c8ed" name="theme-color"/>
 <link href="../css/editorial-permanent.css?v=3" rel="stylesheet"/><link rel="manifest" href="../manifest.json">
-<meta name="theme-color" content="#050505">
+<meta name="theme-color" content="#87c8ed">
+  <link href="../css/album-themes.css?v=endless-sun-1" rel="stylesheet"/>
 </head>
-<body>
+<body data-album="endless-sun">
+  <div class="sun-atmosphere" aria-hidden="true">
+    <div class="sun-clouds"></div>
+    <span class="sun-bubble" style="--x:8%;--y:35%;--s:42px;--delay:-0s"></span>
+    <span class="sun-bubble" style="--x:87%;--y:60%;--s:65px;--delay:-2s"></span>
+    <span class="sun-bubble" style="--x:65%;--y:22%;--s:18px;--delay:-4s"></span>
+    <span class="sun-bubble" style="--x:22%;--y:80%;--s:28px;--delay:-6s"></span>
+    <span class="sun-bubble" style="--x:94%;--y:15%;--s:23px;--delay:-8s"></span>
+    <span class="sun-bubble" style="--x:48%;--y:70%;--s:14px;--delay:-10s"></span>
+    <span class="sun-bubble" style="--x:12%;--y:12%;--s:12px;--delay:-12s"></span>
+    <span class="sun-bubble" style="--x:76%;--y:88%;--s:35px;--delay:-14s"></span>
+  </div>
 <!-- ========================================
        ローディング
   ======================================== -->
@@ -126,7 +138,7 @@
             </span>
 </div>
 <h1 class="album-title">
-            ENDLESS SUN
+            Endless Sun
           </h1>
 <p class="album-artist">
             Stray Kids
@@ -142,7 +154,7 @@
 </div>
 <div>
 <dt>RELEASE</dt>
-<dd>2026.03.25</dd>
+<dd>2026.03.13</dd>
 </div>
 <div>
 <dt>TYPE</dt>
@@ -186,7 +198,7 @@
             TITLE
           </span>
 <strong>
-            ENDLESS SUN
+            Endless Sun
           </strong>
 <p>
             Album title
@@ -283,8 +295,8 @@
 <span class="track-tag">
                 Original Song
               </span>
-<span class="track-tag track-tag-pending">
-                COMING SOON
+<span class="track-tag track-tag-ready">
+                LYRICS READY
                 </span>
 </div>
 <h3>
@@ -350,7 +362,9 @@
     ↑
   </button>
 <!-- アルバム詳細JS -->
-<script src="../js/album-detail.js"></script>
+<script src="../js/songs-data.js?v=albums-1"></script>
+<script src="../js/albums-data.js?v=1"></script>
+<script src="../js/album-detail.js?v=albums-1"></script>
 <script src="../js/offline-register.js" defer></script>
   <script src="../js/common-navigation.js?v=unified-1"></script>
 </body>

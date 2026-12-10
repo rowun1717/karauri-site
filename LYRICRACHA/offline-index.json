@@ -1,49 +1,49 @@
 {
-  "version": 4,
+  "version": 5,
   "files": {
     "about.html": {
       "size": 25302,
       "hash": "8b7fe6acfb48a39f2c6c089fa8c46e3d658ec4753ec7281be2d9be9cbdfbd8c3"
     },
     "albums.html": {
-      "size": 12874,
-      "hash": "9ab9dd64dbd416e268a3f35185efa15bcc3763545f236122ee6bd378bc71bb30"
+      "size": 12983,
+      "hash": "aa6a24d1b39f404a8a66c4aa2936883188bbd1ee2f0f5e183edd2f1c9e7f4edc"
     },
     "albums/5-STAR.html": {
-      "size": 16897,
-      "hash": "464a97f7d6377a8e005c44c933b78a80400fc0aa191c38bff5f4524f48ad32eb"
+      "size": 17012,
+      "hash": "4bf221fc3235c24f613bf9951a2b1d41bcb6483f61f1fd66a7b4d8022000a13a"
     },
     "albums/Do It.html": {
-      "size": 12953,
-      "hash": "a5d82aa6f37a695f19e563f1b9608fdebc07c9218f02d4c6c6115af8a87ad7d6"
+      "size": 13068,
+      "hash": "f626fdf282bf02261a922b54753658902380b2edc7734233ba4c34fef5a1f97e"
     },
     "albums/Endless-Sun.html": {
-      "size": 9961,
-      "hash": "ca85351411b9e3597b763adfe741f9a2420f49e23e3d8bca06150be95d9e490b"
+      "size": 10076,
+      "hash": "79f683d4c17f21d8c2abc122e744e1484c53d2e455fdd02f9786a1e712734b4b"
     },
     "albums/KARMA.html": {
-      "size": 16987,
-      "hash": "89de1e09e032d34732ce5bf0b2418190086d15507f20124aa44613b6e0297850"
+      "size": 17102,
+      "hash": "529ce0637363bde772988b82c0e6dbec87325dc30b4e8f3297110224a0133944"
     },
     "albums/RUN-IT.html": {
-      "size": 9872,
-      "hash": "e83c25eabc729f68331b4e3068663e8697fe832789cabbaeeaf9adf37383fc0d"
+      "size": 9987,
+      "hash": "d72bde31152881aee44460ecaf0d3bd982677a11607c294963dd0f16f998242e"
     },
     "albums/SKZ-REPLAY1.html": {
-      "size": 22730,
-      "hash": "ce2918a1015ab51b828737fd79fe236b2b1b02cc1b1604117ddc0dffcf99e78e"
+      "size": 22845,
+      "hash": "a832eae352d8158cc10d07b2fe649117665278e05cf8a2194cad069e166e449c"
     },
     "albums/STAY.html": {
-      "size": 9840,
-      "hash": "d5ef7f236ab399e24c074083045163700c33e100219f0e140aee2b937a589ed9"
+      "size": 9955,
+      "hash": "3e5dcb146c5253f33a4557cbd2750b1e3b38e4edd3fe407e293c6f27e930eff1"
     },
     "albums/SUIATSU.html": {
-      "size": 13628,
-      "hash": "654fb9de68c3a3dc5a153d62033cfee529d4c6a1937b88ee02731342e09b0c77"
+      "size": 13743,
+      "hash": "bfe29ae0043edc914d0e5e0857c7b2a9639bcde3e70a44907438210b02527a23"
     },
     "albums/THISTHAT.html": {
-      "size": 15467,
-      "hash": "7924ae755cf0655eaed416c385f5f4b7bd069f287e197a77a9c9e8a8ff2db343"
+      "size": 15582,
+      "hash": "c749e431162404a1506cae7006e906b89045bab43eff7b9194aabbd0453c76a2"
     },
     "css/about.css": {
       "size": 33947,
@@ -466,20 +466,20 @@
       "hash": "9f3f824e00e3ea51ec678a757c820cf6a89fe27d176169f42780af8909e54589"
     },
     "index.html": {
-      "size": 15252,
-      "hash": "3fbe3df428ddb1d6a29d776cb7b4cccf1cc86b76e35ac6868cab616c437c56dc"
+      "size": 15301,
+      "hash": "e883dde3f2ec481dfdeef408ca665529f1f275787151e3ed1fbf7079d4059cff"
     },
     "js/about.js": {
       "size": 8260,
       "hash": "46a03438a06e100179df6b70a35cab209bc9109c6d3080cafb0105a766c06b45"
     },
     "js/album-detail.js": {
-      "size": 11267,
-      "hash": "70340db6052259fa01e88c041eb9ffc0c529f70d478f36ae23cea92f50ab79b9"
+      "size": 13610,
+      "hash": "5686b688fbe3d933fcfb53211aaf22037a1d46f0cf94f6c6a58506bf7ae30bb3"
     },
     "js/albums.js": {
-      "size": 28911,
-      "hash": "8def483e237a01c92d537d6b7e14e75b0d8a504098abcf1f18cea6eb8b80a07b"
+      "size": 19360,
+      "hash": "a106753c063b1e450da0ad3ad12c5af2a11127ba503564d49a9f56c6cd2f1827"
     },
     "js/audio-status.js": {
       "size": 595,
@@ -498,16 +498,16 @@
       "hash": "5490e63ca4c09efd5047286013c830ea81f8a352dda88c0aa1ccc51381e2ed83"
     },
     "js/script.js": {
-      "size": 28293,
-      "hash": "b081bf9a29af1e726279994b3638b3fb4f9da976f271d3ca86da514097a84a47"
+      "size": 24150,
+      "hash": "6077ce608c97f3b5b01c3cdfe333f855b3f4503bbe6ba839f57277662fd3848b"
     },
     "js/search.js": {
       "size": 18703,
       "hash": "933ce879b0fa310cf18cf07f40a12797c312feb91d7dc190ebb0b50d5ea12069"
     },
     "js/setlist.js": {
-      "size": 57751,
-      "hash": "87d6d896603af5ed01a421a713468dd5c22a5209a18557fe19355f7c5c1811fa"
+      "size": 57438,
+      "hash": "c2c2bfe1ae2d158e0c453d6ca55cf704ae48acb1acbb88ec96afbc9dec6621c3"
     },
     "js/song.js": {
       "size": 14223,
@@ -534,12 +534,12 @@
       "hash": "9e0bf5f97c3c6aff7b5a1bd9f45d369d69b681b55b6722c931b63b402b9117bb"
     },
     "search.html": {
-      "size": 10769,
-      "hash": "b60bea08117da49ddadd9258b603b6ef700b920127d4d0c6264962fa81f5d38c"
+      "size": 10780,
+      "hash": "d4305c49b98cafda242680f133b748688b7af73e11d7c1468da2e79f16942a27"
     },
     "setlist.html": {
-      "size": 20786,
-      "hash": "8f773c386af28ddc38ae3f5055b8254c6aaca7b1e6db806e2faabb99babd51ed"
+      "size": 20854,
+      "hash": "174e04964c7c439eee7b2011f79110086137b496e58e157740e77622e7dedd07"
     },
     "song/AfterYou.html": {
       "size": 26193,
@@ -826,8 +826,8 @@
       "hash": "ae915ebcd2ed035a54cf49e0e352f667642d5744092e6d1e324fcb954df40998"
     },
     "js/songs-data.js": {
-      "size": 28390,
-      "hash": "e8f41ebf6fd95fea3851be3b5a24691a27c6ac527d96220225be3011c686fe0d"
+      "size": 28346,
+      "hash": "b288cebedf309b7bfa4d1d4374a4e86a43e6c50e3e91cc2be3cb19113ff9e3ce"
     },
     "song/Ghost.html": {
       "size": 29259,
@@ -836,6 +836,14 @@
     "js/setlist-live.js": {
       "size": 44996,
       "hash": "98cd7e371cc0096561413fb55f297bcdc103f4a4008960da6f9d7f6316b64e4c"
+    },
+    "albums/Hollow.html": {
+      "size": 13525,
+      "hash": "6fa6747e43d189d65394adf01ca1594270a6ff61671aebff61a659e70b4acffa"
+    },
+    "js/albums-data.js": {
+      "size": 20996,
+      "hash": "0d32167f321f86124e09136c3454e6c342d044004622c1d83fc87ddb299317fc"
     }
   }
 }

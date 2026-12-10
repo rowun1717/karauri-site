@@ -17,8 +17,9 @@
 <meta content="#050505" name="theme-color"/>
 <link href="../css/editorial-permanent.css?v=3" rel="stylesheet"/><link rel="manifest" href="../manifest.json">
 <meta name="theme-color" content="#050505">
+<link href="../css/album-themes.css?v=karma-2" rel="stylesheet"/>
 </head>
-<body>
+<body data-album="karma">
 <!-- ========================================
        ローディング
   ======================================== -->
@@ -146,11 +147,11 @@
 </div>
 <div>
 <dt>TYPE</dt>
-<dd>SINGLE</dd>
+<dd>FULL ALBUM</dd>
 </div>
 <div>
 <dt>TRACKS</dt>
-<dd id="albumTrackCount">01</dd>
+<dd id="albumTrackCount">11</dd>
 </div>
 </dl>
 <a class="album-access-button" href="#tracklist">
@@ -241,7 +242,7 @@
           </h2>
 </div>
 <span class="album-section-status" id="trackResultCount">
-          01 TRACK
+          11 TRACKS
         </span>
 </div>
 <!-- 検索・フィルター -->
@@ -377,7 +378,7 @@
 <div class="track-main">
 <div class="track-tags">
 <span class="track-tag">Original Song</span>
-<span class="track-tag track-tag-ready">LYRICS PENDING</span>
+<span class="track-tag track-tag-ready">LYRICS READY</span>
 </div>
 <h3>MESS</h3>
 <p>Stray Kids</p>
@@ -390,7 +391,6 @@
               VIEW LYRICS
               <span>→</span>
 </a>
-</span>
 </div>
 </article>
 <!-- TRACK 05 -->
@@ -434,7 +434,7 @@
 <div class="track-main">
 <div class="track-tags">
 <span class="track-tag">Original Song</span>
-<span class="track-tag track-tag-pending">COMING SOON</span>
+<span class="track-tag track-tag-ready">LYRICS READY</span>
 </div>
 <h3>Half Time</h3>
 <p>Stray Kids</p>
@@ -541,7 +541,7 @@
 </article>
 
 <!-- TRACK 10 -->
-<article class="track-card reveal" data-track-status="lyrics" data-track-title="0801" data-track-type="original">
+<article class="track-card reveal" data-track-status="pending" data-track-title="CEREMONY(Festival Version)" data-track-type="original">
 <div class="track-number">
 <span>TRACK</span>
 <strong>10</strong>
@@ -564,7 +564,7 @@
 </article>
 
 <!-- TRACK 11 -->
-<article class="track-card reveal" data-track-status="lyrics" data-track-title="CEREMONY(English Version)" data-track-type="original">
+<article class="track-card reveal" data-track-status="pending" data-track-title="CEREMONY(English Version)" data-track-type="original">
 <div class="track-number">
 <span>TRACK</span>
 <strong>11</strong>
@@ -634,7 +634,9 @@
     ↑
   </button>
 <!-- アルバム詳細JS -->
-<script src="../js/album-detail.js"></script>
+<script src="../js/songs-data.js?v=albums-1"></script>
+<script src="../js/albums-data.js?v=1"></script>
+<script src="../js/album-detail.js?v=albums-1"></script>
 <script src="../js/offline-register.js" defer></script>
   <script src="../js/common-navigation.js?v=unified-1"></script>
 </body>

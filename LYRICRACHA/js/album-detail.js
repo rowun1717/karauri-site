@@ -68,6 +68,35 @@ const trackFilterButtons =
     "[data-track-filter]"
   );
 
+// 共通アルバムデータから収録曲を描画（静的HTMLはフォールバック）。
+function renderSharedAlbum() {
+  if (typeof ALBUMS_DATA === "undefined" || typeof SONGS_DATA === "undefined") return;
+  const album = ALBUMS_DATA.find(item => item.url && decodeURIComponent(location.pathname).endsWith("/" + item.url));
+  if (!album) return;
+  const esc = value => String(value ?? "").replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[char]);
+  const fields = { RELEASE: album.release, TYPE: album.type, TRACKS: String(Math.max(album.totalTracks || 0, getAlbumTracks(album).length)).padStart(2, "0") };
+  document.querySelectorAll(".album-data-table dt").forEach(dt => {
+    if (fields[dt.textContent.trim()] && dt.nextElementSibling) dt.nextElementSibling.textContent = fields[dt.textContent.trim()];
+  });
+  document.querySelectorAll(".album-information-card").forEach(card => {
+    const label = card.querySelector(".information-label")?.textContent.trim();
+    const value = card.querySelector("strong");
+    if (value && label === "RELEASE") value.textContent = album.release;
+  });
+  const list = document.getElementById("trackList");
+  if (!list) return;
+  const tracks = getAlbumTracks(album);
+  list.innerHTML = tracks.map((track, index) => {
+    const ready = Boolean(track.song?.url);
+    return `<article class="track-card reveal" data-track-status="${ready ? "lyrics" : "pending"}" data-track-title="${esc(track.title)}" data-track-type="${esc(track.type)}">
+      <div class="track-number"><span>TRACK</span><strong>${String(index + 1).padStart(2, "0")}</strong></div>
+      <div class="track-main"><div class="track-tags">${track.type === "title" ? '<span class="track-tag track-tag-title">TITLE</span>' : ''}${(track.tags || []).map(tag => `<span class="track-tag">${esc(tag)}</span>`).join("")}<span class="track-tag ${ready ? "track-tag-ready" : "track-tag-pending"}">${ready ? "LYRICS READY" : "COMING SOON"}</span></div><h3>${esc(track.title)}</h3><p>${esc(track.artist)}</p></div>
+      <div class="track-actions"><span class="track-status">${ready ? "FILE AVAILABLE" : "FILE NOT AVAILABLE"}</span>${ready ? `<a class="track-open-button" href="../${esc(track.song.url)}">VIEW LYRICS <span>→</span></a>` : '<span class="track-open-button is-disabled">DATA PENDING <span>—</span></span>'}</div>
+    </article>`;
+  }).join("");
+}
+renderSharedAlbum();
+
 const trackCards =
   document.querySelectorAll(
     ".track-card"
@@ -551,7 +580,7 @@ trackFilterButtons.forEach(
 
 function updateAlbumTrackCount() {
   const totalTracks =
-    trackCards.length;
+    (typeof ALBUMS_DATA !== "undefined" ? ALBUMS_DATA.find(item => item.url && decodeURIComponent(location.pathname).endsWith("/" + item.url))?.totalTracks : null) ?? trackCards.length;
 
 
   if (albumTrackCount) {
