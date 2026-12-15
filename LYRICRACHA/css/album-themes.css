@@ -1156,13 +1156,15 @@ body[data-album="mixtape-dominate"] .album-cover-panel {
 body[data-album="mixtape-dominate"] .album-cover-scan {display:none;}
 body[data-album="mixtape-dominate"] .album-main-data {min-width:0;}
 body[data-album="mixtape-dominate"] .album-title.dominate-title {
-  position:relative;width:min(100%,580px);aspect-ratio:620/325;
-  font-size:clamp(24px,5vw,58px)!important;line-height:1.05;
-  color:transparent!important;text-shadow:none!important;
-  background-image:url("../images/desing/dominate-poster.webp");
-  background-repeat:no-repeat;background-size:118.71% auto;background-position:61.21% 3.85%;
-  filter:drop-shadow(5px 6px 0 #06112788);margin:12px 0 20px!important;
-  overflow:hidden;letter-spacing:-.04em;
+  font-size:clamp(24px,5vw,58px)!important;
+  line-height:1.05;
+  color:#f1ffff!important;
+  -webkit-text-fill-color:currentColor!important;
+  text-shadow:none!important;
+  background:none;
+  margin:12px 0 20px!important;
+  letter-spacing:-.04em;
+  overflow-wrap:anywhere;
 }
 body[data-album="mixtape-dominate"] .album-artist,
 body[data-album="mixtape-dominate"] .album-section-number,
@@ -1264,12 +1266,459 @@ body[data-album="mixtape-dominate"] .dominate-track-logo.logo-2 {aspect-ratio:23
 body[data-album="mixtape-dominate"] .dominate-track-logo.logo-3 {aspect-ratio:218/75;background-size:337.1560% auto;background-position:85.1064% 42.9448%;}
 body[data-album="mixtape-dominate"] .dominate-track-logo.logo-4 {aspect-ratio:242/74;background-size:303.7190% auto;background-position:13.5903% 77.3469%;}
 body[data-album="mixtape-dominate"] .dominate-track-logo.logo-5 {aspect-ratio:200/82;background-size:367.5000% auto;background-position:82.8037% 77.5934%;}
-/* Keep accessible title visible as a fallback if poster art cannot load. */
-body[data-album="mixtape-dominate"] .album-title.dominate-title {
-  background:none;color:#f1ffff!important;-webkit-text-fill-color:currentColor!important;
-  display:grid;align-items:center;
+
+/* SKZ-REPLAY 2026 Pt.2 / red cassette archive */
+body[data-album="skz-replay-2026-pt-2"] {
+  --album-black:#301008;--album-black-soft:#4b160b;--album-panel:#612319;
+  --album-panel-light:#813527;--album-white:#fff4df;--album-gray:#e2c9b5;--album-gray-dark:#d4b4a1;
+  --album-pink:#dfb877;--album-pink-dark:#9d713c;--album-pink-soft:#dfb87722;
+  --album-border:#d6b19755;--album-border-pink:#dfb87799;
+  background:radial-gradient(ellipse at 20% 10%,#9c3729,transparent 50%),linear-gradient(145deg,#5d1d11,#301008 70%)!important;color:#fff4df;
 }
-body[data-album="mixtape-dominate"] .album-title.dominate-title::after {
-  content:"";position:absolute;inset:0;pointer-events:none;
-  background:url("../images/desing/dominate-poster.webp") 61.21% 3.85%/118.71% auto no-repeat;
+body[data-album="skz-replay-2026-pt-2"] .album-loader {background:radial-gradient(ellipse,#8c3628,#301008);}
+body[data-album="skz-replay-2026-pt-2"] .album-hero-background img {filter:blur(28px) saturate(.85);opacity:.3;}
+body[data-album="skz-replay-2026-pt-2"] .album-hero-overlay {background:linear-gradient(110deg,#68271980,#301008e6),linear-gradient(transparent,#301008)!important;}
+body[data-album="skz-replay-2026-pt-2"] .album-grid-background {opacity:.07;}
+body[data-album="skz-replay-2026-pt-2"] .album-scanlines {opacity:.035;}
+body[data-album="skz-replay-2026-pt-2"] .album-cover-panel {background:#292924;border:3px solid #70675a;border-radius:12px;box-shadow:8px 10px 0 #240c06;padding:18px;}
+body[data-album="skz-replay-2026-pt-2"] .album-cover-scan {display:none;}
+body[data-album="skz-replay-2026-pt-2"] .replay2-promo-cover {
+  width:100%;aspect-ratio:352/470;
+  background:#6a1f12 url("../images/albums/SKZ-REPLAY2.jpg") 45.238% 28.177%/123.864% auto no-repeat;
+}
+body[data-album="skz-replay-2026-pt-2"] .album-title {font-size:clamp(32px,5.8vw,88px)!important;line-height:1.04;overflow-wrap:anywhere;color:#fff4df!important;text-shadow:3px 3px #301008!important;font-style:italic;}
+body[data-album="skz-replay-2026-pt-2"] .album-information-card,
+body[data-album="skz-replay-2026-pt-2"] .album-data-table,
+body[data-album="skz-replay-2026-pt-2"] .track-search {background:#502015!important;border-color:#c59b745e;}
+body[data-album="skz-replay-2026-pt-2"] .album-information-card strong,
+body[data-album="skz-replay-2026-pt-2"] .album-data-table dd,
+body[data-album="skz-replay-2026-pt-2"] .album-description,
+body[data-album="skz-replay-2026-pt-2"] .album-section-heading h2 {color:#fff4df!important;text-shadow:none!important;-webkit-text-fill-color:currentColor!important;}
+body[data-album="skz-replay-2026-pt-2"] .album-information-card strong.information-active,
+body[data-album="skz-replay-2026-pt-2"] .album-section-status {color:#dfb877!important;}
+body[data-album="skz-replay-2026-pt-2"] .album-information-card p {color:#e2c9b5!important;}
+body[data-album="skz-replay-2026-pt-2"] .track-list {display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:16px;align-items:stretch;}
+body[data-album="skz-replay-2026-pt-2"] .track-list .track-card {
+ --paper:#e6ddbf;--ink:#242a22;--stripe:#286649;
+ box-sizing:border-box;position:relative;isolation:isolate;display:grid!important;
+ grid-template-columns:33px minmax(0,1fr);grid-template-rows:auto 25px auto;
+ align-items:start;gap:6px 9px;min-width:0;min-height:0!important;height:auto!important;
+ padding:10px!important;border:6px solid #252725!important;border-radius:10px!important;
+ background:repeating-linear-gradient(0deg,transparent 0 3px,#00000008 3px 4px),linear-gradient(0deg,var(--stripe) 0 6%,var(--paper) 6% 94%,var(--stripe) 94%)!important;
+ color:var(--ink)!important;box-shadow:0 0 0 1px #857b70,4px 6px 0 #210c07a0!important;
+}
+body[data-album="skz-replay-2026-pt-2"] .track-card:nth-child(4n+2) {--paper:#d99693;--stripe:#8b2427;}
+body[data-album="skz-replay-2026-pt-2"] .track-card:nth-child(4n+3) {--paper:#c3c6c4;--stripe:#5c6267;}
+body[data-album="skz-replay-2026-pt-2"] .track-card:nth-child(4n+4) {--paper:#a0c4a5;--stripe:#315d48;}
+body[data-album="skz-replay-2026-pt-2"] .track-card:nth-child(5n) {--paper:#f0b8b1;--stripe:#b24f51;}
+body[data-album="skz-replay-2026-pt-2"] .track-card::before,
+body[data-album="skz-replay-2026-pt-2"] .track-card::after {content:none!important;}
+body[data-album="skz-replay-2026-pt-2"] .track-card .track-number,
+body[data-album="skz-replay-2026-pt-2"] .track-card .track-main,
+body[data-album="skz-replay-2026-pt-2"] .track-card .track-actions {margin:0!important;padding:0!important;min-height:0!important;min-width:0;}
+body[data-album="skz-replay-2026-pt-2"] .track-number strong,
+body[data-album="skz-replay-2026-pt-2"] .track-number span,
+body[data-album="skz-replay-2026-pt-2"] .track-main h3,
+body[data-album="skz-replay-2026-pt-2"] .track-main p,
+body[data-album="skz-replay-2026-pt-2"] .track-status {color:var(--ink)!important;text-shadow:none!important;-webkit-text-fill-color:currentColor!important;}
+body[data-album="skz-replay-2026-pt-2"] .track-number strong {font-size:21px!important;}
+body[data-album="skz-replay-2026-pt-2"] .track-number span {font-size:8px!important;}
+body[data-album="skz-replay-2026-pt-2"] .track-main h3 {font-family:Georgia,serif;font-size:clamp(16px,1.65vw,23px)!important;line-height:1.1;margin:4px 0!important;overflow-wrap:anywhere;}
+body[data-album="skz-replay-2026-pt-2"] .track-main p {font-size:10px!important;margin:0!important;}
+body[data-album="skz-replay-2026-pt-2"] .track-tags {display:flex;flex-wrap:wrap;gap:3px!important;margin:0!important;}
+body[data-album="skz-replay-2026-pt-2"] .track-tag {font-size:8px!important;padding:2px 4px!important;color:var(--ink)!important;border-color:currentColor!important;background:transparent!important;}
+body[data-album="skz-replay-2026-pt-2"] .replay2-reels {grid-column:1/-1;width:72%;height:25px;justify-self:center;display:flex;align-items:center;justify-content:space-around;gap:8px;border-radius:5px;border:2px solid #77786d;background:linear-gradient(#161917,#3c4038);box-sizing:border-box;}
+body[data-album="skz-replay-2026-pt-2"] .replay2-reels span:first-child,
+body[data-album="skz-replay-2026-pt-2"] .replay2-reels span:last-child {display:block;width:17px;height:17px;border-radius:50%;background:radial-gradient(circle,#252725 0 4px,transparent 5px),repeating-conic-gradient(#e0d8bf 0 35deg,#777a71 35deg 60deg);border:2px solid #bbb9a8;}
+body[data-album="skz-replay-2026-pt-2"] .replay2-reels span:nth-child(2) {width:32%;height:8px;background:#121710;border-radius:2px;box-shadow:inset 0 0 0 1px #696c60;}
+body[data-album="skz-replay-2026-pt-2"] .track-card .track-actions {grid-column:1/-1;display:flex!important;flex-wrap:wrap;align-items:center;justify-content:flex-end!important;gap:5px;}
+body[data-album="skz-replay-2026-pt-2"] .track-status {display:none;}
+body[data-album="skz-replay-2026-pt-2"] .track-open-button {background:#272b23!important;color:#fff4df!important;border-color:#272b23!important;min-height:0!important;width:auto!important;padding:6px 10px!important;font-size:10px!important;}
+body[data-album="skz-replay-2026-pt-2"] .track-open-button.is-disabled {opacity:.8;cursor:default;pointer-events:none;}
+body[data-album="skz-replay-2026-pt-2"] .track-card[hidden],
+body[data-album="skz-replay-2026-pt-2"] .track-card.is-hidden {display:none!important;}
+body[data-album="skz-replay-2026-pt-2"] .album-access-button,
+body[data-album="skz-replay-2026-pt-2"] .track-filter-button.active {background:#dfb877!important;color:#301008!important;border-color:#dfb877!important;}
+body[data-album="skz-replay-2026-pt-2"] .album-footer {background:#301008;}
+@media(max-width:1050px){body[data-album="skz-replay-2026-pt-2"] .track-list{grid-template-columns:repeat(2,minmax(0,1fr))!important;}}
+@media(max-width:620px){body[data-album="skz-replay-2026-pt-2"] .track-list{grid-template-columns:minmax(0,1fr)!important;max-width:420px;margin-inline:auto;}body[data-album="skz-replay-2026-pt-2"] .track-main h3{font-size:19px!important;}}
+
+/* SKZ-REPLAY 2026 Pt.2 / stacked cassette cases (spine view) */
+body[data-album="skz-replay-2026-pt-2"] .track-list {
+  display:grid!important;grid-template-columns:minmax(0,1fr)!important;
+  gap:0!important;max-width:1200px;margin-inline:auto;
+  padding:12px 0 28px;
+}
+body[data-album="skz-replay-2026-pt-2"] .track-list .track-card {
+  --spine-width:100%;--spine-ratio:7;
+  --spine-image:none;--spine-size:100%;--spine-y:0%;
+  display:grid!important;grid-template-columns:36px minmax(0,0.9fr) minmax(0,1.3fr);
+  grid-template-rows:auto auto;align-items:center;gap:4px 10px;
+  position:relative;isolation:isolate;min-width:0;min-height:0!important;
+  height:auto!important;aspect-ratio:auto!important;padding:10px 0!important;
+  background:transparent!important;border:0!important;border-radius:0!important;
+  box-shadow:none!important;overflow:visible!important;color:#fff4df!important;
+}
+body[data-album="skz-replay-2026-pt-2"] .track-list .track-card:hover {
+  background:#ffffff05!important;box-shadow:none!important;
+}
+body[data-album="skz-replay-2026-pt-2"] .track-list .track-card::before {content:none!important;}
+body[data-album="skz-replay-2026-pt-2"] .track-list .track-card::after {
+  content:""!important;display:block!important;
+  position:relative!important;inset:auto!important;grid-column:3;grid-row:1/3;
+  width:var(--spine-width)!important;height:auto!important;aspect-ratio:var(--spine-ratio);
+  justify-self:end;align-self:center;
+  background-image:var(--spine-image)!important;background-repeat:no-repeat!important;
+  background-size:var(--spine-size) auto!important;background-position:100% var(--spine-y)!important;
+  border:0!important;border-radius:0!important;box-shadow:2px 4px 4px #1c090870!important;
+  transform:none!important;animation:none!important;opacity:1!important;pointer-events:none;
+}
+body[data-album="skz-replay-2026-pt-2"] .replay2-reels {display:none!important;}
+body[data-album="skz-replay-2026-pt-2"] .track-list .track-number {
+  grid-column:1;grid-row:1;align-self:center;
+  border:0!important;background:none!important;
+}
+body[data-album="skz-replay-2026-pt-2"] .track-list .track-main {
+  grid-column:2;grid-row:1;min-width:0!important;
+  background:none!important;
+}
+body[data-album="skz-replay-2026-pt-2"] .track-list .track-number strong {
+  color:#e4a28c!important;font-size:clamp(21px,2.6vw,31px)!important;
+  -webkit-text-fill-color:currentColor!important;line-height:1;
+}
+body[data-album="skz-replay-2026-pt-2"] .track-list .track-number span,
+body[data-album="skz-replay-2026-pt-2"] .track-list .track-main p {
+  color:#e2c9b5!important;-webkit-text-fill-color:currentColor!important;font-size:11px!important;
+}
+body[data-album="skz-replay-2026-pt-2"] .track-list .track-main h3 {
+  color:#fff4df!important;-webkit-text-fill-color:currentColor!important;
+  font-family:Arial,"Noto Sans KR",sans-serif!important;font-weight:700;
+  font-style:normal!important;font-size:clamp(16px,2vw,24px)!important;
+  letter-spacing:-.025em;line-height:1.15!important;margin:4px 0!important;
+}
+body[data-album="skz-replay-2026-pt-2"] .track-list .track-tags {display:flex;gap:4px!important;}
+body[data-album="skz-replay-2026-pt-2"] .track-list .track-tag {
+  color:#e5c8a4!important;border:1px solid #b77b645c!important;
+  background:#3e160e!important;font-size:9px!important;
+}
+body[data-album="skz-replay-2026-pt-2"] .track-list .track-tag-title {
+  color:#ffe0a4!important;border-color:#d4ab6d!important;
+}
+body[data-album="skz-replay-2026-pt-2"] .track-list .track-actions {
+  grid-column:2;grid-row:2;justify-content:flex-start!important;
+  align-items:center;gap:4px!important;width:auto!important;
+}
+body[data-album="skz-replay-2026-pt-2"] .track-list .track-open-button {
+  background:#dfb877!important;color:#32110b!important;
+  border:1px solid #dfb877!important;border-radius:2px!important;
+  box-shadow:none!important;font-size:10px!important;min-height:0!important;
+  padding:7px 12px!important;white-space:normal!important;
+}
+body[data-album="skz-replay-2026-pt-2"] .track-list .track-open-button.is-disabled {
+  background:transparent!important;color:#e2c9b5!important;
+  border:1px solid #ad816a80!important;opacity:1!important;
+}
+body[data-album="skz-replay-2026-pt-2"] .track-list .track-card[hidden],
+body[data-album="skz-replay-2026-pt-2"] .track-list .track-card.is-hidden {display:none!important;}
+@media(max-width:700px){
+  body[data-album="skz-replay-2026-pt-2"] .track-list {max-width:none!important;gap:8px!important;}
+  body[data-album="skz-replay-2026-pt-2"] .track-list .track-card {
+    grid-template-columns:32px minmax(0,1fr);grid-template-rows:auto auto auto;
+    gap:5px 8px;padding:10px 0 12px!important;border-bottom:1px solid #b1745833!important;
+  }
+  body[data-album="skz-replay-2026-pt-2"] .track-list .track-card::after {
+    grid-column:1/-1;grid-row:2; width:var(--spine-width)!important;
+  }
+  body[data-album="skz-replay-2026-pt-2"] .track-list .track-actions {grid-column:2;grid-row:3;}
+}
+body[data-album="skz-replay-2026-pt-2"] .track-list .track-card:nth-child(1) { --spine-width:91.835%; --spine-ratio:866/134; --spine-image:url("../images/desing/replay2-tracklist-01.webp"); --spine-size:177.36721%; --spine-y:18.49530%; }
+body[data-album="skz-replay-2026-pt-2"] .track-list .track-card:nth-child(2) { --spine-width:100.000%; --spine-ratio:943/134; --spine-image:url("../images/desing/replay2-tracklist-01.webp"); --spine-size:162.88441%; --spine-y:25.49634%; }
+body[data-album="skz-replay-2026-pt-2"] .track-list .track-card:nth-child(3) { --spine-width:95.758%; --spine-ratio:903/133; --spine-image:url("../images/desing/replay2-tracklist-01.webp"); --spine-size:170.09967%; --spine-y:32.53264%; }
+body[data-album="skz-replay-2026-pt-2"] .track-list .track-card:nth-child(4) { --spine-width:82.503%; --spine-ratio:778/133; --spine-image:url("../images/desing/replay2-tracklist-01.webp"); --spine-size:197.42931%; --spine-y:39.53003%; }
+body[data-album="skz-replay-2026-pt-2"] .track-list .track-card:nth-child(5) { --spine-width:90.456%; --spine-ratio:853/134; --spine-image:url("../images/desing/replay2-tracklist-01.webp"); --spine-size:180.07034%; --spine-y:46.49948%; }
+body[data-album="skz-replay-2026-pt-2"] .track-list .track-card:nth-child(6) { --spine-width:99.258%; --spine-ratio:936/134; --spine-image:url("../images/desing/replay2-tracklist-01.webp"); --spine-size:164.10256%; --spine-y:53.50052%; }
+body[data-album="skz-replay-2026-pt-2"] .track-list .track-card:nth-child(7) { --spine-width:92.895%; --spine-ratio:876/134; --spine-image:url("../images/desing/replay2-tracklist-01.webp"); --spine-size:175.34247%; --spine-y:60.50157%; }
+body[data-album="skz-replay-2026-pt-2"] .track-list .track-card:nth-child(8) { --spine-width:89.396%; --spine-ratio:843/134; --spine-image:url("../images/desing/replay2-tracklist-01.webp"); --spine-size:182.20641%; --spine-y:67.50261%; }
+body[data-album="skz-replay-2026-pt-2"] .track-list .track-card:nth-child(9) { --spine-width:83.351%; --spine-ratio:786/134; --spine-image:url("../images/desing/replay2-tracklist-01.webp"); --spine-size:195.41985%; --spine-y:74.50366%; }
+body[data-album="skz-replay-2026-pt-2"] .track-list .track-card:nth-child(10) { --spine-width:94.168%; --spine-ratio:888/134; --spine-image:url("../images/desing/replay2-tracklist-01.webp"); --spine-size:172.97297%; --spine-y:81.50470%; }
+body[data-album="skz-replay-2026-pt-2"] .track-list .track-card:nth-child(11) { --spine-width:89.290%; --spine-ratio:842/134; --spine-image:url("../images/desing/replay2-tracklist-02.webp"); --spine-size:182.42280%; --spine-y:15.09927%; }
+body[data-album="skz-replay-2026-pt-2"] .track-list .track-card:nth-child(12) { --spine-width:86.002%; --spine-ratio:811/134; --spine-image:url("../images/desing/replay2-tracklist-02.webp"); --spine-size:189.39581%; --spine-y:22.10031%; }
+body[data-album="skz-replay-2026-pt-2"] .track-list .track-card:nth-child(13) { --spine-width:90.138%; --spine-ratio:850/134; --spine-image:url("../images/desing/replay2-tracklist-02.webp"); --spine-size:180.70588%; --spine-y:29.10136%; }
+body[data-album="skz-replay-2026-pt-2"] .track-list .track-card:nth-child(14) { --spine-width:78.049%; --spine-ratio:736/134; --spine-image:url("../images/desing/replay2-tracklist-02.webp"); --spine-size:208.69565%; --spine-y:36.10240%; }
+body[data-album="skz-replay-2026-pt-2"] .track-list .track-card:nth-child(15) { --spine-width:97.985%; --spine-ratio:924/134; --spine-image:url("../images/desing/replay2-tracklist-02.webp"); --spine-size:166.23377%; --spine-y:43.10345%; }
+body[data-album="skz-replay-2026-pt-2"] .track-list .track-card:nth-child(16) { --spine-width:87.381%; --spine-ratio:824/134; --spine-image:url("../images/desing/replay2-tracklist-02.webp"); --spine-size:186.40777%; --spine-y:50.10449%; }
+body[data-album="skz-replay-2026-pt-2"] .track-list .track-card:nth-child(17) { --spine-width:79.321%; --spine-ratio:748/134; --spine-image:url("../images/desing/replay2-tracklist-02.webp"); --spine-size:205.34759%; --spine-y:57.10554%; }
+body[data-album="skz-replay-2026-pt-2"] .track-list .track-card:nth-child(18) { --spine-width:99.258%; --spine-ratio:936/134; --spine-image:url("../images/desing/replay2-tracklist-02.webp"); --spine-size:164.10256%; --spine-y:64.10658%; }
+body[data-album="skz-replay-2026-pt-2"] .track-list .track-card:nth-child(19) { --spine-width:89.183%; --spine-ratio:841/134; --spine-image:url("../images/desing/replay2-tracklist-02.webp"); --spine-size:182.63971%; --spine-y:71.10763%; }
+body[data-album="skz-replay-2026-pt-2"] .track-list .track-card:nth-child(20) { --spine-width:92.683%; --spine-ratio:874/134; --spine-image:url("../images/desing/replay2-tracklist-02.webp"); --spine-size:175.74371%; --spine-y:78.10867%; }
+body[data-album="skz-replay-2026-pt-2"] .track-list .track-card:nth-child(21) { --spine-width:67.444%; --spine-ratio:636/133; --spine-image:url("../images/desing/replay2-tracklist-02.webp"); --spine-size:241.50943%; --spine-y:85.06527%; }
+body[data-album="skz-replay-2026-pt-2"] .track-list .track-card[data-track-title="Irreplaceable" i] { --spine-width:91.835%; --spine-ratio:866/134; --spine-image:url("../images/desing/replay2-tracklist-01.webp"); --spine-size:177.36721%; --spine-y:18.49530%; }
+body[data-album="skz-replay-2026-pt-2"] .track-list .track-card[data-track-title="Christmas Love (Korean Version)" i] { --spine-width:100.000%; --spine-ratio:943/134; --spine-image:url("../images/desing/replay2-tracklist-01.webp"); --spine-size:162.88441%; --spine-y:25.49634%; }
+body[data-album="skz-replay-2026-pt-2"] .track-list .track-card[data-track-title="VOLCANO" i] { --spine-width:95.758%; --spine-ratio:903/133; --spine-image:url("../images/desing/replay2-tracklist-01.webp"); --spine-size:170.09967%; --spine-y:32.53264%; }
+body[data-album="skz-replay-2026-pt-2"] .track-list .track-card[data-track-title="비바람" i] { --spine-width:82.503%; --spine-ratio:778/133; --spine-image:url("../images/desing/replay2-tracklist-01.webp"); --spine-size:197.42931%; --spine-y:39.53003%; }
+body[data-album="skz-replay-2026-pt-2"] .track-list .track-card[data-track-title="Hold On" i] { --spine-width:90.456%; --spine-ratio:853/134; --spine-image:url("../images/desing/replay2-tracklist-01.webp"); --spine-size:180.07034%; --spine-y:46.49948%; }
+body[data-album="skz-replay-2026-pt-2"] .track-list .track-card[data-track-title="Contradicting" i] { --spine-width:99.258%; --spine-ratio:936/134; --spine-image:url("../images/desing/replay2-tracklist-01.webp"); --spine-size:164.10256%; --spine-y:53.50052%; }
+body[data-album="skz-replay-2026-pt-2"] .track-list .track-card[data-track-title="Miserable (You & Me)" i] { --spine-width:92.895%; --spine-ratio:876/134; --spine-image:url("../images/desing/replay2-tracklist-01.webp"); --spine-size:175.34247%; --spine-y:60.50157%; }
+body[data-album="skz-replay-2026-pt-2"] .track-list .track-card[data-track-title="Want so BAD" i] { --spine-width:89.396%; --spine-ratio:843/134; --spine-image:url("../images/desing/replay2-tracklist-01.webp"); --spine-size:182.20641%; --spine-y:67.50261%; }
+body[data-album="skz-replay-2026-pt-2"] .track-list .track-card[data-track-title="미제" i] { --spine-width:83.351%; --spine-ratio:786/134; --spine-image:url("../images/desing/replay2-tracklist-01.webp"); --spine-size:195.41985%; --spine-y:74.50366%; }
+body[data-album="skz-replay-2026-pt-2"] .track-list .track-card[data-track-title="Black Hole" i] { --spine-width:94.168%; --spine-ratio:888/134; --spine-image:url("../images/desing/replay2-tracklist-01.webp"); --spine-size:172.97297%; --spine-y:81.50470%; }
+body[data-album="skz-replay-2026-pt-2"] .track-list .track-card[data-track-title="Eternity" i] { --spine-width:89.290%; --spine-ratio:842/134; --spine-image:url("../images/desing/replay2-tracklist-02.webp"); --spine-size:182.42280%; --spine-y:15.09927%; }
+body[data-album="skz-replay-2026-pt-2"] .track-list .track-card[data-track-title="13" i] { --spine-width:86.002%; --spine-ratio:811/134; --spine-image:url("../images/desing/replay2-tracklist-02.webp"); --spine-size:189.39581%; --spine-y:22.10031%; }
+body[data-album="skz-replay-2026-pt-2"] .track-list .track-card[data-track-title="long for you" i] { --spine-width:90.138%; --spine-ratio:850/134; --spine-image:url("../images/desing/replay2-tracklist-02.webp"); --spine-size:180.70588%; --spine-y:29.10136%; }
+body[data-album="skz-replay-2026-pt-2"] .track-list .track-card[data-track-title="hey you" i] { --spine-width:78.049%; --spine-ratio:736/134; --spine-image:url("../images/desing/replay2-tracklist-02.webp"); --spine-size:208.69565%; --spine-y:36.10240%; }
+body[data-album="skz-replay-2026-pt-2"] .track-list .track-card[data-track-title="1, 2, 3, 4, 5 (Feat. 배이 of NMIXX)" i] { --spine-width:97.985%; --spine-ratio:924/134; --spine-image:url("../images/desing/replay2-tracklist-02.webp"); --spine-size:166.23377%; --spine-y:43.10345%; }
+body[data-album="skz-replay-2026-pt-2"] .track-list .track-card[data-track-title="산소호흡기" i] { --spine-width:87.381%; --spine-ratio:824/134; --spine-image:url("../images/desing/replay2-tracklist-02.webp"); --spine-size:186.40777%; --spine-y:50.10449%; }
+body[data-album="skz-replay-2026-pt-2"] .track-list .track-card[data-track-title="Maybe" i] { --spine-width:79.321%; --spine-ratio:748/134; --spine-image:url("../images/desing/replay2-tracklist-02.webp"); --spine-size:205.34759%; --spine-y:57.10554%; }
+body[data-album="skz-replay-2026-pt-2"] .track-list .track-card[data-track-title="사랑이니까" i] { --spine-width:99.258%; --spine-ratio:936/134; --spine-image:url("../images/desing/replay2-tracklist-02.webp"); --spine-size:164.10256%; --spine-y:64.10658%; }
+body[data-album="skz-replay-2026-pt-2"] .track-list .track-card[data-track-title="낙서장 (Quill Pen)" i] { --spine-width:89.183%; --spine-ratio:841/134; --spine-image:url("../images/desing/replay2-tracklist-02.webp"); --spine-size:182.63971%; --spine-y:71.10763%; }
+body[data-album="skz-replay-2026-pt-2"] .track-list .track-card[data-track-title="PARTY’S NOT OVER" i] { --spine-width:92.683%; --spine-ratio:874/134; --spine-image:url("../images/desing/replay2-tracklist-02.webp"); --spine-size:175.74371%; --spine-y:78.10867%; }
+body[data-album="skz-replay-2026-pt-2"] .track-list .track-card[data-track-title="부작용 (Festival Version)" i] { --spine-width:67.444%; --spine-ratio:636/133; --spine-image:url("../images/desing/replay2-tracklist-02.webp"); --spine-size:241.50943%; --spine-y:85.06527%; }
+
+/* SKZ-REPLAY Pt.2 / ケース右端の修正 */
+body[data-album="skz-replay-2026-pt-2"] .track-list .track-card::after {
+  --case-end: 10px;
+
+  box-sizing: content-box !important;
+
+  width: calc(var(--spine-width) - var(--case-end)) !important;
+
+  border-right: var(--case-end) solid transparent !important;
+
+  background-image:
+    linear-gradient(
+      90deg,
+      #252727 0%,
+      #77797b 13%,
+      #e9e6e1 27%,
+      #9c9996 40%,
+      #4b4c4e 57%,
+      #dbd8d4 74%,
+      #a5a4a2 89%,
+      #f3efeb 100%
+    ),
+    var(--spine-image) !important;
+
+  background-origin: border-box, content-box !important;
+  background-clip: border-box, content-box !important;
+
+  background-size:
+    var(--case-end) 100%,
+    var(--spine-size) auto !important;
+
+  background-position:
+    right center,
+    100% var(--spine-y) !important;
+
+  background-repeat: no-repeat, no-repeat !important;
+
+  border-radius: 0 2px 2px 0 !important;
+}
+
+/* スマートフォン */
+@media (max-width: 700px) {
+  body[data-album="skz-replay-2026-pt-2"] .track-list .track-card::after {
+    --case-end: 7px;
+
+    width: calc(var(--spine-width) - var(--case-end)) !important;
+  }
+}
+
+/* SKZ-REPLAY Pt.2 / 見切れた曲名の補正 */
+
+body[data-album="skz-replay-2026-pt-2"]
+.track-card[data-track-title="VOLCANO" i] {
+  --fixed-title: "VOLCANO";
+  --fixed-paper: linear-gradient(#ded5d5, #c34d60);
+  --fixed-ink: #711b30;
+}
+
+body[data-album="skz-replay-2026-pt-2"]
+.track-card[data-track-title="Hold On" i] {
+  --fixed-title: "Hold On";
+  --fixed-paper: linear-gradient(#14181e, #53545c);
+  --fixed-ink: #ededed;
+}
+
+body[data-album="skz-replay-2026-pt-2"]
+.track-card[data-track-title="Eternity" i] {
+  --fixed-title: "Eternity";
+  --fixed-paper: linear-gradient(#28232e, #64545f);
+  --fixed-ink: #fff0ed;
+}
+
+body[data-album="skz-replay-2026-pt-2"]
+.track-card[data-track-title="사랑이니까"] {
+  --fixed-title: "사랑이니까";
+  --fixed-paper: linear-gradient(#d85563, #ef9299);
+  --fixed-ink: #801d2d;
+}
+
+body[data-album="skz-replay-2026-pt-2"]
+.track-card[data-track-title="부작용 (Festival Version)"] {
+  --fixed-title: "부작용 — Festival Version";
+  --fixed-paper: linear-gradient(#c96369, #f3d9d2, #d4777e);
+  --fixed-ink: #251c20;
+}
+
+/* 補正対象のケース */
+body[data-album="skz-replay-2026-pt-2"]
+.track-list .track-card:is(
+  [data-track-title="VOLCANO" i],
+  [data-track-title="Hold On" i],
+  [data-track-title="Eternity" i],
+  [data-track-title="사랑이니까"],
+  [data-track-title="부작용 (Festival Version)"]
+)::after {
+  content: var(--fixed-title) !important;
+
+  box-sizing: border-box !important;
+  width: var(--spine-width) !important;
+
+  display: flex !important;
+  justify-content: center;
+  align-items: center;
+
+  padding: 5px 12px !important;
+
+  background:
+    repeating-linear-gradient(
+      0deg,
+      transparent 0 3px,
+      rgba(255,255,255,.055) 3px 4px
+    ),
+    var(--fixed-paper) !important;
+
+  color: var(--fixed-ink) !important;
+
+  border: 5px ridge #c5c1bd !important;
+  border-radius: 2px !important;
+
+  font-family: Impact, Arial, sans-serif;
+  font-size: clamp(14px, 2.5vw, 36px);
+  font-weight: bold;
+  letter-spacing: .08em;
+  line-height: 1.1;
+
+  white-space: normal;
+  overflow-wrap: anywhere;
+  text-align: center;
+  text-shadow: none !important;
+
+  box-shadow:
+    inset 0 0 6px #ffffff55,
+    2px 4px 5px #1c090870 !important;
+}
+
+/* スマートフォン */
+@media (max-width: 700px) {
+  body[data-album="skz-replay-2026-pt-2"]
+  .track-list .track-card:is(
+    [data-track-title="VOLCANO" i],
+    [data-track-title="Hold On" i],
+    [data-track-title="Eternity" i],
+    [data-track-title="사랑이니까"],
+    [data-track-title="부작용 (Festival Version)"]
+  )::after {
+    font-size: clamp(12px, 4vw, 22px);
+    padding: 4px 8px !important;
+  }
+}
+
+/* SKZ-REPLAY Pt.2 / ロゴの中央位置補正 */
+
+body[data-album="skz-replay-2026-pt-2"]
+.track-list .track-card[data-track-title="비바람"] {
+  --spine-width: 63.839%;
+  --spine-ratio: 602/133;
+  --spine-size: 255.14950%;
+}
+
+body[data-album="skz-replay-2026-pt-2"]
+.track-list .track-card[data-track-title="Want so BAD" i] {
+  --spine-width: 75.504%;
+  --spine-ratio: 712/134;
+  --spine-size: 215.73034%;
+}
+
+body[data-album="skz-replay-2026-pt-2"]
+.track-list .track-card[data-track-title="미제"] {
+  --spine-width: 62.778%;
+  --spine-ratio: 592/134;
+  --spine-size: 259.45946%;
+}
+
+body[data-album="skz-replay-2026-pt-2"]
+.track-list .track-card[data-track-title="13"] {
+  --spine-width: 65.960%;
+  --spine-ratio: 622/134;
+  --spine-size: 246.94534%;
+}
+
+body[data-album="skz-replay-2026-pt-2"]
+.track-list .track-card[data-track-title="hey you" i] {
+  --spine-width: 54.295%;
+  --spine-ratio: 512/134;
+  --spine-size: 300%;
+}
+
+body[data-album="skz-replay-2026-pt-2"]
+.track-list .track-card[data-track-title="산소호흡기"] {
+  --spine-width: 73.383%;
+  --spine-ratio: 692/134;
+  --spine-size: 221.96532%;
+}
+
+body[data-album="skz-replay-2026-pt-2"]
+.track-list .track-card[data-track-title="Maybe" i] {
+  --spine-width: 56.416%;
+  --spine-ratio: 532/134;
+  --spine-size: 288.72180%;
+}
+
+/* 補正したケースの左右の縁 */
+body[data-album="skz-replay-2026-pt-2"]
+.track-list .track-card:is(
+  [data-track-title="비바람"],
+  [data-track-title="Want so BAD" i],
+  [data-track-title="미제"],
+  [data-track-title="13"],
+  [data-track-title="hey you" i],
+  [data-track-title="산소호흡기"],
+  [data-track-title="Maybe" i]
+)::after {
+  box-sizing: content-box !important;
+
+  width: calc(
+    var(--spine-width) - var(--case-end) - var(--case-end)
+  ) !important;
+
+  border-left: var(--case-end) solid transparent !important;
+  border-right: var(--case-end) solid transparent !important;
+
+  background-image:
+    linear-gradient(90deg, #888, #eee, #777, #ddd),
+    linear-gradient(90deg, #777, #eee, #888, #ddd),
+    var(--spine-image) !important;
+
+  background-origin:
+    border-box,
+    border-box,
+    content-box !important;
+
+  background-clip:
+    border-box,
+    border-box,
+    content-box !important;
+
+  background-size:
+    var(--case-end) 100%,
+    var(--case-end) 100%,
+    var(--spine-size) auto !important;
+
+  background-position:
+    left center,
+    right center,
+    100% var(--spine-y) !important;
+
+  background-repeat: no-repeat !important;
 }
