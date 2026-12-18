@@ -3,6 +3,515 @@
 // 全楽曲データ（未制作曲は url: ""）
 const SONG_CATALOG = [
 
+
+  // ===== SKZ-REPLAY 2026 Pt.2 =====
+  {
+    id: "skz-replay-2026-pt-2-track-01",
+    title: "Irreplaceable",
+    album: "SKZ-REPLAY 2026 Pt.2",
+    type: "Original Song",
+    date: null,
+    release: "2026.12.17",
+    url: "",
+    image: "images/albums/SKZ-REPLAY2.jpg",
+    karaoke: [],
+    category: "group",
+    duration: null,
+    members: ["bangchan", "leeknow", "changbin", "hyunjin", "han", "felix", "seungmin", "in"],
+    track: 1,
+    albumTracks: [
+      {
+        albumId: "skz-replay-2026-pt-2",
+        track: 1,
+        type: "title",
+        tags: ["Original Song"],
+        artist: "Stray Kids"
+      }
+    ]
+  },
+  {
+    id: "skz-replay-2026-pt-2-track-02",
+    title: "Christmas Love (Korean Version)",
+    album: "SKZ-REPLAY 2026 Pt.2",
+    type: "Original Song",
+    date: null,
+    release: "2026.12.17",
+    url: "",
+    image: "images/albums/SKZ-REPLAY2.jpg",
+    karaoke: [],
+    category: "group",
+    duration: null,
+    members: ["bangchan", "leeknow", "changbin", "hyunjin", "han", "felix", "seungmin", "in"],
+    track: 2,
+    albumTracks: [
+      {
+        albumId: "skz-replay-2026-pt-2",
+        track: 2,
+        type: "original",
+        tags: ["Original Song"],
+        artist: "Stray Kids"
+      }
+    ]
+  },
+  {
+    id: "skz-replay-2026-pt-2-track-03",
+    title: "VOLCANO",
+    album: "SKZ-REPLAY 2026 Pt.2",
+    type: "Original Song",
+    date: null,
+    release: "2026.12.17",
+    url: "",
+    image: "images/albums/SKZ-REPLAY2.jpg",
+    karaoke: [],
+    category: "solo",
+    duration: null,
+    members: ["han"],
+    track: 3,
+    albumTracks: [
+      {
+        albumId: "skz-replay-2026-pt-2",
+        track: 3,
+        type: "original",
+        tags: ["Original Song"],
+        artist: "HAN /Stray Kids"
+      }
+    ]
+  },
+  {
+    id: "skz-replay-2026-pt-2-track-04",
+    title: "비바람",
+    album: "SKZ-REPLAY 2026 Pt.2",
+    type: "Original Song",
+    date: null,
+    release: "2026.12.17",
+    url: "",
+    image: "images/albums/SKZ-REPLAY2.jpg",
+    karaoke: [],
+    category: "group",
+    duration: null,
+    members: [],
+    track: 4,
+    albumTracks: [
+      {
+        albumId: "skz-replay-2026-pt-2",
+        track: 4,
+        type: "original",
+        tags: ["Original Song"],
+        artist: "Stray Kids"
+      }
+    ]
+  },
+  {
+    id: "skz-replay-2026-pt-2-track-05",
+    title: "Hold On",
+    album: "SKZ-REPLAY 2026 Pt.2",
+    type: "Original Song",
+    date: null,
+    release: "2026.12.17",
+    url: "",
+    image: "images/albums/SKZ-REPLAY2.jpg",
+    karaoke: [],
+    category: "solo",
+    duration: null,
+    members: ["seungmin"],
+    track: 5,
+    albumTracks: [
+      {
+        albumId: "skz-replay-2026-pt-2",
+        track: 5,
+        type: "original",
+        tags: ["Original Song"],
+        artist: "SEUNGMIN /Stray Kids"
+      }
+    ]
+  },
+  {
+    id: "skz-replay-2026-pt-2-track-06",
+    title: "Contradicting",
+    album: "SKZ-REPLAY 2026 Pt.2",
+    type: "Original Song",
+    date: null,
+    release: "2026.12.17",
+    url: "",
+    image: "images/albums/SKZ-REPLAY2.jpg",
+    karaoke: [],
+    category: "solo",
+    duration: null,
+    members: ["hyunjin"],
+    track: 6,
+    albumTracks: [
+      {
+        albumId: "skz-replay-2026-pt-2",
+        track: 6,
+        type: "original",
+        tags: ["Original Song"],
+        artist: "HYUNJIN /Stray Kids"
+      }
+    ]
+  },
+  {
+    id: "skz-replay-2026-pt-2-track-07",
+    title: "Miserable (You & Me)",
+    album: "SKZ-REPLAY 2026 Pt.2",
+    type: "Original Song",
+    date: null,
+    release: "2026.12.17",
+    url: "",
+    image: "images/albums/SKZ-REPLAY2.jpg",
+    karaoke: [],
+    category: "solo",
+    duration: null,
+    members: ["han"],
+    track: 7,
+    albumTracks: [
+      {
+        albumId: "skz-replay-2026-pt-2",
+        track: 7,
+        type: "original",
+        tags: ["Original Song"],
+        artist: "HAN /Stray Kids"
+      }
+    ]
+  },
+  {
+    id: "skz-replay-2026-pt-2-track-08",
+    title: "Want so BAD",
+    album: "SKZ-REPLAY 2026 Pt.2",
+    type: "Original Song",
+    date: null,
+    release: "2026.12.17",
+    url: "",
+    image: "images/albums/SKZ-REPLAY2.jpg",
+    karaoke: [],
+    category: "group",
+    duration: null,
+    members: ["leeknow", "han"],
+    track: 8,
+    albumTracks: [
+      {
+        albumId: "skz-replay-2026-pt-2",
+        track: 8,
+        type: "unit",
+        tags: ["Original Song"],
+        artist: "LEE KNOW & HAN /Stray Kids"
+      }
+    ]
+  },
+  {
+    id: "skz-replay-2026-pt-2-track-09",
+    title: "미제",
+    album: "SKZ-REPLAY 2026 Pt.2",
+    type: "Original Song",
+    date: null,
+    release: "2026.12.17",
+    url: "",
+    image: "images/albums/SKZ-REPLAY2.jpg",
+    karaoke: [],
+    category: "group",
+    duration: null,
+    members: [],
+    track: 9,
+    albumTracks: [
+      {
+        albumId: "skz-replay-2026-pt-2",
+        track: 9,
+        type: "original",
+        tags: ["Original Song"],
+        artist: "Stray Kids"
+      }
+    ]
+  },
+  {
+    id: "skz-replay-2026-pt-2-track-10",
+    title: "Black Hole",
+    album: "SKZ-REPLAY 2026 Pt.2",
+    type: "Original Song",
+    date: null,
+    release: "2026.12.17",
+    url: "",
+    image: "images/albums/SKZ-REPLAY2.jpg",
+    karaoke: [],
+    category: "group",
+    duration: null,
+    members: [],
+    track: 10,
+    albumTracks: [
+      {
+        albumId: "skz-replay-2026-pt-2",
+        track: 10,
+        type: "original",
+        tags: ["Original Song"],
+        artist: "Stray Kids"
+      }
+    ]
+  },
+  {
+    id: "skz-replay-2026-pt-2-track-11",
+    title: "Eternity",
+    album: "SKZ-REPLAY 2026 Pt.2",
+    type: "Original Song",
+    date: null,
+    release: "2026.12.17",
+    url: "",
+    image: "images/albums/SKZ-REPLAY2.jpg",
+    karaoke: [],
+    category: "solo",
+    duration: null,
+    members: ["bangchan"],
+    track: 11,
+    albumTracks: [
+      {
+        albumId: "skz-replay-2026-pt-2",
+        track: 11,
+        type: "original",
+        tags: ["Original Song"],
+        artist: "BANGCHAN /Stray Kids"
+      }
+    ]
+  },
+  {
+    id: "skz-replay-2026-pt-2-track-12",
+    title: "13",
+    album: "SKZ-REPLAY 2026 Pt.2",
+    type: "Original Song",
+    date: null,
+    release: "2026.12.17",
+    url: "",
+    image: "images/albums/SKZ-REPLAY2.jpg",
+    karaoke: [],
+    category: "solo",
+    duration: null,
+    members: ["han"],
+    track: 12,
+    albumTracks: [
+      {
+        albumId: "skz-replay-2026-pt-2",
+        track: 12,
+        type: "original",
+        tags: ["Original Song"],
+        artist: "HAN /Stray Kids"
+      }
+    ]
+  },
+  {
+    id: "skz-replay-2026-pt-2-track-13",
+    title: "long for you",
+    album: "SKZ-REPLAY 2026 Pt.2",
+    type: "Original Song",
+    date: null,
+    release: "2026.12.17",
+    url: "",
+    image: "images/albums/SKZ-REPLAY2.jpg",
+    karaoke: [],
+    category: "solo",
+    duration: null,
+    members: ["hyunjin"],
+    track: 13,
+    albumTracks: [
+      {
+        albumId: "skz-replay-2026-pt-2",
+        track: 13,
+        type: "original",
+        tags: ["Original Song"],
+        artist: "HYUNJIN /Stray Kids"
+      }
+    ]
+  },
+  {
+    id: "skz-replay-2026-pt-2-track-14",
+    title: "hey you",
+    album: "SKZ-REPLAY 2026 Pt.2",
+    type: "Original Song",
+    date: null,
+    release: "2026.12.17",
+    url: "",
+    image: "images/albums/SKZ-REPLAY2.jpg",
+    karaoke: [],
+    category: "solo",
+    duration: null,
+    members: ["hyunjin"],
+    track: 14,
+    albumTracks: [
+      {
+        albumId: "skz-replay-2026-pt-2",
+        track: 14,
+        type: "original",
+        tags: ["Original Song"],
+        artist: "HYUNJIN /Stray Kids"
+      }
+    ]
+  },
+  {
+    id: "skz-replay-2026-pt-2-track-15",
+    title: "1, 2, 3, 4, 5 (Feat. 배이 of NMIXX)",
+    album: "SKZ-REPLAY 2026 Pt.2",
+    type: "Original Song",
+    date: null,
+    release: "2026.12.17",
+    url: "",
+    image: "images/albums/SKZ-REPLAY2.jpg",
+    karaoke: [],
+    category: "solo",
+    duration: null,
+    members: ["han"],
+    track: 15,
+    albumTracks: [
+      {
+        albumId: "skz-replay-2026-pt-2",
+        track: 15,
+        type: "original",
+        tags: ["Original Song"],
+        artist: "HAN /Stray Kids (Feat. BAE of NMIXX)"
+      }
+    ]
+  },
+  {
+    id: "skz-replay-2026-pt-2-track-16",
+    title: "산소호흡기",
+    album: "SKZ-REPLAY 2026 Pt.2",
+    type: "Original Song",
+    date: null,
+    release: "2026.12.17",
+    url: "",
+    image: "images/albums/SKZ-REPLAY2.jpg",
+    karaoke: [],
+    category: "group",
+    duration: null,
+    members: ["han", "seungmin"],
+    track: 16,
+    albumTracks: [
+      {
+        albumId: "skz-replay-2026-pt-2",
+        track: 16,
+        type: "unit",
+        tags: ["Original Song"],
+        artist: "HAN & SEUNGMIN /Stray Kids"
+      }
+    ]
+  },
+  {
+    id: "skz-replay-2026-pt-2-track-17",
+    title: "Maybe",
+    album: "SKZ-REPLAY 2026 Pt.2",
+    type: "Original Song",
+    date: null,
+    release: "2026.12.17",
+    url: "",
+    image: "images/albums/SKZ-REPLAY2.jpg",
+    karaoke: [],
+    category: "solo",
+    duration: null,
+    members: ["han"],
+    track: 17,
+    albumTracks: [
+      {
+        albumId: "skz-replay-2026-pt-2",
+        track: 17,
+        type: "original",
+        tags: ["Original Song"],
+        artist: "HAN /Stray Kids"
+      }
+    ]
+  },
+  {
+    id: "skz-replay-2026-pt-2-track-18",
+    title: "사랑이니까",
+    album: "SKZ-REPLAY 2026 Pt.2",
+    type: "Original Song",
+    date: null,
+    release: "2026.12.17",
+    url: "",
+    image: "images/albums/SKZ-REPLAY2.jpg",
+    karaoke: [],
+    category: "group",
+    duration: null,
+    members: [],
+    track: 18,
+    albumTracks: [
+      {
+        albumId: "skz-replay-2026-pt-2",
+        track: 18,
+        type: "original",
+        tags: ["Original Song"],
+        artist: "Stray Kids"
+      }
+    ]
+  },
+  {
+    id: "skz-replay-2026-pt-2-track-19",
+    title: "낙서장 (Quill Pen)",
+    album: "SKZ-REPLAY 2026 Pt.2",
+    type: "Original Song",
+    date: null,
+    release: "2026.12.17",
+    url: "",
+    image: "images/albums/SKZ-REPLAY2.jpg",
+    karaoke: [],
+    category: "solo",
+    duration: null,
+    members: ["hyunjin"],
+    track: 19,
+    albumTracks: [
+      {
+        albumId: "skz-replay-2026-pt-2",
+        track: 19,
+        type: "original",
+        tags: ["Original Song"],
+        artist: "HYUNJIN /Stray Kids"
+      }
+    ]
+  },
+  {
+    id: "skz-replay-2026-pt-2-track-20",
+    title: "PARTY’S NOT OVER",
+    album: "SKZ-REPLAY 2026 Pt.2",
+    type: "Original Song",
+    date: null,
+    release: "2026.12.17",
+    url: "",
+    image: "images/albums/SKZ-REPLAY2.jpg",
+    karaoke: [],
+    category: "group",
+    duration: null,
+    members: ["bangchan", "leeknow", "changbin", "hyunjin", "han", "felix", "seungmin", "in"],
+    track: 20,
+    albumTracks: [
+      {
+        albumId: "skz-replay-2026-pt-2",
+        track: 20,
+        type: "original",
+        tags: ["Original Song"],
+        artist: "Stray Kids"
+      }
+    ]
+  },
+  {
+    id: "skz-replay-2026-pt-2-track-21",
+    title: "부작용 (Festival Version)",
+    album: "SKZ-REPLAY 2026 Pt.2",
+    type: "Festival Version",
+    date: null,
+    release: "2026.12.17",
+    url: "",
+    image: "images/albums/SKZ-REPLAY2.jpg",
+    karaoke: [],
+    category: "group",
+    duration: null,
+    members: ["bangchan", "leeknow", "changbin", "hyunjin", "han", "felix", "seungmin", "in"],
+    track: 21,
+    albumTracks: [
+      {
+        albumId: "skz-replay-2026-pt-2",
+        track: 21,
+        type: "original",
+        tags: ["Festival Version"],
+        artist: "Stray Kids"
+      }
+    ]
+  },
+
+
+
   // ===== SUIATSU =====
   {
     id: "suiatsu",
@@ -111,7 +620,7 @@ const SONG_CATALOG = [
   },
   {
     id: "LAST_TAKE",
-    title: "LAST_TAKE",
+    title: "LAST TAKE",
     album: "SUIATSU",
     type: "Original Song",
     date: "2026.11.10",

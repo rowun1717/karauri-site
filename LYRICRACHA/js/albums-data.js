@@ -3,6 +3,17 @@
 // アルバム情報のみ。収録曲は SONG_CATALOG から生成。
 const ALBUMS_DATA = [
   {
+    title: "SKZ-REPLAY 2026 Pt.2",
+    year: 2026,
+    release: "2026.12.17",
+    type: "Original Album",
+    image: "images/albums/SKZ-REPLAY2.jpg",
+    url: "albums/SKZ-REPLAY2.html",
+    available: true,
+    totalTracks: 21,
+    id: "skz-replay-2026-pt-2"
+  },
+  {
     title: "SUIATSU",
     year: 2026,
     release: "2026.11.25",
