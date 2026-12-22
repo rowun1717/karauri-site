@@ -223,25 +223,38 @@ function dateToNumber(dateText) {
 }
 
 
-/* 曲のリリース日が新しい順 */
-function getSortedSongs() {
-  return [...songs].sort((a, b) => {
-    const releaseDifference =
-      dateToNumber(b.release) -
-      dateToNumber(a.release);
+const replayHomeAlbums = [
+  { id: "skz-replay-2026-pt-2", name: "SKZ-REPLAY 2026 Pt.2", release: "2026.12.17" },
+  { id: "skz-replay-2026-pt-1", name: "SKZ-REPLAY 2026 Pt.1", release: "2026.08.01" }
+];
 
-    if (releaseDifference !== 0) {
-      return releaseDifference;
+function getReplayHomePlacement(song) {
+  for (const album of replayHomeAlbums) {
+    const albumTrack = song.albumTracks?.find(track => track.albumId === album.id);
+    if (albumTrack || song.album === album.name) {
+      return { album, track: albumTrack?.track ?? song.track ?? 999 };
     }
+  }
+  return null;
+}
 
-    const trackA =
-      Number(a.track ?? 999);
+/* ホームではSKZ-REPLAYをアルバム配信日・収録順でまとめる */
+function getSortedSongs() {
+  return songs.map(song => ({ song, placement: getReplayHomePlacement(song) }))
+    .sort((a, b) => {
+      const releaseDifference =
+        dateToNumber(b.placement?.album.release ?? b.song.release) -
+        dateToNumber(a.placement?.album.release ?? a.song.release);
 
-    const trackB =
-      Number(b.track ?? 999);
-
-    return trackA - trackB;
-  });
+      if (releaseDifference !== 0) return releaseDifference;
+      if (Boolean(a.placement) !== Boolean(b.placement)) return a.placement ? -1 : 1;
+      if (a.placement && b.placement) {
+        return a.placement.album.id.localeCompare(b.placement.album.id) ||
+          Number(a.placement.track) - Number(b.placement.track);
+      }
+      return Number(a.song.track ?? 999) - Number(b.song.track ?? 999);
+    })
+    .map(({ song }) => song);
 }
 
 
@@ -380,6 +393,7 @@ function renderSongs(songList) {
 
     card.className = "song-card";
     card.href = song.url;
+    const homeAlbum = getReplayHomePlacement(song)?.album;
 
     card.innerHTML = `
       <img
@@ -408,7 +422,7 @@ function renderSongs(songList) {
 
         <p class="song-meta">
           RELEASED /
-          ${escapeHtml(song.release)}
+          ${escapeHtml(homeAlbum?.release ?? song.release)}
         </p>
 
         <span class="song-open">

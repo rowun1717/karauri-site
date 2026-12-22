@@ -12,7 +12,7 @@ const SONG_CATALOG = [
     type: "Original Song",
     date: null,
     release: "2026.12.17",
-    url: "",
+    url: "song/Irreplaceable.html",
     image: "images/albums/SKZ-REPLAY2.jpg",
     karaoke: [],
     category: "group",
@@ -36,7 +36,7 @@ const SONG_CATALOG = [
     type: "Original Song",
     date: null,
     release: "2026.12.17",
-    url: "",
+    url: "song/Christmas_Love.html?ver=kr",
     image: "images/albums/SKZ-REPLAY2.jpg",
     karaoke: [],
     category: "group",
@@ -60,7 +60,7 @@ const SONG_CATALOG = [
     type: "Original Song",
     date: null,
     release: "2026.12.17",
-    url: "",
+    url: "song/VOLCANO.html",
     image: "images/albums/SKZ-REPLAY2.jpg",
     karaoke: [],
     category: "solo",
@@ -2417,6 +2417,46 @@ const SONG_CATALOG = [
     ]
   },
 
+  // ===== Mixtape : dominATE =====
+  {
+    id: "GIANT_KR",
+    title: "GIANT(Korean Ver.)",
+    album: "Mixtape : dominATE",
+    type: "Original Song",
+    date: "2026.08.26",
+    release: "2024.07.23",
+    url: "song/GIANT.html?ver=kr",
+    image: "images/albums/Mixtape dominATE.jpg",
+    karaoke: [
+      "JOYSOUND",
+      "DAM"
+    ],
+    category: "group",
+    duration: null,
+    members: [
+      "bangchan",
+      "leeknow",
+      "changbin",
+      "hyunjin",
+      "han",
+      "felix",
+      "seungmin",
+      "in"
+    ],
+    track: 5,
+    albumTracks: [
+      {
+        albumId: "hollow",
+        track: 5,
+        tags: [
+          "Original Song"
+        ],
+        artist: "Stray Kids"
+      }
+    ]
+  },
+
+
   // ===== SLASH =====
   {
     id: "SLASH",
@@ -3364,3 +3404,24 @@ const SONG_CATALOG = [
 
 // 既存のホーム・検索・セトリは制作済み曲だけを参照
 const SONGS_DATA = SONG_CATALOG.filter(song => Boolean(song.url));
+
+
+// SKZ-REPLAY Pt.1は、ホームでアルバム配信日・収録順にまとめる。
+for (const song of SONG_CATALOG) {
+  const replayTrack = song.albumTracks?.find(
+    (entry) => entry.albumId === "skz-replay-2026-pt-1"
+  );
+
+  if (!replayTrack) continue;
+
+  if (song.release && song.release !== "2026.08.01") {
+    song.originalRelease = song.release;
+  }
+
+  song.release = "2026.08.01";
+  song.track = replayTrack.track;
+
+  if (song.album === "TBD") {
+    song.album = "SKZ-REPLAY 2026 Pt.1";
+  }
+}
