@@ -1108,8 +1108,9 @@
       japanese: { version: "jp", line: "original" },
       kana: { line: "ruby" }
     };
-    let version = "jp";
-    let view = "jp-all";
+    const requestedVersion = new URLSearchParams(window.location.search).get("ver");
+    let version = requestedVersion === "kr" ? "kr" : "jp";
+    let view = version === "kr" ? "kr-all" : "jp-all";
 
     function render() {
       const mode = views[view].line;

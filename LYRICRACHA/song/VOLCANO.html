@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>
+   VOLCANO | LYRICRACHA
+  </title>
+<link href="../css/song.css" rel="stylesheet"/>
+<link href="../css/common-header.css?v=unified-1" rel="stylesheet"/>
+<link href="../images/logo.png" rel="icon" type="image/png"/>
+<link href="../images/icon.png" rel="apple-touch-icon"/>
+
+<meta content="#050505" name="theme-color"/>
+<link href="../css/editorial-permanent.css?v=3" rel="stylesheet"/><link href="../css/no-audio.css?v=1" rel="stylesheet"/><link rel="manifest" href="../manifest.json">
+<meta name="theme-color" content="#050505">
+</head>
+<body>
+<!-- ファイル起動演出 -->
+<div class="file-loader" id="fileLoader">
+<div class="file-loader-inner">
+<p class="loader-code">LYRICRACHA / NOW OPENING</p>
+<h1 data-text="VOLCANO">
+     VOLCANO
+    </h1>
+<p id="loaderMessage">
+     OPENING LYRIC FILE...
+    </p>
+<div class="loader-bar">
+<span id="loaderProgress">
+</span>
+</div>
+<p id="loaderPercent">
+     0%
+    </p>
+</div>
+</div>
+<!-- 背景演出 -->
+<div class="song-grid-background">
+</div>
+<div class="song-scanlines">
+</div>
+<div class="song-pointer-glow" id="songPointerGlow">
+</div>
+<!-- 共通ヘッダー -->
+<header class="site-header">
+  <a class="header-logo" href="../index.html">
+    <span class="header-logo-main">LYRIC</span>
+    <span class="header-logo-sub">RACHA</span>
+  </a>
+  <nav class="global-nav" id="globalNav" aria-label="メインメニュー">
+    <a href="../index.html">HOME</a>
+    <a href="../about.html">ABOUT</a>
+    <a href="../news.html">NEWS</a>
+    <a href="../index.html#database">LYRICS</a>
+    <a href="../albums.html">ALBUMS</a>
+    <a href="../setlist.html">SETLIST</a>
+    <a href="../search.html">SEARCH</a>
+    <a href="../members.html">MEMBERS</a>
+  </nav>
+  <button class="menu-button" id="menuButton" type="button" aria-controls="globalNav" aria-expanded="false" aria-label="メニューを開く">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+<main>
+<!-- 曲ヒーロー -->
+<section class="song-hero">
+<div class="song-hero-background">
+<img alt="" src="../images/albums/SKZ-REPLAY2.jpg"/>
+</div>
+<div class="song-hero-overlay">
+</div>
+<div class="song-hero-content">
+<div class="song-cover-panel reveal">
+<div class="cover-header">
+<span>TRACK / SKZ-LYR-000</span>
+<span class="active-status">
+        ACTIVE
+       </span>
+</div>
+<div class="cover-frame">
+<img alt="VOLCANO" src="../images/albums/SKZ-REPLAY2.jpg"/>
+<span class="corner top-left">
+</span>
+<span class="corner top-right">
+</span>
+<span class="corner bottom-left">
+</span>
+<span class="corner bottom-right">
+</span>
+<div class="cover-scan">
+</div>
+</div>
+<div class="cover-footer">
+<span>ARTIST / HAN</span>
+<span>MADE FOR STAY</span>
+</div>
+</div>
+<div class="song-main-data reveal">
+<p class="song-eyebrow">THE TRACK / LYRICRACHA</p>
+<div class="song-tags">
+<span class="song-tag">
+        Solo Song
+       </span>
+<span class="song-tag">
+        SKZ-REPLAY 2026 Pt.2
+       </span>
+</div>
+<h1 class="song-title">
+       VOLCANO
+      </h1>
+<p class="song-subtitle">
+       HAN (Stray Kids)
+      </p>
+<!-- 基本情報＋Credits -->
+<dl class="song-data-table">
+<div>
+<dt>
+         ALBUM
+        </dt>
+<dd>
+         SKZ-REPLAY 2026 Pt.2
+        </dd>
+</div>
+<div>
+<dt>
+         RELEASE
+        </dt>
+<dd>
+         2026.12.17
+        </dd>
+</div>
+<div>
+<dt>FIRST PUBLISHED</dt>
+<dd>2023.02.13</dd>
+</div>
+<div>
+<dt>
+         UPDATED
+        </dt>
+<dd>
+         2026.12.22
+        </dd>
+</div>
+<div>
+<dt>
+         LANGUAGE
+        </dt>
+<dd>
+         KOREAN / ENGLISH
+        </dd>
+</div>
+<!-- Credits情報 -->
+<div>
+<dt>
+         LYRICS
+        </dt>
+<dd>
+         HAN (3RACHA)
+        </dd>
+</div>
+<div>
+<dt>
+         COMPOSED
+        </dt>
+<dd>
+         HAN (3RACHA)、Bang Chan (3RACHA)
+        </dd>
+</div>
+</dl>
+<div class="song-hero-number">NOW FEATURING / VOLCANO</div></div>
+
+</div>
+</section>
+<!-- メンバーカラー -->
+<section class="member-file-section">
+<div class="section-label reveal">
+<p>02 / THE VOICES</p>
+<h2>
+      Part Colors
+     </h2>
+</div>
+<div class="member-filter reveal">
+<button class="member-filter-button active" data-member="all" type="button">
+      ALL
+     </button>
+<button class="member-filter-button chan" data-member="bangchan" type="button">
+      BANG CHAN
+     </button>
+<button class="member-filter-button leeknow" data-member="leeknow" type="button">
+      LEE KNOW
+     </button>
+<button class="member-filter-button changbin" data-member="changbin" type="button">
+      CHANGBIN
+     </button>
+<button class="member-filter-button hyunjin" data-member="hyunjin" type="button">
+      HYUNJIN
+     </button>
+<button class="member-filter-button han" data-member="han" type="button">
+      HAN
+     </button>
+<button class="member-filter-button felix" data-member="felix" type="button">
+      FELIX
+     </button>
+<button class="member-filter-button seungmin" data-member="seungmin" type="button">
+      SEUNGMIN
+     </button>
+<button class="member-filter-button in" data-member="in" type="button">
+      I.N
+     </button>
+</div>
+</section>
+<!-- 歌詞 -->
+<section class="lyrics-section" id="lyrics">
+<div class="lyrics-header reveal">
+<div>
+<p>
+       03 / LYRIC DATABASE
+      </p>
+<h2>
+       Lyrics
+      </h2>
+</div>
+<div class="lyrics-view-controls">
+<button class="view-button active" data-view="all">
+       ALL DATA
+      </button>
+<button class="view-button" data-view="original">
+       ORIGINAL
+      </button>
+<button class="view-button" data-view="kana">
+       KANA
+      </button>
+<button class="view-button" data-view="japanese">
+       JAPANESE
+      </button>
+<button aria-pressed="false" class="view-button fanchant-toggle" id="fanchantToggle" type="button">
+       FANCHANT OFF
+      </button>
+</div>
+</div>
+<div class="lyrics-console">
+<div class="lyrics-console-top">
+<span>
+       FILE : VOLCANO.LYRIC
+      </span>
+<span>
+       STATUS : DECODED
+      </span>
+</div>
+<!-- Intro -->
+<section class="lyric-block" data-member="han">
+  <div class="lyric-set">
+    <div class="member-column"><span class="member-id">05</span><span class="member-name">HAN</span></div>
+    <div class="lyric-data">
+      <p class="line ruby">チキルケ アパド ドェ</p>
+      <p class="line original">지킬게 아파도 돼</p>
+      <p class="line translation">守るよ 傷ついてもいい</p>
+      <p class="line ruby">ネガ フルリン サンチョドゥルン カムッサ アヌルケ</p>
+      <p class="line original">네가 흘린 상처들은 감싸 안을게</p>
+      <p class="line translation">君がこぼした傷を包み込むよ</p>
+      <p class="line ruby">イミ ネゲ ノヌン チェ</p>
+      <p class="line original">이미 내게 너는 죄</p>
+      <p class="line translation">もう僕にとって君は罪</p>
+      <p class="line ruby">ノヌン チェ（イェー）</p>
+      <p class="line original">너는 죄 (Yeah)</p>
+      <p class="line translation">君は罪（Yeah）</p>
+    </div>
+  </div>
+</section>
+<!-- Verse 1 -->
+<section class="lyric-block" data-member="han">
+  <div class="lyric-set">
+    <div class="member-column"><span class="member-id">05</span><span class="member-name">HAN</span></div>
+    <div class="lyric-data">
+      <p class="line ruby">ライト イット アップ フォー ミー ブライター モア プリーズ</p>
+      <p class="line original">Light it up for me, brighter, more, please</p>
+      <p class="line translation">僕を照らして もっと明るく お願い</p>
+      <p class="line ruby">ナル ト ピンナゲ パルキョジョ コムンセゲ パムド</p>
+      <p class="line original">날 더 빛나게 밝혀줘 검은색의 밤도</p>
+      <p class="line translation">真っ黒な夜も 僕がもっと輝けるように照らして</p>
+      <p class="line ruby">ノマン イッタミョン ナン ムソプチ アナ</p>
+      <p class="line original">너만 있다면 난 무섭지 않아</p>
+      <p class="line translation">君さえいれば怖くない</p>
+      <p class="line ruby">スベク ポン プァド ナン アジク ノム モジャラ</p>
+      <p class="line original">수백 번 봐도 난 아직 너무 모자라</p>
+      <p class="line translation">何百回見ても まだ全然足りない</p>
+      <p class="line ruby">ネ マムル カリン サンチョ カドゥケットン ヒュントド</p>
+      <p class="line original">내 맘을 가린 상처 가득했던 흉터도</p>
+      <p class="line translation">心を隠していた 傷だらけの痕も</p>
+      <p class="line ruby">ネゲマン ポヨットン ゴッチョロム ナル コク</p>
+      <p class="line original">네게만 보였던 것처럼 날 꼭</p>
+      <p class="line translation">君にだけ見えていたみたいに 僕をぎゅっと</p>
+      <p class="line ruby">アナジュン ネ オンギガ タットゥテソ</p>
+      <p class="line original">안아준 네 온기가 따뜻해서</p>
+      <p class="line translation">抱きしめてくれた君のぬくもりが温かくて</p>
+      <p class="line ruby">チャムッカン ヌンムリ ナンナ ブヮ チョウミラソ</p>
+      <p class="line original">잠깐 눈물이 났나 봐 처음이라서</p>
+      <p class="line translation">少し涙が出たみたい 初めてだったから</p>
+    </div>
+  </div>
+</section>
+<!-- Pre-Chorus -->
+<section class="lyric-block" data-member="han">
+  <div class="lyric-set">
+    <div class="member-column"><span class="member-id">05</span><span class="member-name">HAN</span></div>
+    <div class="lyric-data">
+      <p class="line ruby">チキルケ アパド ドェ</p>
+      <p class="line original">지킬게 아파도 돼</p>
+      <p class="line translation">守るよ 傷ついてもいい</p>
+      <p class="line ruby">ネガ フルリン サンチョドゥルン カムッサ アヌルケ</p>
+      <p class="line original">네가 흘린 상처들은 감싸 안을게</p>
+      <p class="line translation">君がこぼした傷を包み込むよ</p>
+      <p class="line ruby">イミ ネゲ ノヌン チェ</p>
+      <p class="line original">이미 내게 너는 죄</p>
+      <p class="line translation">もう僕にとって君は罪</p>
+      <p class="line ruby">アクポダ トウク タルコメソ コブヌン モ テ</p>
+      <p class="line original">악보다 더욱 달콤해서 거부는 못 해</p>
+      <p class="line translation">悪よりも甘くて 拒めない</p>
+      <p class="line ruby">トゥゴプケ タオルラド ドェ ヨペ ナル サンチョ ネド ドェ</p>
+      <p class="line original">뜨겁게 타올라도 돼 옆에 날 상처 내도 돼</p>
+      <p class="line translation">熱く燃え上がってもいい そばにいる僕を傷つけてもいい</p>
+      <p class="line ruby">ネガ チョタミョン ナヌン オットン ゴット トェル ス インヌンデ</p>
+      <p class="line original">네가 좋다면 나는 어떤 것도 될 수 있는데</p>
+      <p class="line translation">君が望むなら 僕は何にだってなれるのに</p>
+      <p class="line ruby">イェー ユー キャン ハート ミー アイ ドント ケア イェー ユー キャン バーン ミー パロ ネゲソ</p>
+      <p class="line original">Yeah, you can hurt me, I don’t care, yeah, you can burn me, 바로 네게서</p>
+      <p class="line translation">僕を傷つけても構わない 僕を焼き尽くしてもいい 君のそばから</p>
+      <p class="line ruby">タラナヌン チョドゥルグァヌン タルリ ノル カムッサジュルケ</p>
+      <p class="line original">달아나는 저들과는 달리 널 감싸줄게</p>
+      <p class="line translation">逃げていくあの人たちと違って 僕は君を包み込むよ</p>
+    </div>
+  </div>
+</section>
+<!-- Chorus -->
+<section class="lyric-block" data-member="han">
+  <div class="lyric-set">
+    <div class="member-column"><span class="member-id">05</span><span class="member-name">HAN</span></div>
+    <div class="lyric-data">
+      <p class="line ruby">ライク ア ヴォルケイノウ</p>
+      <p class="line original">Like a volcano</p>
+      <p class="line translation">火山みたいに</p>
+      <p class="line ruby">ソン タウミョン ノグル コッ カトゥン オンドエ ラヴ</p>
+      <p class="line original">손 닿으면 녹을 것 같은 온도의 love</p>
+      <p class="line translation">触れたら溶けてしまいそうな熱の愛</p>
+      <p class="line ruby">ナル タン ミッ チョ クッチャラク ネゲ テリョダジョ</p>
+      <p class="line original">날 땅 밑 저 끝자락 네게 데려다줘</p>
+      <p class="line translation">地の底の果てにいる君のもとへ 僕を連れていって</p>
+      <p class="line ruby">チョンブ タ タボリョド クェンチャナ</p>
+      <p class="line original">전부 다 타버려도 괜찮아</p>
+      <p class="line translation">全部燃え尽きても構わない</p>
+      <p class="line ruby">スベク ポン トリキンダ ヘド ネ ソンテグン オンジェナ</p>
+      <p class="line original">수백 번 돌이킨다 해도 내 선택은 언제나</p>
+      <p class="line translation">何百回やり直しても 僕が選ぶのはいつだって</p>
+    </div>
+  </div>
+</section>
+<!-- Post-Chorus -->
+<section class="lyric-block" data-member="han">
+  <div class="lyric-set">
+    <div class="member-column"><span class="member-id">05</span><span class="member-name">HAN</span></div>
+    <div class="lyric-data">
+      <p class="line ruby">（ノ）ネゲ ノガドゥル ス イッケ</p>
+      <p class="line original">(너) 네게 녹아들 수 있게</p>
+      <p class="line translation">（君）君に溶け込めるように</p>
+      <p class="line ruby">ネ モムル カムッサジョ アパド ナン イッツ オーケイ</p>
+      <p class="line original">내 몸을 감싸줘 아파도 난 it's okay</p>
+      <p class="line translation">僕の体を包んで 痛くても僕は大丈夫</p>
+      <p class="line ruby">（ウォー）チャガプコ コチン パド ソゲ</p>
+      <p class="line original">(Woah) 차갑고 거친 파도 속에</p>
+      <p class="line translation">（Woah）冷たく荒い波の中で</p>
+      <p class="line ruby">トゥゴウン ネガ ピリョヘ ユー アー マイ ヴォルケイノウ</p>
+      <p class="line original">뜨거운 네가 필요해, you are my volcano</p>
+      <p class="line translation">熱い君が必要なんだ 君は僕の火山</p>
+    </div>
+  </div>
+</section>
+<!-- Verse 2 -->
+<section class="lyric-block" data-member="han">
+  <div class="lyric-set">
+    <div class="member-column"><span class="member-id">05</span><span class="member-name">HAN</span></div>
+    <div class="lyric-data">
+      <p class="line ruby">ナヌン カムミム ノン ピ ナン チョンイ ノン シ</p>
+      <p class="line original">나는 가뭄임, 넌 비, 난 종이, 넌 시</p>
+      <p class="line translation">僕は干ばつ 君は雨 僕は紙 君は詩</p>
+      <p class="line ruby">ネ ピン マミ クァンシム ハナロ パルキ タルラジム ノン ピッ</p>
+      <p class="line original">내 빈 맘이 관심 하나로 밝기 달라짐, 넌 빛</p>
+      <p class="line translation">空っぽの心は 気にかけてもらうだけで明るくなる 君は光</p>
+      <p class="line ruby">ノエ プム ナエ チプ ナエ スム ナエ シン</p>
+      <p class="line original">너의 품, 나의 집, 나의 숨, 나의 신</p>
+      <p class="line translation">君の腕の中は 僕の家 僕の息吹 僕の神</p>
+      <p class="line ruby">チュラカドン ナル チャバ タシ ピヘン</p>
+      <p class="line original">추락하던 날 잡아 다시 비행</p>
+      <p class="line translation">落ちていく僕をつかまえて また飛ぶ</p>
+      <p class="line ruby">モルラカドン ナエ ナルドゥルン ピエヨッチマン</p>
+      <p class="line original">몰락하던 나의 날들은 비애였지만</p>
+      <p class="line translation">落ちぶれていく僕の日々は 悲しみばかりだったけど</p>
+      <p class="line ruby">ノガ ナタナン フ クィエ コルリン イプコリ ネリョオジル アナ</p>
+      <p class="line original">너가 나타난 후 귀에 걸린 입꼬리 내려오질 않아</p>
+      <p class="line translation">君が現れてから 耳まで上がった口角が下がらない</p>
+      <p class="line ruby">ウェ ウェ ウェ ドント ワナ ゴー バック バック バック</p>
+      <p class="line original">왜 왜 왜 don't wanna go back, back, back</p>
+      <p class="line translation">どうして どうして どうして あの頃には戻りたくない</p>
+      <p class="line ruby">ヌグボダ チェイル チェイル チェイル ピンナヌン クデエゲ</p>
+      <p class="line original">누구보다 제일 제일 제일 빛나는 그대에게</p>
+      <p class="line translation">誰よりもいちばん いちばん いちばん輝く君に</p>
+      <p class="line ruby">モドゥン ゴル コンネジュルケ</p>
+      <p class="line original">모든 걸 건네줄게</p>
+      <p class="line translation">すべてを渡すよ</p>
+      <p class="line ruby">ナヌン メイル メイル メイル アイ キャン フィール ユー</p>
+      <p class="line original">나는 매일 매일 매일 I can feel you</p>
+      <p class="line translation">僕は毎日 毎日 毎日 君を感じられる</p>
+      <p class="line ruby">ネイル ネイル ネイリ キダリョジンダ</p>
+      <p class="line original">내일 내일 내일이 기다려진다</p>
+      <p class="line translation">明日が 明日が 明日が待ち遠しい</p>
+      <p class="line ruby">ノエ ウスミ イボネン オットン モスブロ パルガジョ ナル ウッキルカ</p>
+      <p class="line original">너의 웃음이 이번엔 어떤 모습으로 밝아져 날 웃길까</p>
+      <p class="line translation">今度はどんな笑顔で僕を笑わせてくれるかな</p>
+    </div>
+  </div>
+</section>
+<!-- Pre-Chorus -->
+<section class="lyric-block" data-member="han">
+  <div class="lyric-set">
+    <div class="member-column"><span class="member-id">05</span><span class="member-name">HAN</span></div>
+    <div class="lyric-data">
+      <p class="line ruby">チキルケ アパド ドェ</p>
+      <p class="line original">지킬게 아파도 돼</p>
+      <p class="line translation">守るよ 傷ついてもいい</p>
+      <p class="line ruby">ネガ フルリン サンチョドゥルン カムッサ アヌルケ（カムッサ アヌルケ）</p>
+      <p class="line original">네가 흘린 상처들은 감싸 안을게 (감싸 안을게)</p>
+      <p class="line translation">君がこぼした傷を包み込むよ（包み込むよ）</p>
+      <p class="line ruby">イミ ネゲ ノヌン チェ</p>
+      <p class="line original">이미 내게 너는 죄</p>
+      <p class="line translation">もう僕にとって君は罪</p>
+      <p class="line ruby">アクポダ トウク タルコメソ コブヌン モ テ</p>
+      <p class="line original">악보다 더욱 달콤해서 거부는 못 해</p>
+      <p class="line translation">悪よりも甘くて 拒めない</p>
+      <p class="line ruby">トゥゴプケ タオルラド ドェ ヨペ ナル サンチョ ネド ドェ</p>
+      <p class="line original">뜨겁게 타올라도 돼 옆에 날 상처 내도 돼</p>
+      <p class="line translation">熱く燃え上がってもいい そばにいる僕を傷つけてもいい</p>
+      <p class="line ruby">ネガ チョタミョン ナヌン オットン ゴット トェル ス インヌンデ</p>
+      <p class="line original">네가 좋다면 나는 어떤 것도 될 수 있는데</p>
+      <p class="line translation">君が望むなら 僕は何にだってなれるのに</p>
+      <p class="line ruby">イェー ユー キャン ハート ミー アイ ドント ケア イェー ユー キャン バーン ミー パロ ネゲソ</p>
+      <p class="line original">Yeah, you can hurt me, I don’t care, yeah, you can burn me, 바로 네게서</p>
+      <p class="line translation">僕を傷つけても構わない 僕を焼き尽くしてもいい 君のそばから</p>
+      <p class="line ruby">タラナヌン チョドゥルグァヌン タルリ ノル カムッサジュルケ</p>
+      <p class="line original">달아나는 저들과는 달리 널 감싸줄게</p>
+      <p class="line translation">逃げていくあの人たちと違って 僕は君を包み込むよ</p>
+    </div>
+  </div>
+</section>
+<!-- Chorus -->
+<section class="lyric-block" data-member="han">
+  <div class="lyric-set">
+    <div class="member-column"><span class="member-id">05</span><span class="member-name">HAN</span></div>
+    <div class="lyric-data">
+      <p class="line ruby">ライク ア ヴォルケイノウ</p>
+      <p class="line original">Like a volcano</p>
+      <p class="line translation">火山みたいに</p>
+      <p class="line ruby">ソン タウミョン ノグル コッ カトゥン オンドエ ラヴ</p>
+      <p class="line original">손 닿으면 녹을 것 같은 온도의 love</p>
+      <p class="line translation">触れたら溶けてしまいそうな熱の愛</p>
+      <p class="line ruby">ナル タン ミッ チョ クッチャラク ネゲ テリョダジョ</p>
+      <p class="line original">날 땅 밑 저 끝자락 네게 데려다줘</p>
+      <p class="line translation">地の底の果てにいる君のもとへ 僕を連れていって</p>
+      <p class="line ruby">チョンブ タ タボリョド クェンチャナ</p>
+      <p class="line original">전부 다 타버려도 괜찮아</p>
+      <p class="line translation">全部燃え尽きても構わない</p>
+      <p class="line ruby">スベク ポン トリキンダ ヘド ネ ソンテグン オンジェナ</p>
+      <p class="line original">수백 번 돌이킨다 해도 내 선택은 언제나</p>
+      <p class="line translation">何百回やり直しても 僕が選ぶのはいつだって</p>
+    </div>
+  </div>
+</section>
+<!-- Bridge -->
+<section class="lyric-block" data-member="han">
+  <div class="lyric-set">
+    <div class="member-column"><span class="member-id">05</span><span class="member-name">HAN</span></div>
+    <div class="lyric-data">
+      <p class="line ruby">ノ オプシ モッ サラ ナヌン コッ チュゴド ノ</p>
+      <p class="line original">너 없이 못 살아 나는 곧 죽어도 너</p>
+      <p class="line translation">君なしでは生きられない 死んでも君だ</p>
+      <p class="line ruby">ミョッ ポヌル タシ テオナド オジク ノ</p>
+      <p class="line original">몇 번을 다시 태어나도 오직 너</p>
+      <p class="line translation">何度生まれ変わっても 君だけ</p>
+      <p class="line ruby">ノエゲマン ナン チュゴ シポ トゥゴウォ ネ ソク</p>
+      <p class="line original">너에게만 난 주고 싶어 뜨거워 내 속</p>
+      <p class="line translation">君だけにあげたいんだ 僕の中は熱い</p>
+      <p class="line ruby">チグム ノル センガカミョン ネ マウムン</p>
+      <p class="line original">지금 널 생각하면 내 마음은</p>
+      <p class="line translation">今 君を思うと僕の心は</p>
+    </div>
+  </div>
+</section>
+<!-- Chorus -->
+<section class="lyric-block" data-member="han">
+  <div class="lyric-set">
+    <div class="member-column"><span class="member-id">05</span><span class="member-name">HAN</span></div>
+    <div class="lyric-data">
+      <p class="line ruby">ライク ア ヴォルケイノウ</p>
+      <p class="line original">Like a volcano</p>
+      <p class="line translation">火山みたいに</p>
+      <p class="line ruby">ソン タウミョン ノグル コッ カトゥン オンドエ ラヴ</p>
+      <p class="line original">손 닿으면 녹을 것 같은 온도의 love</p>
+      <p class="line translation">触れたら溶けてしまいそうな熱の愛</p>
+      <p class="line ruby">ナル タン ミッ チョ クッチャラク ネゲ テリョダジョ</p>
+      <p class="line original">날 땅 밑 저 끝자락 네게 데려다줘</p>
+      <p class="line translation">地の底の果てにいる君のもとへ 僕を連れていって</p>
+      <p class="line ruby">チョンブ タ タボリョド クェンチャナ</p>
+      <p class="line original">전부 다 타버려도 괜찮아</p>
+      <p class="line translation">全部燃え尽きても構わない</p>
+      <p class="line ruby">スベク ポン トリキンダ ヘド ネ ソンテグン オンジェナ</p>
+      <p class="line original">수백 번 돌이킨다 해도 내 선택은 언제나</p>
+      <p class="line translation">何百回やり直しても 僕が選ぶのはいつだって</p>
+    </div>
+  </div>
+</section>
+<!-- Post-Chorus -->
+<section class="lyric-block" data-member="han">
+  <div class="lyric-set">
+    <div class="member-column"><span class="member-id">05</span><span class="member-name">HAN</span></div>
+    <div class="lyric-data">
+      <p class="line ruby">ネゲ ノガドゥル ス イッケ</p>
+      <p class="line original">네게 녹아들 수 있게</p>
+      <p class="line translation">君に溶け込めるように</p>
+      <p class="line ruby">ネ モムル カムッサジョ アパド ナン イッツ オーケイ</p>
+      <p class="line original">내 몸을 감싸줘 아파도 난 it's okay</p>
+      <p class="line translation">僕の体を包んで 痛くても僕は大丈夫</p>
+      <p class="line ruby">（ウォー）チャガプコ コチン パド ソゲ</p>
+      <p class="line original">(Woah) 차갑고 거친 파도 속에</p>
+      <p class="line translation">（Woah）冷たく荒い波の中で</p>
+      <p class="line ruby">トゥゴウン ネガ ピリョヘ ユー アー マイ ヴォルケイノウ</p>
+      <p class="line original">뜨거운 네가 필요해, you are my volcano</p>
+      <p class="line translation">熱い君が必要なんだ 君は僕の火山</p>
+    </div>
+  </div>
+</section>
+</div>
+</section>
+</main>
+<footer class="song-footer">
+<div>
+<strong>
+     SKZ LYRIC LAB
+    </strong>
+<p>
+     Stray Kids unofficial lyrics fan site.
+    </p>
+</div>
+<span class="footer-online">
+    DATABASE ONLINE
+   </span>
+<a href="../offline.html" style="display:inline-block;margin:12px 20px;color:#d9d9df;font-size:12px;text-decoration:underline;text-underline-offset:4px">OFFLINE MODE / オフライン保存</a>
+</footer>
+<button aria-label="ページ上部へ戻る" class="song-page-top" id="songPageTop" type="button">
+   ↑
+  </button>
+<script src="../js/song.js">
+</script>
+<script src="../js/offline-register.js" defer></script>
+</body>
+</html>
